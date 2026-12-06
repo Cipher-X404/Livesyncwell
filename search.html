@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search — LifeSyncWell</title>
+    <meta name="description" content="Search every essay in the LifeSyncWell archive — nutrition, movement and mindset.">
+    <meta name="theme-color" content="#006466">
+    <meta property="og:title" content="Search — LifeSyncWell">
+    <meta property="og:description" content="Search every essay in the archive.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Media/opt/garlic-hero.webp">
+    <link rel="icon" type="image/png" sizes="32x32" href="Media/opt/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="Media/opt/favicon-48.png">
+    <link rel="apple-touch-icon" href="Media/opt/apple-touch-icon.png">
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+    <link href="https://api.fontshare.com/v2/css?f[]=boska@500,600,700&f[]=sentient@400,401,500,501&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="vendor/remixicon/remixicon.css">
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+
+<body data-page="search">
+    <div id="site-masthead" class="masthead"></div>
+    <div id="site-drawer"></div>
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            <main id="main">
+                <section class="section wrap page-hero" aria-label="Search the journal" style="padding-bottom:0">
+                    <h1>Search the journal</h1>
+                    <div class="search-page-input">
+                        <i class="ri-search-line" aria-hidden="true"></i>
+                        <label class="visually-hidden" for="pageSearchInput">Search essays</label>
+                        <input type="search" id="pageSearchInput" placeholder="sleep, fasting, Zone 2…"
+                            autocomplete="off" spellcheck="false">
+                        <button type="button" id="pageSearchClear" aria-label="Clear search"><i
+                                class="ri-close-line" aria-hidden="true"></i></button>
+                    </div>
+                    <div class="search-chips" id="searchChips" role="group" aria-label="Filter by discipline">
+                        <button type="button" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" data-filter="nutrition" aria-pressed="false">Nutrition</button>
+                        <button type="button" data-filter="movement" aria-pressed="false">Movement</button>
+                        <button type="button" data-filter="mindset" aria-pressed="false">Mindset</button>
+                    </div>
+                </section>
+
+                <section class="section wrap" aria-label="Results">
+                    <p class="search-count" id="searchCount" role="status" aria-live="polite"></p>
+                    <div class="results-list" id="searchResults"></div>
+                </section>
+            </main>
+
+            <footer id="site-footer"></footer>
+        </div>
+    </div>
+
+    <div id="site-search" class="search-modal"></div>
+    <div id="site-video" class="video-modal"></div>
+
+    <script src="vendor/gsap/gsap.min.js"></script>
+    <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+    <script src="vendor/gsap/ScrollSmoother.min.js"></script>
+    <script src="vendor/gsap/SplitText.min.js"></script>
+    <script src="vendor/gsap/DrawSVGPlugin.min.js"></script>
+    <script src="JS/data.js"></script>
+    <script src="JavaScript/site.js"></script>
+    <script src="JavaScript/render.js"></script>
+    <script src="JavaScript/motion.js"></script>
+    <script>
+        // Clear button for the big input
+        document.getElementById('pageSearchClear').addEventListener('click', () => {
+            const i = document.getElementById('pageSearchInput');
+            i.value = ''; i.focus();
+            i.dispatchEvent(new Event('input'));
+        });
+    </script>
+</body>
+
+</html>
