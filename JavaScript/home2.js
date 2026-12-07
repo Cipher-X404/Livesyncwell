@@ -22,16 +22,14 @@
           .from(".h2-masthead__ticker", { opacity: 0, duration: 0.6 }, "-=0.6");
     }
 
-    /* ---------- Ticker: seamless marquee ---------- */
-    function initTicker() {
-        var track = document.getElementById("h2Ticker");
+    /* ---------- Ticker + credentials: seamless marquees ---------- */
+    function marquee(track, duration) {
         if (!track || !window.gsap || reduceMotion) return;
-        // duplicate content for seamless loop
         track.innerHTML += track.innerHTML;
         var half = track.scrollWidth / 2;
         gsap.to(track, {
             x: -half,
-            duration: 28,
+            duration: duration,
             ease: "none",
             repeat: -1,
             modifiers: {
@@ -41,6 +39,11 @@
                 }
             }
         });
+    }
+
+    function initTickers() {
+        marquee(document.getElementById("h2Ticker"), 28);
+        marquee(document.getElementById("h2Credentials"), 34);
     }
 
     /* ---------- Index rows: peek image follows cursor ---------- */
@@ -162,6 +165,33 @@
             y: 24, opacity: 0, duration: 0.6, stagger: 0.1, ease: "power2.out",
             scrollTrigger: { trigger: ".h2-journal__grid", start: "top 85%", once: true }
         });
+        // Tiers: staggered rise
+        gsap.from(".h2-tier", {
+            y: 26, opacity: 0, duration: 0.6, stagger: 0.12, ease: "power2.out",
+            scrollTrigger: { trigger: ".h2-tiers__grid", start: "top 85%", once: true }
+        });
+        // Standards: rows cascade, numbers a beat later
+        gsap.from(".h2-standards__item", {
+            y: 22, opacity: 0, duration: 0.55, stagger: 0.1, ease: "power2.out",
+            scrollTrigger: { trigger: ".h2-standards__list", start: "top 85%", once: true }
+        });
+        // Founder letter: portrait clip-reveal + copy rise
+        var letter = document.querySelector(".h2-letter");
+        if (letter) {
+            gsap.from(".h2-letter__portrait", {
+                clipPath: "inset(0 0 100% 0)", duration: 1.1, ease: "power3.out",
+                scrollTrigger: { trigger: letter, start: "top 80%", once: true }
+            });
+            gsap.from(".h2-letter__body > *", {
+                y: 20, opacity: 0, duration: 0.6, stagger: 0.09, ease: "power2.out",
+                scrollTrigger: { trigger: letter, start: "top 78%", once: true }
+            });
+            // Portrait parallax (image is112% tall inside the crop)
+            gsap.fromTo(".h2-letter__portrait img", { yPercent: -6 }, {
+                yPercent: 6, ease: "none",
+                scrollTrigger: { trigger: letter, start: "top bottom", end: "bottom top", scrub: true }
+            });
+        }
         // Manifesto quote: scramble-in once (ScrambleText) or plain fade
         var quote = document.getElementById("h2Manifesto");
         if (quote && window.ScrambleTextPlugin) {
@@ -177,7 +207,7 @@
 
     document.addEventListener("DOMContentLoaded", function () {
         initMasthead();
-        initTicker();
+        initTickers();
         initIndexPeek();
         initProtocol();
         initCounters();

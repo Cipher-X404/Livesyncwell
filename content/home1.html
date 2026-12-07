@@ -3,6 +3,10 @@
 <!-- Hero Section -->
 
         <section class="hero-section">
+            <div class="hero-top">
+                <p class="hero-top__eyebrow">The Biological Command Center</p>
+                <p class="hero-top__line">Three systems. One physician. Run them from here.</p>
+            </div>
             <div class="hero-grid">
 
                 <!-- LEFT COLUMN: CAROUSEL (IMAGES) -->
@@ -86,6 +90,13 @@
         </section>
 
 
+        <!-- Kinetic strip -->
+        <div class="kinetic-strip" aria-hidden="true">
+            <div class="kinetic-strip__track" id="kineticTrack">
+                <span>Evidence over trends</span><em>&mdash;</em><span>Protocols over promises</span><em>&mdash;</em><span>Nutrition</span><em>&mdash;</em><span>Movement</span><em>&mdash;</em><span>Mindset</span><em>&mdash;</em><span>Port Harcourt</span><em>&mdash;</em>
+            </div>
+        </div>
+
         <section class="genre">
             <div class="genre-container">
                 <h1 class="genre-title">Pick a Genre</h1>
@@ -116,6 +127,52 @@
                     </a>
                 </div>
             </div>
+        </section>
+
+        <!-- Method -->
+        <section class="method" aria-labelledby="methodTitle">
+            <div class="method__head">
+                <p class="method__eyebrow">How it works</p>
+                <h2 class="method__title" id="methodTitle">Four moves, then you're running</h2>
+            </div>
+            <ol class="method__steps">
+                <li class="method__step">
+                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="1" x2="64" y2="1" />
+                    </svg>
+                    <span class="method__no">01</span>
+                    <h3>Pick a system</h3>
+                    <p>Nutrition, movement or mindset — start where the friction actually is, not where the
+                        trend is loudest.</p>
+                </li>
+                <li class="method__step">
+                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="1" x2="64" y2="1" />
+                    </svg>
+                    <span class="method__no">02</span>
+                    <h3>Run the numbers</h3>
+                    <p>Zone 2 ranges, protein targets, fasting windows — the calculators the practice uses in
+                        consults, free and on the page.</p>
+                </li>
+                <li class="method__step">
+                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="1" x2="64" y2="1" />
+                    </svg>
+                    <span class="method__no">03</span>
+                    <h3>Read the field notes</h3>
+                    <p>Every protocol on this site is argued in the journal first — trials, trade-offs and the
+                        honest caveats.</p>
+                </li>
+                <li class="method__step">
+                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="1" x2="64" y2="1" />
+                    </svg>
+                    <span class="method__no">04</span>
+                    <h3>Book when stuck</h3>
+                    <p>Seventy-five minutes with Dr. Okonkwo turns the reading into a written, dosed protocol
+                        you can actually keep.</p>
+                </li>
+            </ol>
         </section>
 
         <!-- Latest Articles Section -->
@@ -386,6 +443,26 @@
         </section>
 
         <!-- Video Feature Section -->
+        <!-- Proof strip -->
+        <section class="proof" aria-label="Practice numbers">
+            <div class="proof__item">
+                <p class="proof__value"><span data-count="18">0</span></p>
+                <p class="proof__label">years in clinical practice</p>
+            </div>
+            <div class="proof__item">
+                <p class="proof__value"><span data-count="4000">0</span>+</p>
+                <p class="proof__label">patients consulted</p>
+            </div>
+            <div class="proof__item">
+                <p class="proof__value"><span data-count="3">0</span></p>
+                <p class="proof__label">systems, one protocol</p>
+            </div>
+            <div class="proof__item">
+                <p class="proof__value"><span data-count="0">0</span></p>
+                <p class="proof__label">supplements sold in-house</p>
+            </div>
+        </section>
+
         <section class="video-feature">
             <div class="video-feature__container">
                 <div class="video-feature__media">
@@ -412,6 +489,37 @@
         </section>
 
         <!-- Intermittent Fasting Section -->
+        <!-- Field notes / voices -->
+        <section class="voices" aria-labelledby="voicesTitle">
+            <div class="voices__head">
+                <p class="voices__eyebrow">Field notes</p>
+                <h2 class="voices__title" id="voicesTitle">What patients say eight weeks later</h2>
+            </div>
+            <div class="voices__grid">
+                <figure class="voice">
+                    <blockquote>
+                        <p>"The protocol bent when my posting changed city — instead of collapsing like every
+                            diet I'd tried. That's the first time a plan survived contact with my life."</p>
+                    </blockquote>
+                    <figcaption>Chinedu O. <span>legal counsel, Port Harcourt</span></figcaption>
+                </figure>
+                <figure class="voice">
+                    <blockquote>
+                        <p>"She threw out half my supplement shelf in the first consult and told me exactly which
+                            half. Eight weeks later my numbers agreed with her."</p>
+                    </blockquote>
+                    <figcaption>Ada N. <span>engineer, Rivers State</span></figcaption>
+                </figure>
+                <figure class="voice">
+                    <blockquote>
+                        <p>"I came for the fasting window and stayed for the sleep pressure lecture. My
+                            Garmin data finally matches how I feel."</p>
+                    </blockquote>
+                    <figcaption>Ifeoma K. <span>consultant, virtual round</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
         <section class="topic-section" id="intermittent-fasting">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Intermittent Fasting</h2>
@@ -2384,6 +2492,55 @@
         </section>
 
         <!-- VIDEO MANIFESTO SECTION -->
+        <!-- Doctor band -->
+        <section class="doctor-band" aria-labelledby="doctorBandTitle">
+            <figure class="doctor-band__portrait">
+                <img src="Media/about-doctor.jpg" alt="Dr. Amara Okonkwo" loading="lazy" width="640" height="800">
+            </figure>
+            <div class="doctor-band__body">
+                <p class="doctor-band__eyebrow">Your physician</p>
+                <h2 class="doctor-band__title" id="doctorBandTitle">Dr. Amara Okonkwo</h2>
+                <p class="doctor-band__creds">MBBS, FWACP &middot; internal &amp; lifestyle medicine &middot;
+                    18 years at the bedside</p>
+                <p class="doctor-band__text">The practice behind every protocol on this site: one doctor, one
+                    consulting room on Aba Road, and a bias for plans that survive a bad week. No affiliate links,
+                    no supplement shelf — just the work.</p>
+                <a href="about.html" class="feature-cta">
+                    <span class="feature-cta__text">Meet Dr. Okonkwo</span>
+                    <span class="feature-cta__arrows">
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
+                            aria-hidden="true"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
+                            aria-hidden="true"></i>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Tools band -->
+        <section class="tools-band" aria-labelledby="toolsBandTitle">
+            <div class="tools-band__text">
+                <p class="tools-band__eyebrow">Protocol tools</p>
+                <h2 class="tools-band__title" id="toolsBandTitle">Run the numbers on yourself</h2>
+                <p class="tools-band__lede">Three calculators the practice uses in consults — no email capture,
+                    no accounts. Your inputs never leave the page.</p>
+            </div>
+            <ul class="tools-band__chips" aria-label="Available calculators">
+                <li>Zone 2 heart-rate</li>
+                <li>Protein target</li>
+                <li>Fasting window</li>
+            </ul>
+            <a href="tools.html" class="feature-cta">
+                <span class="feature-cta__text">Open the tools</span>
+                <span class="feature-cta__arrows">
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
+                        aria-hidden="true"></i>
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
+                        aria-hidden="true"></i>
+                </span>
+            </a>
+        </section>
+
         <section class="video-manifesto" id="manifesto" aria-labelledby="video-manifesto-heading">
             <div class="video-manifesto__inner">
                 <h2 id="video-manifesto-heading" class="video-manifesto__title"> Health Made Simple.</h2>
@@ -2583,6 +2740,22 @@
                     </div>
                 </article>
             </div>
-        </section>
+            </section>
 
+        <!-- Closing CTA -->
+        <section class="closing-cta" aria-labelledby="closingCtaTitle">
+            <p class="closing-cta__eyebrow">Begin</p>
+            <h2 class="closing-cta__title" id="closingCtaTitle">Start with a<br>conversation</h2>
+            <p class="closing-cta__sub">Seventy-five minutes, no packages, no auto-renewal. The practice replies
+                within two working days.</p>
+            <a href="contact.html" class="feature-cta">
+                <span class="feature-cta__text">Book a consult</span>
+                <span class="feature-cta__arrows">
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
+                        aria-hidden="true"></i>
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
+                        aria-hidden="true"></i>
+                </span>
+            </a>
+        </section>
 </main>
