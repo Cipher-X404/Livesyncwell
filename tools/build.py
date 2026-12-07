@@ -62,6 +62,10 @@ PAGES = [
          title="Book a Consultation | LifeSyncWell",
          desc="Book a consultation with Dr. Amara Okonkwo in Port Harcourt or request a virtual visit.",
          css=["CSS/contact.css"]),
+    dict(key="tools", out="tools.html", nav="tools", js=["JavaScript/tools.js"],
+         title="Protocol Tools | LifeSyncWell",
+         desc="Zone 2 heart-rate zones, protein targets and fasting windows - three live calculators from the LifeSyncWell practice.",
+         css=["CSS/tools.css"]),
     dict(key="privacy", out="privacy.html", nav="", js=[],
          title="Privacy Policy | LifeSyncWell",
          desc="How LifeSyncWell collects, uses and protects your personal information.",
@@ -104,6 +108,7 @@ def build():
                 .replace("{{TITLE}}", page["title"])
                 .replace("{{DESC}}", page["desc"])
                 .replace("{{PAGE}}", page["key"])
+                .replace("{{OUT}}", page["out"])
                 .replace("{{EXTRA_CSS}}", css_links))
         nav_html = mark_active(NAVBAR, page["nav"])
         page_js = "\n".join(f'<script src="{s}"></script>' for s in page.get("js", []))

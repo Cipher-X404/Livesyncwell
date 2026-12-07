@@ -4,40 +4,6 @@
    (prose from base.css)
    ============================================ */
 
-.privacy-head {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 140px 30px 10px;
-}
-
-.privacy-head__eyebrow {
-  font-size: 0.82rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--color-teal);
-  margin-bottom: 16px;
-}
-
-.privacy-head__title {
-  font-family: var(--font-heading);
-  font-weight: 400;
-  font-size: clamp(2.4rem, 5vw, 3.8rem);
-  line-height: 1.05;
-  color: var(--color-text-heading);
-}
-
-.privacy-head__updated {
-  margin-top: 18px;
-  font-size: 0.92rem;
-  color: var(--color-text-muted);
-}
-
-.privacy-body {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 30px 30px 90px;
-}
-
 
 /* ---------- Legal structure ---------- */
 .legal-hero {
@@ -122,13 +88,3 @@
   color: var(--color-text-body);
 }
 
-@media (max-width: 575px) {
-  .privacy-head,
-  .privacy-body {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-  .privacy-head {
-    padding-top: 120px;
-  }
-}

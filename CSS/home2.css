@@ -649,10 +649,6 @@ body[data-page="home2"] .search-modal__hints {
   margin-top: 40px;
 }
 
-/* ---------- Footer: keep dark continuity ---------- */
-body[data-page="home2"] .site-footer {
-  background: #0a100e;
-}
 
 /* ============================================
    RESPONSIVE

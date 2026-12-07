@@ -250,27 +250,6 @@
   color: var(--color-text-heading);
 }
 
-/* ---------- CTA ---------- */
-.article-cta {
-  max-width: 700px;
-  margin: 60px auto 0;
-  padding: 60px 30px;
-  text-align: center;
-}
-
-.article-cta__title {
-  font-family: var(--font-heading);
-  font-weight: 400;
-  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
-  color: var(--color-text-heading);
-}
-
-.article-cta__text {
-  margin: 14px auto 30px;
-  color: var(--color-text-body);
-  line-height: 1.7;
-  max-width: 48ch;
-}
 
 /* ---------- Responsive ---------- */
 
@@ -440,8 +419,7 @@
 @media (max-width: 767px) {
   .article-hero,
   .article-figure--hero,
-  .article-layout,
-  .article-cta {
+  .article-layout {
     padding-left: 20px;
     padding-right: 20px;
   }
@@ -451,5 +429,96 @@
   .article-author-card {
     flex-direction: column;
     text-align: center;
+  }
+}
+
+/* ---------- Print button ---------- */
+.article-print {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid var(--border-medium);
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.article-print:hover,
+.article-print:focus-visible {
+  color: var(--color-text-heading);
+}
+
+.article-print:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+/* ---------- Print styles ---------- */
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  .navbar,
+  .progress-bar,
+  .search-modal,
+  .fcf-root,
+  .skip-link,
+  .article-print,
+  .article-toc,
+  .mobile-menu-btn {
+    display: none !important;
+  }
+
+  * {
+    box-shadow: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  body {
+    background: #ffffff;
+  }
+
+  .article-hero {
+    padding-top: 0;
+  }
+
+  .article-hero__title {
+    font-size: 26pt;
+  }
+
+  .article-figure img {
+    max-height: 90mm;
+    object-fit: cover;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  figure,
+  blockquote,
+  .article-callout,
+  .article-quote,
+  .article-author-card {
+    break-inside: avoid;
+  }
+
+  .article-body a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .article-body a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: #555555;
   }
 }

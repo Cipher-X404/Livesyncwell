@@ -1,0 +1,336 @@
+/* ============================================
+   LifeSyncWell - tools.css
+   Protocol Tools: hero, three calculator
+   cards, results, disclaimer note.
+   ============================================ */
+
+/* ---------- Hero ---------- */
+.tools-hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 150px 30px 54px;
+}
+
+.tools-hero__eyebrow {
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-bottom: 18px;
+}
+
+.tools-hero__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(2.7rem, 6vw, 4.6rem);
+  line-height: 1.03;
+  color: var(--color-text-heading);
+}
+
+.tools-hero__lede {
+  margin-top: 22px;
+  color: var(--color-text-body);
+  line-height: 1.75;
+  max-width: 58ch;
+  font-size: 1.05rem;
+}
+
+/* ---------- Cards ---------- */
+.tool-card {
+  max-width: 1200px;
+  margin: 0 auto 34px;
+  padding: 38px 38px 42px;
+  background: var(--color-bg-white, #ffffff);
+  border: 1px solid var(--border-light, #e4e9e7);
+  border-radius: 16px;
+}
+
+.tool-card__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid var(--border-light, #e4e9e7);
+}
+
+.tool-card__index {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--color-teal);
+  padding-top: 4px;
+}
+
+.tool-card__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  color: var(--color-text-heading);
+  line-height: 1.15;
+}
+
+.tool-card__sub {
+  margin-top: 8px;
+  color: var(--color-text-muted);
+  font-size: 0.97rem;
+  line-height: 1.6;
+  max-width: 58ch;
+}
+
+.tool-card__body {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 44px;
+  padding-top: 30px;
+  align-items: start;
+}
+
+/* ---------- Inputs ---------- */
+.tool-card__inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tool-field label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--color-text-heading);
+  margin-bottom: 8px;
+}
+
+.tool-field__opt {
+  font-weight: 400;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.tool-field input,
+.tool-field select {
+  width: 100%;
+  border: 1px solid var(--border-medium, #cfd8d5);
+  border-radius: 6px;
+  background: #ffffff;
+  padding: 0.9rem 1.05rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text-body);
+  transition: border-color 0.2s ease;
+}
+
+.tool-field input:focus,
+.tool-field select:focus {
+  outline: none;
+  border-color: var(--color-teal);
+}
+
+.tool-field__combo {
+  display: flex;
+  gap: 10px;
+}
+
+.tool-field__combo input {
+  flex: 1;
+}
+
+.tool-field__combo select {
+  width: 92px;
+}
+
+/* number-input spinners: keep them quiet */
+.tool-field input[type="number"]::-webkit-outer-spin-button,
+.tool-field input[type="number"]::-webkit-inner-spin-button {
+  opacity: 0.5;
+}
+
+/* ---------- Results ---------- */
+.tool-card__result {
+  background: var(--bg-subtle, #f4f8f7);
+  border-radius: 12px;
+  padding: 30px 34px;
+}
+
+.tool-result__label {
+  font-size: 0.8rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+
+.tool-result__figure {
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  line-height: 1.05;
+  color: var(--color-text-heading);
+  font-variant-numeric: tabular-nums;
+}
+
+.tool-result__dash {
+  color: var(--color-teal);
+  margin: 0 0.14em;
+  font-weight: 400;
+}
+
+.tool-result__unit {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  margin-left: 0.5em;
+  letter-spacing: 0.04em;
+}
+
+.tool-result__figure--time {
+  font-size: clamp(1.9rem, 4vw, 2.9rem);
+}
+
+.tool-result__figure--time .tool-result__fast {
+  color: var(--color-teal);
+}
+
+.tool-result__split {
+  margin-top: 12px;
+  font-size: 1.02rem;
+  color: var(--color-text-heading);
+}
+
+.tool-result__note {
+  margin-top: 14px;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  max-width: 52ch;
+}
+
+/* Zone bar — heart-rate reserve scale, zone pinned at 60–70% */
+.z2-bar {
+  position: relative;
+  height: 10px;
+  margin-top: 20px;
+  border-radius: 6px;
+  background: #e2e9e7;
+  overflow: hidden;
+}
+
+.z2-bar__zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 60%;
+  width: 10%;
+  background: var(--color-teal);
+}
+
+/* ---------- Note ---------- */
+.tools-note {
+  max-width: 1200px;
+  margin: 46px auto 0;
+  padding: 44px 38px;
+  background: var(--bg-deep, #0e1513);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.tools-note__text h2 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.tools-note__text p {
+  color: var(--color-white-muted, #b8c4c1);
+  line-height: 1.7;
+  font-size: 0.97rem;
+  max-width: 62ch;
+}
+
+.tools-note__actions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-shrink: 0;
+}
+
+.tools-note__ghost {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  padding-bottom: 4px;
+  transition: border-color 0.25s ease;
+}
+
+.tools-note__ghost:hover {
+  border-color: #ffffff;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .tool-card__body {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .tool-card__inputs {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .tool-field {
+    flex: 1 1 220px;
+  }
+}
+
+@media (max-width: 767px) {
+  .tools-hero {
+    padding: 130px 20px 40px;
+  }
+
+  .tool-card {
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 28px 22px 32px;
+  }
+
+  .tool-card__head {
+    gap: 14px;
+  }
+
+  .tool-card__inputs {
+    flex-direction: column;
+  }
+
+  .tool-card__result {
+    padding: 24px 22px;
+  }
+
+  .tools-note {
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 34px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 26px;
+  }
+
+  .tools-note__actions {
+    flex-wrap: wrap;
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .tool-field input,
+  .tool-field select,
+  .tools-note__ghost {
+    transition: none;
+  }
+}

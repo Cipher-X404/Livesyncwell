@@ -68,6 +68,10 @@
     }
 
     document.addEventListener("DOMContentLoaded", function () {
+        var printBtn = document.getElementById("articlePrint");
+        if (printBtn) {
+            printBtn.addEventListener("click", function () { window.print(); });
+        }
         initHero();
         initTocSpy();
         initReveals();

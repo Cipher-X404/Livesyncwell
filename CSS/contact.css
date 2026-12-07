@@ -38,46 +38,6 @@
   max-width: 42ch;
 }
 
-.contact-channels {
-  margin-top: 40px;
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
-}
-
-.contact-channels li {
-  display: flex;
-  gap: 14px;
-  align-items: flex-start;
-}
-
-.contact-channels i {
-  font-size: 1.5rem;
-  color: var(--color-teal);
-  line-height: 1.2;
-}
-
-.contact-channels strong {
-  display: block;
-  font-size: 0.95rem;
-  color: var(--color-text-heading);
-  margin-bottom: 3px;
-}
-
-.contact-channels span,
-.contact-channels a {
-  font-size: 0.95rem;
-  color: var(--color-text-body);
-  text-decoration: none;
-  line-height: 1.5;
-}
-
-.contact-channels a:hover {
-  color: var(--color-teal-dark);
-  text-decoration: underline;
-}
-
 /* ---------- Form ---------- */
 .contact-form-wrap {
   background: var(--color-bg-subtle);
@@ -103,7 +63,6 @@
   color: var(--color-text-heading);
 }
 
-.contact-field .search-input,
 .contact-field select,
 .contact-field textarea {
   width: 100%;
@@ -131,7 +90,6 @@
   padding-right: 42px;
 }
 
-.contact-field .search-input:focus,
 .contact-field select:focus,
 .contact-field textarea:focus {
   outline: none;

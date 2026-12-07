@@ -1,0 +1,151 @@
+<main id="main-content">
+
+    <!-- Tools hero -->
+    <section class="tools-hero">
+        <p class="tools-hero__eyebrow">Protocol Tools</p>
+        <h1 class="tools-hero__title">Run the numbers<br>on yourself</h1>
+        <p class="tools-hero__lede">Three calculators the practice uses in consults — heart-rate zones, protein
+            targets and fasting windows. No email capture, no accounts. Your inputs never leave this page.</p>
+    </section>
+
+    <!-- Tool: Zone 2 -->
+    <section class="tool-card" id="tool-zone2" data-reveal>
+        <header class="tool-card__head">
+            <span class="tool-card__index">01</span>
+            <div>
+                <h2 class="tool-card__title">Zone 2 heart-rate</h2>
+                <p class="tool-card__sub">Karvonen method — zones built from your own heart-rate reserve, not a
+                    population guess.</p>
+            </div>
+        </header>
+
+        <div class="tool-card__body">
+            <div class="tool-card__inputs">
+                <div class="tool-field">
+                    <label for="z2-age">Age</label>
+                    <input type="number" id="z2-age" min="16" max="99" step="1" value="34" inputmode="numeric">
+                </div>
+                <div class="tool-field">
+                    <label for="z2-rhr">Resting heart rate <span class="tool-field__opt">on waking, bpm</span></label>
+                    <input type="number" id="z2-rhr" min="35" max="110" step="1" value="62" inputmode="numeric">
+                </div>
+            </div>
+
+            <div class="tool-card__result" aria-live="polite">
+                <p class="tool-result__label">Zone 2 range</p>
+                <p class="tool-result__figure"><span id="z2-low">—</span><span class="tool-result__dash">–</span><span
+                        id="z2-high">—</span><span class="tool-result__unit">bpm</span></p>
+                <div class="z2-bar" aria-hidden="true">
+                    <div class="z2-bar__zone" id="z2-zone"></div>
+                </div>
+                <p class="tool-result__note" id="z2-note">60–70% of your heart-rate reserve — conversational pace,
+                    nasal-breathing able.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool: Protein -->
+    <section class="tool-card" id="tool-protein" data-reveal>
+        <header class="tool-card__head">
+            <span class="tool-card__index">02</span>
+            <div>
+                <h2 class="tool-card__title">Protein target</h2>
+                <p class="tool-card__sub">Per-kilogram intake from the current sports-nutrition literature, split
+                    into practical meals.</p>
+            </div>
+        </header>
+
+        <div class="tool-card__body">
+            <div class="tool-card__inputs">
+                <div class="tool-field">
+                    <label for="pr-weight">Body weight</label>
+                    <div class="tool-field__combo">
+                        <input type="number" id="pr-weight" min="30" max="250" step="0.1" value="72" inputmode="decimal">
+                        <select id="pr-unit" aria-label="Weight unit">
+                            <option value="kg" selected>kg</option>
+                            <option value="lb">lb</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="tool-field">
+                    <label for="pr-load">Training load</label>
+                    <select id="pr-load">
+                        <option value="1.2">Mostly desk-based</option>
+                        <option value="1.6" selected>Training 3–4× / week</option>
+                        <option value="1.8">Training 5–6× / week</option>
+                        <option value="2.2">Athlete / leaning out</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="tool-card__result" aria-live="polite">
+                <p class="tool-result__label">Daily target</p>
+                <p class="tool-result__figure"><span id="pr-total">—</span><span class="tool-result__unit">g / day</span>
+                </p>
+                <p class="tool-result__split" id="pr-split">—</p>
+                <p class="tool-result__note">Spread across 3–4 feeds; leucine-rich sources first after training.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool: Fasting window -->
+    <section class="tool-card" id="tool-fasting" data-reveal>
+        <header class="tool-card__head">
+            <span class="tool-card__index">03</span>
+            <div>
+                <h2 class="tool-card__title">Fasting window</h2>
+                <p class="tool-card__sub">Anchor your eating window to the day you actually live — pick a protocol
+                    and a first-meal time.</p>
+            </div>
+        </header>
+
+        <div class="tool-card__body">
+            <div class="tool-card__inputs">
+                <div class="tool-field">
+                    <label for="fa-protocol">Protocol</label>
+                    <select id="fa-protocol">
+                        <option value="14">14:10 — gentle (beginner)</option>
+                        <option value="16" selected>16:8 — the standard</option>
+                        <option value="18">18:6 — tightened</option>
+                        <option value="20">20:4 — warrior</option>
+                        <option value="23">23:1 — one meal</option>
+                    </select>
+                </div>
+                <div class="tool-field">
+                    <label for="fa-start">First meal at</label>
+                    <input type="time" id="fa-start" value="12:00">
+                </div>
+            </div>
+
+            <div class="tool-card__result" aria-live="polite">
+                <p class="tool-result__label">Your day</p>
+                <p class="tool-result__figure tool-result__figure--time"><span id="fa-eat">—</span><span
+                        class="tool-result__dash">·</span><span id="fa-fast" class="tool-result__fast">—</span></p>
+                <p class="tool-result__split" id="fa-summary">—</p>
+                <p class="tool-result__note">Fast with water, black coffee or plain tea. Break the fast with protein,
+                    not sugar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Note + CTAs -->
+    <section class="tools-note" data-reveal>
+        <div class="tools-note__text">
+            <h2>These are estimates, not prescriptions.</h2>
+            <p>Formulas are population averages — useful for starting points, not for medical decisions. If you have
+                a cardiovascular condition, are pregnant, or take blood-pressure medication, talk to Dr. Okonkwo
+                before changing your training zones or eating window.</p>
+        </div>
+        <div class="tools-note__actions">
+            <a href="contact.html" class="feature-cta">
+                <span class="feature-cta__text">Book a consult</span>
+                <span class="feature-cta__arrows">
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one" aria-hidden="true"></i>
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two" aria-hidden="true"></i>
+                </span>
+            </a>
+            <a href="journal.html" class="tools-note__ghost">Read the journal</a>
+        </div>
+    </section>
+
+</main>

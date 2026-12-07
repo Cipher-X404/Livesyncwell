@@ -115,12 +115,78 @@
     }
 
     /* ---------- Search (routes to journal) ---------- */
+    /* ---------- Search (modal + live suggestions + "/" shortcut) ---------- */
+    var SEARCH_INDEX = [
+        { t: "Protocol Tools — Zone 2, protein & fasting calculators", u: "tools.html", k: "tools calculator zone 2 heart rate protein target fasting window karvonen bpm" },
+        { t: "The Microbiome Revolution: How Your Gut Controls Your Brain", u: "article.html", k: "microbiome gut brain axis article research" },
+        { t: "The 16:8 Protocol: Autophagy Beyond Weight Loss", u: "journal.html?q=16%3A8", k: "16 8 intermittent fasting autophagy nutrition" },
+        { t: "Zone 2 Is Boring. That's the Point.", u: "journal.html?q=Zone%202", k: "zone 2 cardio boring endurance movement" },
+        { t: "Sleep Pressure: The Only Sleep Hygiene That Matters", u: "journal.html?q=Sleep%20Pressure", k: "sleep pressure hygiene mindset recovery" },
+        { t: "Muscle After 40: Protein Timing Revisited", u: "journal.html?q=Muscle%20After%2040", k: "muscle protein timing age nutrition" },
+        { t: "The Garlic & Honey Question", u: "journal.html?q=Garlic", k: "garlic honey nutrition folk remedy" },
+        { t: "Posture Is a Capacity Problem, Not a Position Problem", u: "journal.html?q=Posture", k: "posture capacity movement desk" },
+        { t: "Digital Minimalism, Practically", u: "journal.html?q=Digital%20Minimalism", k: "digital minimalism phone focus mindset" },
+        { t: "Type 5 Diabetes: Reading the Study Carefully", u: "journal.html?q=Type%205%20Diabetes", k: "type 5 diabetes research study nutrition" },
+        { t: "Nutrition Architecture", u: "nutrition.html", k: "nutrition fasting protein gut metabolic page" },
+        { t: "Body Engineering", u: "movement.html", k: "movement strength hypertrophy zone 2 hiit posture page" },
+        { t: "Cognitive OS", u: "mindset.html", k: "mindset deep work sleep flow focus page" },
+        { t: "The Journal", u: "journal.html", k: "journal articles field notes archive" },
+        { t: "About Dr. Amara Okonkwo", u: "about.html", k: "about doctor founder amara okonkwo physician port harcourt" },
+        { t: "Book a Consultation", u: "contact.html", k: "contact book consultation appointment consult" },
+        { t: "After Hours — Home Style 2", u: "home-2.html", k: "home 2 after hours editorial dark" },
+        { t: "Home Style 1 — Command Center", u: "index.html", k: "home 1 command center" },
+        { t: "Privacy Policy", u: "privacy.html", k: "privacy policy legal data" }
+    ];
+
     function initSearch() {
         var searchBtn = document.getElementById("searchBtn");
         var searchModal = document.getElementById("searchModal");
         var searchInput = document.getElementById("searchInput");
         var searchClose = document.getElementById("searchClose");
         if (!searchBtn || !searchModal) return null;
+
+        var suggests = document.createElement("div");
+        suggests.className = "search-suggests";
+        suggests.setAttribute("role", "listbox");
+        var content = searchModal.querySelector(".search-modal__content");
+        var hints = searchModal.querySelector(".search-modal__hints");
+        if (content && hints) content.insertBefore(suggests, hints);
+
+        var rows = [];
+        var active = -1;
+
+        function clearSuggests() {
+            suggests.innerHTML = "";
+            rows = [];
+            active = -1;
+        }
+
+        function renderSuggests(q) {
+            clearSuggests();
+            if (!q) return;
+            var lq = q.toLowerCase();
+            var matches = SEARCH_INDEX.filter(function (item) {
+                return (item.t + " " + item.k).toLowerCase().indexOf(lq) !== -1;
+            }).slice(0, 6);
+            matches.forEach(function (item, i) {
+                var a = document.createElement("a");
+                a.className = "search-suggest";
+                a.href = item.u;
+                a.setAttribute("role", "option");
+                a.innerHTML = '<i class="ri-arrow-right-up-line" aria-hidden="true"></i>' +
+                    '<span class="search-suggest__t"></span>';
+                a.querySelector(".search-suggest__t").textContent = item.t;
+                a.addEventListener("mouseenter", function () { setActive(i); });
+                suggests.appendChild(a);
+                rows.push(a);
+            });
+            if (rows.length) setActive(0);
+        }
+
+        function setActive(i) {
+            active = i;
+            rows.forEach(function (r, j) { r.classList.toggle("is-active", j === i); });
+        }
 
         function openSearch() {
             searchModal.classList.add("active");
@@ -131,6 +197,7 @@
             searchModal.classList.remove("active");
             document.body.style.overflow = "";
             searchInput.value = "";
+            clearSuggests();
         }
 
         searchBtn.addEventListener("click", openSearch);
@@ -140,9 +207,22 @@
         });
 
         if (searchInput) {
+            searchInput.addEventListener("input", function () {
+                renderSuggests((searchInput.value || "").trim().slice(0, 200));
+            });
             searchInput.addEventListener("keydown", function (e) {
-                if (e.key === "Enter") {
+                if (e.key === "ArrowDown" && rows.length) {
                     e.preventDefault();
+                    setActive((active + 1) % rows.length);
+                } else if (e.key === "ArrowUp" && rows.length) {
+                    e.preventDefault();
+                    setActive((active - 1 + rows.length) % rows.length);
+                } else if (e.key === "Enter") {
+                    e.preventDefault();
+                    if (active >= 0 && rows[active]) {
+                        window.location.assign(rows[active].href);
+                        return;
+                    }
                     var q = (searchInput.value || "").trim().slice(0, 200);
                     if (q.length > 0) {
                         window.location.assign("journal.html?q=" + encodeURIComponent(q));
@@ -150,6 +230,17 @@
                 }
             });
         }
+
+        /* "/" opens search from anywhere (unless already typing) */
+        document.addEventListener("keydown", function (e) {
+            if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
+            if (searchModal.classList.contains("active")) return;
+            var el = document.activeElement;
+            if (el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable)) return;
+            e.preventDefault();
+            openSearch();
+        });
+
         return { closeSearch: closeSearch, searchModal: searchModal };
     }
 
@@ -182,19 +273,6 @@
         }
     }
 
-    /* ---------- Footer ECG signature (DrawSVG) ---------- */
-    function initFooterECG() {
-        var path = document.querySelector(".site-footer__ecg-path");
-        if (!path || !window.gsap || !window.DrawSVGPlugin) return;
-        if (reduceMotion) return;
-        gsap.from(path, {
-            drawSVG: "0%",
-            duration: 1.6,
-            ease: "power2.inOut",
-            scrollTrigger: { trigger: ".site-footer", start: "top 92%", once: true }
-        });
-    }
-
     /* ---------- Anchor scrolling (same-page + cross-page hashes) ---------- */
     function initAnchors() {
         if (!window.gsap || !window.ScrollToPlugin || reduceMotion) return;
@@ -222,7 +300,6 @@
         var navbar = initNavbar();
         var search = initSearch();
         initInsights();
-        initFooterECG();
         initAnchors();
 
         document.addEventListener("keydown", function (e) {
