@@ -1,0 +1,403 @@
+/* ============================================
+   LifeSyncWell - about.css
+   Editorial profile: split hero, letter,
+   credentials ledger, method, pull quote.
+   ============================================ */
+
+/* ---------- Hero ---------- */
+.about-hero {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 140px 30px 70px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 60px;
+  align-items: end;
+}
+
+.about-hero__eyebrow {
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-bottom: 20px;
+}
+
+.about-hero__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--color-text-heading);
+}
+
+.about-hero__role {
+  margin-top: 22px;
+  font-size: 1.05rem;
+  color: var(--color-text-body);
+}
+
+.about-hero__facts {
+  list-style: none;
+  margin-top: 38px;
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+
+.about-hero__facts li {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.45;
+  max-width: 14ch;
+}
+
+.about-hero__facts span {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--color-teal);
+  line-height: 1.1;
+  margin-bottom: 4px;
+}
+
+.about-hero__portrait {
+  margin: 0;
+  position: relative;
+}
+
+.about-hero__portrait img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 4px;
+  display: block;
+}
+
+.about-hero__portrait figcaption {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Letter ---------- */
+.about-letter {
+  background: var(--color-bg-subtle);
+  margin-top: 30px;
+}
+
+.about-letter__inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 90px 30px;
+}
+
+.about-letter__lede {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.35;
+  color: var(--color-text-heading);
+  margin-bottom: 34px;
+}
+
+.about-letter__body p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--color-text-body);
+  margin-bottom: 1.4em;
+}
+
+.about-letter__quote {
+  margin: 44px 0 0;
+  padding: 0;
+  border: none;
+}
+
+.about-letter__quote p {
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  line-height: 1.45;
+  color: var(--color-teal-dark);
+}
+
+.about-letter__sign {
+  margin-top: 22px;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Credentials ledger ---------- */
+.about-ledger {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 90px 30px;
+}
+
+.about-ledger__title {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  color: var(--color-text-heading);
+  margin-bottom: 40px;
+}
+
+.about-ledger__list {
+  margin: 0;
+}
+
+.about-ledger__row {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 28px;
+  padding: 22px 0;
+  border-top: 1px solid var(--border-light);
+}
+
+.about-ledger__row:last-child {
+  border-bottom: 1px solid var(--border-light);
+}
+
+.about-ledger__row dt {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--color-teal);
+}
+
+.about-ledger__row dd {
+  margin: 0;
+}
+
+.about-ledger__row strong {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--color-text-heading);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.about-ledger__row span {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+/* ---------- Method ---------- */
+.about-method {
+  background: var(--color-text-heading);
+  color: #ffffff;
+}
+
+.about-method__head,
+.about-method__steps {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-method__head {
+  padding: 80px 30px 10px;
+}
+
+.about-method__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+}
+
+.about-method__lede {
+  margin-top: 14px;
+  color: #a8b4b0;
+  max-width: 52ch;
+  line-height: 1.65;
+}
+
+.about-method__steps {
+  list-style: none;
+  padding: 40px 30px 90px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px;
+  counter-reset: none;
+}
+
+.about-method__step {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about-method__num {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--color-teal);
+}
+
+.about-method__step h3 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+}
+
+.about-method__step p {
+  color: #a8b4b0;
+  line-height: 1.7;
+  font-size: 0.97rem;
+}
+
+/* ---------- Pull quote ---------- */
+.about-pull {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 90px 30px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-pull__figure {
+  margin: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+}
+
+.about-pull__figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-pull__quote p {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3vw, 2.3rem);
+  line-height: 1.35;
+  color: var(--color-text-heading);
+}
+
+/* ---------- Life ---------- */
+.about-life {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px 30px 90px;
+}
+
+.about-life__title {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  color: var(--color-text-heading);
+  margin-bottom: 36px;
+}
+
+.about-life__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.about-life__grid h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-teal-dark);
+  margin-bottom: 10px;
+}
+
+.about-life__grid p {
+  color: var(--color-text-body);
+  line-height: 1.7;
+  font-size: 0.97rem;
+}
+
+/* ---------- CTA ---------- */
+.about-cta {
+  background: var(--color-teal-light);
+}
+
+.about-cta__inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  text-align: center;
+}
+
+.about-cta__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  color: var(--color-text-heading);
+}
+
+.about-cta__text {
+  margin-top: 14px;
+  color: var(--color-text-body);
+  line-height: 1.65;
+}
+
+.about-cta__actions {
+  margin-top: 32px;
+  display: flex;
+  gap: 26px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.about-cta__secondary {
+  color: var(--color-teal-dark);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease;
+}
+
+.about-cta__secondary:hover {
+  color: var(--color-text-heading);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1023px) {
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 120px;
+  }
+  .about-hero__portrait {
+    max-width: 520px;
+  }
+  .about-method__steps {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .about-pull {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .about-life__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 575px) {
+  .about-hero__facts {
+    gap: 22px;
+  }
+  .about-ledger__row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .about-letter__inner,
+  .about-ledger {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+}

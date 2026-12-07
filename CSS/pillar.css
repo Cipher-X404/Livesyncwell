@@ -1,0 +1,190 @@
+/* ============================================
+   LifeSyncWell - pillar.css
+   Shared by nutrition / movement / mindset:
+   split hero, sticky topic index, CTA band.
+   (topic-section + article-card come from base.css)
+   ============================================ */
+
+/* ---------- Hero ---------- */
+.pillar-hero {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 140px 30px 50px;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.pillar-hero__eyebrow {
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-bottom: 18px;
+}
+
+.pillar-hero__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 5.5vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+  color: var(--color-text-heading);
+}
+
+.pillar-hero__lede {
+  margin-top: 22px;
+  font-size: 1.06rem;
+  line-height: 1.75;
+  color: var(--color-text-body);
+  max-width: 46ch;
+}
+
+.pillar-hero__stats {
+  margin: 36px 0 0;
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+
+.pillar-hero__stats > div {
+  min-width: 130px;
+}
+
+.pillar-hero__stats dt {
+  font-family: var(--font-heading);
+  font-size: 1.9rem;
+  color: var(--color-teal);
+  line-height: 1.1;
+}
+
+.pillar-hero__stats dd {
+  margin: 6px 0 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  max-width: 18ch;
+}
+
+.pillar-hero__figure {
+  margin: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+}
+
+.pillar-hero__figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- Sticky topic index ---------- */
+.pillar-index {
+  position: sticky;
+  top: var(--navbar-height-scrolled, 70px);
+  z-index: 60;
+  background: rgba(250, 251, 252, 0.96);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.pillar-index ol {
+  list-style: none;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.pillar-index ol::-webkit-scrollbar {
+  display: none;
+}
+
+.pillar-index a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 14px;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+  min-height: 44px;
+}
+
+.pillar-index a i {
+  font-size: 1.05rem;
+}
+
+.pillar-index a:hover {
+  color: var(--color-text-heading);
+}
+
+.pillar-index a.is-active {
+  color: var(--color-teal);
+  border-bottom-color: var(--color-teal);
+}
+
+/* ---------- Pillar CTA ---------- */
+.pillar-cta {
+  background: var(--color-bg-subtle);
+  margin-top: 40px;
+}
+
+.pillar-cta__inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  text-align: center;
+}
+
+.pillar-cta__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  color: var(--color-text-heading);
+}
+
+.pillar-cta__text {
+  margin: 16px auto 32px;
+  color: var(--color-text-body);
+  line-height: 1.7;
+  max-width: 52ch;
+}
+
+.pillar-cta .feature-cta {
+  display: inline-flex;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1023px) {
+  .pillar-hero {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-top: 120px;
+  }
+  .pillar-hero__figure {
+    order: -1;
+  }
+}
+
+@media (max-width: 575px) {
+  .pillar-hero__stats {
+    gap: 22px;
+  }
+  .pillar-hero__stats > div {
+    min-width: calc(50% - 11px);
+  }
+  .pillar-index a span {
+    font-size: 0.82rem;
+  }
+}
