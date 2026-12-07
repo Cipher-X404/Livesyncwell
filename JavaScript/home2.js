@@ -192,6 +192,15 @@
                 scrollTrigger: { trigger: letter, start: "top bottom", end: "bottom top", scrub: true }
             });
         }
+        // Coffee support: body rise + cup pop
+        gsap.from(".h2-coffee__body > *", {
+            y: 20, opacity: 0, duration: 0.6, stagger: 0.09, ease: "power2.out",
+            scrollTrigger: { trigger: ".h2-coffee", start: "top 85%", once: true }
+        });
+        gsap.from(".h2-coffee__cup", {
+            scale: 0.85, opacity: 0, duration: 0.7, ease: "power2.out",
+            scrollTrigger: { trigger: ".h2-coffee", start: "top 80%", once: true }
+        });
         // Manifesto quote: scramble-in once (ScrambleText) or plain fade
         var quote = document.getElementById("h2Manifesto");
         if (quote && window.ScrambleTextPlugin) {

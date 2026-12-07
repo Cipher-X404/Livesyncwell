@@ -2286,3 +2286,294 @@ button {
     scroll-behavior: auto !important;
   }
 }
+
+
+/* ============================================
+   NEWSLETTER MODAL
+   ============================================ */
+.nl-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2100;
+  background: rgba(26, 32, 44, 0.55);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-smooth), visibility var(--transition-smooth);
+}
+
+.nl-modal.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.nl-modal__card {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  background: var(--color-bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: 18px;
+  padding: 44px 42px 40px;
+  transform: translateY(18px) scale(0.98);
+  transition: transform var(--transition-smooth);
+}
+
+.nl-modal.active .nl-modal__card {
+  transform: translateY(0) scale(1);
+}
+
+.nl-modal__close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  color: var(--color-text-muted);
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nl-modal__close:hover {
+  background: var(--color-bg-subtle);
+  color: var(--color-text-heading);
+}
+
+.nl-modal__eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-bottom: 14px;
+}
+
+.nl-modal__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  line-height: 1.06;
+  color: var(--color-text-heading);
+  margin-bottom: 14px;
+}
+
+.nl-modal__text {
+  color: var(--color-text-muted);
+  font-size: 0.97rem;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.nl-modal__field {
+  display: flex;
+  gap: 10px;
+}
+
+.nl-modal__field input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--border-medium);
+  border-radius: 8px;
+  padding: 0.9rem 1.05rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text-body);
+  background: #ffffff;
+  transition: border-color 0.2s ease;
+}
+
+.nl-modal__field input:focus {
+  outline: none;
+  border-color: var(--color-teal);
+}
+
+.nl-modal__submit {
+  border: none;
+  border-radius: 8px;
+  padding: 0 1.5rem;
+  background: var(--color-teal);
+  color: #ffffff;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.nl-modal__submit:hover {
+  background: var(--color-teal-dark);
+}
+
+.nl-modal__error {
+  margin-top: 10px;
+  font-size: 0.88rem;
+  color: #b42318;
+}
+
+.nl-modal__consent {
+  margin-top: 14px;
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+}
+
+.nl-modal__success {
+  text-align: center;
+  padding: 14px 0 6px;
+}
+
+.nl-modal__check {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px;
+  display: block;
+}
+
+.nl-modal__check circle,
+.nl-modal__check path {
+  fill: none;
+  stroke: var(--color-teal);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nl-modal__success p {
+  color: var(--color-text-body);
+  font-size: 1.02rem;
+}
+
+.nl-modal__success strong {
+  color: var(--color-text-heading);
+}
+
+@media (max-width: 575px) {
+  .nl-modal__card {
+    padding: 36px 24px 30px;
+  }
+
+  .nl-modal__field {
+    flex-direction: column;
+  }
+
+  .nl-modal__submit {
+    padding: 0.95rem 1.5rem;
+  }
+}
+
+
+/* ============================================
+   FLOATING COFFEE BUTTON
+   ============================================ */
+.coffee-fab {
+  position: fixed;
+  right: 26px;
+  bottom: 26px;
+  z-index: 1500;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--color-teal);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: background-color 0.25s ease;
+  will-change: transform;
+}
+
+.coffee-fab:hover,
+.coffee-fab:focus-visible {
+  background: var(--color-teal-dark);
+}
+
+.coffee-fab:focus-visible {
+  outline: 3px solid var(--color-teal);
+  outline-offset: 3px;
+}
+
+.coffee-fab__svg {
+  width: 34px;
+  height: 34px;
+}
+
+.cf-draw {
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+.coffee-fab__tip {
+  position: absolute;
+  right: calc(100% + 14px);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  background: var(--color-text-heading);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  padding: 8px 14px;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.coffee-fab__tip::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 6px solid transparent;
+  border-left-color: var(--color-text-heading);
+}
+
+.coffee-fab:hover .coffee-fab__tip,
+.coffee-fab:focus-visible .coffee-fab__tip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+@media (max-width: 575px) {
+  .coffee-fab {
+    right: 18px;
+    bottom: 18px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .coffee-fab__svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .coffee-fab__tip {
+    display: none;
+  }
+}
+
+
+/* ============================================
+   CROSS-PAGE ANCHOR LANDING (fixed navbar)
+   ============================================ */
+:where(section, h1, h2, h3, article)[id] {
+  scroll-margin-top: 110px;
+}

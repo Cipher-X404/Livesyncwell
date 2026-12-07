@@ -1,0 +1,122 @@
+<main id="main-content">
+
+    <!-- Coffee hero -->
+    <section class="coffee-hero">
+        <p class="coffee-hero__eyebrow">Support the practice</p>
+        <h1 class="coffee-hero__title">Buy the doctor<br>a coffee</h1>
+        <p class="coffee-hero__lede">LifeSyncWell runs on writing, not advertising. No sponsored posts, no
+            supplement shelf, no affiliate links — readers fund the journal. Five dollars buys an hour of
+            research and a very average flat white.</p>
+
+        <div class="coffee-hero__cup" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none">
+                <path class="cc-draw" d="M24 46 H86 V70 C86 87.7 71.7 102 54 102 C36.3 102 22 87.7 22 70 V46" />
+                <path class="cc-draw" d="M86 54 C97.5 54 105.5 61.5 105.5 70.5 C105.5 79.5 97.5 87 85.5 87" />
+                <path class="cc-draw" d="M40 34 C35.5 28 45.5 23.5 40 15.5" />
+                <path class="cc-draw" d="M56 34 C51.5 28 61.5 23.5 56 15.5" />
+                <path class="cc-draw" d="M72 34 C67.5 28 77.5 23.5 72 15.5" />
+                <path class="cc-draw" d="M16 110 H94" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Tiers -->
+    <section class="coffee-tiers" aria-label="Choose an amount">
+        <div class="coffee-tiers__grid" role="radiogroup" aria-label="Donation amount">
+            <button type="button" class="coffee-tier is-active" data-amount="5" role="radio" aria-checked="true">
+                <span class="coffee-tier__cup"><i class="ri-cup-line" aria-hidden="true"></i></span>
+                <span class="coffee-tier__name">One cup</span>
+                <span class="coffee-tier__price">$5</span>
+                <span class="coffee-tier__note">A quick shot of fuel</span>
+            </button>
+            <button type="button" class="coffee-tier" data-amount="15" role="radio" aria-checked="false">
+                <span class="coffee-tier__cup"><i class="ri-cup-fill" aria-hidden="true"></i></span>
+                <span class="coffee-tier__name">The kettle</span>
+                <span class="coffee-tier__price">$15</span>
+                <span class="coffee-tier__note">A round for the writing desk</span>
+            </button>
+            <button type="button" class="coffee-tier" data-amount="25" role="radio" aria-checked="false">
+                <span class="coffee-tier__cup"><i class="ri-fire-fill" aria-hidden="true"></i></span>
+                <span class="coffee-tier__name">Monthly dose</span>
+                <span class="coffee-tier__price">$25<span>/mo</span></span>
+                <span class="coffee-tier__note">Keeps the journal on schedule</span>
+            </button>
+        </div>
+
+        <div class="coffee-custom">
+            <label for="coffeeAmount">Or name your price</label>
+            <div class="coffee-custom__field">
+                <span aria-hidden="true">$</span>
+                <input type="number" id="coffeeAmount" min="1" max="500" step="1" placeholder="20" inputmode="numeric">
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout -->
+    <section class="coffee-checkout" aria-labelledby="checkoutTitle">
+        <div class="coffee-checkout__panel" id="checkoutPanel">
+            <p class="coffee-checkout__eyebrow">Checkout</p>
+            <h2 class="coffee-checkout__title" id="checkoutTitle">You&rsquo;re sending <span
+                    id="checkoutAmount">$5</span></h2>
+            <p class="coffee-checkout__freq" id="checkoutFreq">One-time support — cancel nothing, because
+                there&rsquo;s nothing to cancel.</p>
+
+            <form class="coffee-checkout__form" id="coffeeForm" novalidate>
+                <div class="coffee-checkout__row">
+                    <label for="coffeeName">Name on card</label>
+                    <input type="text" id="coffeeName" name="name" autocomplete="name" placeholder="Amara Okonkwo"
+                        required>
+                </div>
+                <div class="coffee-checkout__row">
+                    <label for="coffeeEmail">Email for the receipt</label>
+                    <input type="email" id="coffeeEmail" name="email" autocomplete="email"
+                        placeholder="you@example.com" required>
+                </div>
+                <p class="coffee-checkout__error" id="coffeeError" hidden>Add your name and a valid email — the
+                receipt has to reach someone.</p>
+                <button type="submit" class="coffee-checkout__pay" id="coffeePay">
+                    <i class="ri-lock-2-line" aria-hidden="true"></i>
+                    <span id="payLabel">Pay $5 with card</span>
+                </button>
+                <p class="coffee-checkout__secure"><i class="ri-shield-check-line" aria-hidden="true"></i>
+                    Encrypted checkout &middot; demo environment, no card is charged</p>
+            </form>
+
+            <div class="coffee-checkout__success" id="coffeeSuccess" hidden>
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                    <circle cx="24" cy="24" r="21" />
+                    <path d="M15 24.5 L21.5 31 L33.5 18" />
+                </svg>
+                <h3>Coffee&rsquo;s on you.</h3>
+                <p>Thank you — the journal thanks you too. A receipt is on its way.</p>
+                <a href="journal.html" class="coffee-checkout__back">Read what you just funded
+                    <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        <aside class="coffee-funds">
+            <h3>Where it goes</h3>
+            <ul>
+                <li><i class="ri-search-line" aria-hidden="true"></i>
+                    <div><strong>Trial-reading hours</strong><span>Every protocol cites real papers — someone has
+                            to read them.</span></div>
+                </li>
+                <li><i class="ri-quill-pen-line" aria-hidden="true"></i>
+                    <div><strong>The Sunday letter</strong><span>One considered issue a week, no filler.</span>
+                    </div>
+                </li>
+                <li><i class="ri-vidicon-line" aria-hidden="true"></i>
+                    <div><strong>Video explainers</strong><span>Producing the short films that break the science
+                            down.</span></div>
+                </li>
+            </ul>
+            <p class="coffee-funds__promise">The practice never sells supplements or takes placement money.
+                Readers fund readers.</p>
+        </aside>
+    </section>
+
+    <!-- Back link -->
+    <p class="coffee-back"><a href="index.html"><i class="ri-arrow-left-line" aria-hidden="true"></i> Back to
+            LifeSyncWell</a></p>
+
+</main>

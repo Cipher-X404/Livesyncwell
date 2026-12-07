@@ -377,6 +377,21 @@ function initToolsBand() {
     });
 }
 
+/* ---------- Coffee CTA ---------- */
+function initCoffeeCta() {
+    if (!window.gsap || !window.ScrollTrigger || reduceMotion) return;
+    var cta = document.querySelector(".coffee-cta");
+    if (!cta) return;
+    gsap.from(".coffee-cta__text > *", {
+        y: 18, opacity: 0, duration: 0.55, stagger: 0.09, ease: "power2.out",
+        scrollTrigger: { trigger: cta, start: "top 85%", once: true }
+    });
+    gsap.from(".coffee-cta__action", {
+        y: 16, opacity: 0, duration: 0.5, delay: 0.2, ease: "power2.out",
+        scrollTrigger: { trigger: cta, start: "top 82%", once: true }
+    });
+}
+
 /* ---------- Closing CTA ---------- */
 function initClosing() {
     if (!window.gsap || !window.ScrollTrigger || reduceMotion) return;
@@ -419,7 +434,8 @@ function initHomeMotion() {
             ".method__title",
             ".voices__title",
             ".doctor-band__title",
-            ".tools-band__title"
+            ".tools-band__title",
+            ".coffee-cta__title"
         ]).forEach(function (el) {
             if (!el) return;
             var split = new SplitText(el, { type: "lines" });
@@ -472,6 +488,7 @@ document.addEventListener("DOMContentLoaded", function () {
     initVoices();
     initDoctorBand();
     initToolsBand();
+    initCoffeeCta();
     initClosing();
     initHomeMotion();
 
