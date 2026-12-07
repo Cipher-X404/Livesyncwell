@@ -5,235 +5,302 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LifeSyncWell | Your Biological Command Center</title>
-    <meta name="description"
-        content="LifeSyncWell - Optimize your nutrition, movement, and mind with science-backed protocols.">
+    <meta name="description" content="LifeSyncWell - Optimize your nutrition, movement, and mind with science-backed protocols.">
+    <meta name="theme-color" content="#0e1513">
 
-    <!-- Fonts -->
-    <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,700&f[]=sentient@400,500,600&display=swap"
-        rel="stylesheet">
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LifeSyncWell">
+    <meta property="og:title" content="LifeSyncWell | Your Biological Command Center">
+    <meta property="og:description" content="LifeSyncWell - Optimize your nutrition, movement, and mind with science-backed protocols.">
+    <meta property="og:url" content="https://livesyncwell.com/index.html">
+    <meta property="og:image" content="https://livesyncwell.com/Media/home2-hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LifeSyncWell | Your Biological Command Center">
+    <meta name="twitter:description" content="LifeSyncWell - Optimize your nutrition, movement, and mind with science-backed protocols.">
+    <meta name="twitter:image" content="https://livesyncwell.com/Media/home2-hero.jpg">
 
-    <!-- Remix Icon -->
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalBusiness",
+        "name": "LifeSyncWell",
+        "description": "A physician-led practice for nutrition, movement and mind in Port Harcourt, Rivers State.",
+        "url": "https://livesyncwell.com/",
+        "logo": "https://livesyncwell.com/Media/logo.png",
+        "image": "https://livesyncwell.com/Media/home2-hero.jpg",
+        "email": "hello@livesyncwell.com",
+        "telephone": "+234-803-000-0000",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "14b Aba Road, Rumuola",
+            "addressLocality": "Port Harcourt",
+            "addressRegion": "Rivers State",
+            "addressCountry": "NG"
+        },
+        "founder": {
+            "@type": "Physician",
+            "name": "Dr. Amara Okonkwo",
+            "honorificSuffix": "MBBS, FWACP",
+            "worksFor": { "@type": "MedicalBusiness", "name": "LifeSyncWell" }
+        },
+        "openingHours": ["Tu-Fr 09:00-17:00", "Sa 10:00-13:00"]
+    }
+    </script>
 
-    <!-- Styles -->
-    <link rel="stylesheet" href="CSS/index.css">
+    <!-- Fonts (self-hosted) -->
+    <link href="CSS/vendor/fonts/fonts.css" rel="stylesheet">
+
+    <!-- Remix Icon (vendored) -->
+    <link href="CSS/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="Media/logo.png">
+
+    <!-- Shared chrome -->
+    <link rel="stylesheet" href="CSS/base.css">
+    <link rel="stylesheet" href="CSS/fuzzy-footer.css">
+    <link rel="stylesheet" href="CSS/home1.css">
 </head>
+<body data-page="home1">
+<!-- Navbar -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="navbar" id="navbar">
+    <div class="navbar-container">
+        <!-- Logo -->
+        <a href="index.html" class="navbar-logo">
+            <img src="Media/logo.png" alt="LifeSyncWell Logo" class="logo-img">
+            <span class="logo-text">LifeSyncWell</span>
+        </a>
 
-<body>
-    <!-- Navbar -->
-    <header class="navbar" id="navbar">
-        <div class="navbar-container">
-            <!-- Logo -->
-            <a href="#" class="navbar-logo">
-                <img src="Media/logo.png" alt="LifeSyncWell Logo" class="logo-img">
-                <span class="logo-text">LifeSyncWell</span>
-            </a>
-
-            <!-- Navigation Links -->
-            <nav class="navbar-nav">
-                <!-- HOME -->
-                <div class="nav-item">
-                    <a href="#" class="nav-link">
-                        Home
-                    </a>
-                    <button class="dropdown-toggle" aria-label="Toggle Home dropdown">
-                        <i class="ri-arrow-down-s-line dropdown-icon"></i>
-                    </button>
-                    <div class="logic-board logic-board--mini">
-                        <div class="logic-board__links">
-                            <a href="#" class="logic-board__link" data-insight="home1">
-                                <i class="ri-layout-4-line"></i>
-                                Home Style 1
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="home2">
-                                <i class="ri-layout-5-line"></i>
-                                Home Style 2
-                            </a>
-                        </div>
-                        <div class="logic-board__insight">
-                            <div class="insight-content" id="insight-home">
-                                <i class="ri-home-smile-2-line insight-icon"></i>
-                                <span class="insight-title">Welcome Home</span>
-                                <p class="insight-text">Your wellness journey starts here.</p>
-                            </div>
+        <!-- Navigation Links -->
+        <nav class="navbar-nav">
+            <!-- HOME -->
+            <div class="nav-item">
+                <a href="index.html" class="nav-link is-active" data-nav="home">
+                    Home
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Home dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board logic-board--mini">
+                    <div class="logic-board__links">
+                        <a href="index.html" class="logic-board__link" data-insight="home1">
+                            <i class="ri-layout-4-line"></i>
+                            Home Style 1
+                        </a>
+                        <a href="home-2.html" class="logic-board__link" data-insight="home2">
+                            <i class="ri-layout-5-line"></i>
+                            Home Style 2
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-home">
+                            <i class="ri-home-smile-2-line insight-icon"></i>
+                            <span class="insight-title">Welcome Home</span>
+                            <p class="insight-text">Your wellness journey starts here.</p>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <!-- EAT -->
-                <div class="nav-item">
-                    <a href="#" class="nav-link">
-                        Nutrition
-                    </a>
-                    <button class="dropdown-toggle" aria-label="Toggle Nutrition dropdown">
-                        <i class="ri-arrow-down-s-line dropdown-icon"></i>
-                    </button>
-                    <div class="logic-board">
-                        <div class="logic-board__links">
-                            <a href="#" class="logic-board__link" data-insight="eat">
-                                <i class="ri-timer-flash-line"></i>
-                                Intermittent Fasting
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="eat">
-                                <i class="ri-scales-3-line"></i>
-                                Metabolic Flexibility
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="eat">
-                                <i class="ri-ancient-pavilion-line"></i>
-                                Ancestral Nutrition
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="eat">
-                                <i class="ri-flask-line"></i>
-                                Protein Synthesis
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="eat">
-                                <i class="ri-microscope-line"></i>
-                                Gut Health
-                            </a>
-                        </div>
-                        <div class="logic-board__insight">
-                            <div class="insight-content" id="insight-eat">
-                                <i class="ri-leaf-line insight-icon"></i>
-                                <span class="insight-title">Nutrition Architecture</span>
-                                <p class="insight-text">Build your body with precision fuel strategies.</p>
-                            </div>
+            <!-- NUTRITION -->
+            <div class="nav-item">
+                <a href="nutrition.html" class="nav-link" data-nav="nutrition">
+                    Nutrition
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Nutrition dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="nutrition.html#intermittent-fasting" class="logic-board__link" data-insight="eat">
+                            <i class="ri-timer-flash-line"></i>
+                            Intermittent Fasting
+                        </a>
+                        <a href="nutrition.html#metabolic-flexibility" class="logic-board__link" data-insight="eat">
+                            <i class="ri-scales-3-line"></i>
+                            Metabolic Flexibility
+                        </a>
+                        <a href="nutrition.html#ancestral-nutrition" class="logic-board__link" data-insight="eat">
+                            <i class="ri-ancient-pavilion-line"></i>
+                            Ancestral Nutrition
+                        </a>
+                        <a href="nutrition.html#protein-synthesis" class="logic-board__link" data-insight="eat">
+                            <i class="ri-flask-line"></i>
+                            Protein Synthesis
+                        </a>
+                        <a href="nutrition.html#gut-health" class="logic-board__link" data-insight="eat">
+                            <i class="ri-microscope-line"></i>
+                            Gut Health
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-eat">
+                            <i class="ri-leaf-line insight-icon"></i>
+                            <span class="insight-title">Nutrition Architecture</span>
+                            <p class="insight-text">Build your body with precision fuel strategies.</p>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <!-- MOVE -->
-                <div class="nav-item">
-                    <a href="#" class="nav-link">
-                        Movement
-                    </a>
-                    <button class="dropdown-toggle" aria-label="Toggle Movement dropdown">
-                        <i class="ri-arrow-down-s-line dropdown-icon"></i>
-                    </button>
-                    <div class="logic-board">
-                        <div class="logic-board__links">
-                            <a href="#" class="logic-board__link" data-insight="move">
-                                <i class="ri-boxing-line"></i>
-                                Hypertrophy Training
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="move">
-                                <i class="ri-sword-line"></i>
-                                Strength Protocols
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="move">
-                                <i class="ri-body-scan-line"></i>
-                                Posture Correction
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="move">
-                                <i class="ri-heart-pulse-line"></i>
-                                Zone 2 Cardio
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="move">
-                                <i class="ri-flashlight-line"></i>
-                                HIIT Protocols
-                            </a>
-                        </div>
-                        <div class="logic-board__insight">
-                            <div class="insight-content" id="insight-move">
-                                <i class="ri-run-line insight-icon"></i>
-                                <span class="insight-title">Body Engineering</span>
-                                <p class="insight-text">Optimize physical performance through movement science.</p>
-                            </div>
+            <!-- MOVEMENT -->
+            <div class="nav-item">
+                <a href="movement.html" class="nav-link" data-nav="movement">
+                    Movement
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Movement dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="movement.html#hypertrophy-training" class="logic-board__link" data-insight="move">
+                            <i class="ri-boxing-line"></i>
+                            Hypertrophy Training
+                        </a>
+                        <a href="movement.html#strength-protocols" class="logic-board__link" data-insight="move">
+                            <i class="ri-sword-line"></i>
+                            Strength Protocols
+                        </a>
+                        <a href="movement.html#posture-correction" class="logic-board__link" data-insight="move">
+                            <i class="ri-body-scan-line"></i>
+                            Posture Correction
+                        </a>
+                        <a href="movement.html#zone-2-cardio" class="logic-board__link" data-insight="move">
+                            <i class="ri-heart-pulse-line"></i>
+                            Zone 2 Cardio
+                        </a>
+                        <a href="movement.html#hiit-protocols" class="logic-board__link" data-insight="move">
+                            <i class="ri-flashlight-line"></i>
+                            HIIT Protocols
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-move">
+                            <i class="ri-run-line insight-icon"></i>
+                            <span class="insight-title">Body Engineering</span>
+                            <p class="insight-text">Optimize physical performance through movement science.</p>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <!-- MIND -->
-                <div class="nav-item">
-                    <a href="#" class="nav-link">
-                        Mindset
-                    </a>
-                    <button class="dropdown-toggle" aria-label="Toggle Mindset dropdown">
-                        <i class="ri-arrow-down-s-line dropdown-icon"></i>
-                    </button>
-                    <div class="logic-board">
-                        <div class="logic-board__links">
-                            <a href="#" class="logic-board__link" data-insight="mind">
-                                <i class="ri-focus-3-line"></i>
-                                Deep Work
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="mind">
-                                <i class="ri-smartphone-line"></i>
-                                Digital Minimalism
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="mind">
-                                <i class="ri-mental-health-line"></i>
-                                Flow State
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="mind">
-                                <i class="ri-moon-line"></i>
-                                Sleep Optimization
-                            </a>
-                            <a href="#" class="logic-board__link" data-insight="mind">
-                                <i class="ri-temp-hot-line"></i>
-                                Heat & Cold Therapy
-                            </a>
-                        </div>
-                        <div class="logic-board__insight">
-                            <div class="insight-content" id="insight-mind">
-                                <i class="ri-brain-line insight-icon"></i>
-                                <span class="insight-title">Cognitive OS</span>
-                                <p class="insight-text">Upgrade your mental operating system for peak clarity.</p>
-                            </div>
+            <!-- MINDSET -->
+            <div class="nav-item">
+                <a href="mindset.html" class="nav-link" data-nav="mindset">
+                    Mindset
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Mindset dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="mindset.html#deep-work" class="logic-board__link" data-insight="mind">
+                            <i class="ri-focus-3-line"></i>
+                            Deep Work
+                        </a>
+                        <a href="mindset.html#digital-minimalism" class="logic-board__link" data-insight="mind">
+                            <i class="ri-smartphone-line"></i>
+                            Digital Minimalism
+                        </a>
+                        <a href="mindset.html#flow-state" class="logic-board__link" data-insight="mind">
+                            <i class="ri-mental-health-line"></i>
+                            Flow State
+                        </a>
+                        <a href="mindset.html#sleep-optimization" class="logic-board__link" data-insight="mind">
+                            <i class="ri-moon-line"></i>
+                            Sleep Optimization
+                        </a>
+                        <a href="mindset.html#heat-cold-therapy" class="logic-board__link" data-insight="mind">
+                            <i class="ri-temp-hot-line"></i>
+                            Heat &amp; Cold Therapy
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-mind">
+                            <i class="ri-brain-line insight-icon"></i>
+                            <span class="insight-title">Cognitive OS</span>
+                            <p class="insight-text">Upgrade your mental operating system for peak clarity.</p>
                         </div>
                     </div>
                 </div>
-            </nav>
+            </div>
 
-            <!-- Mobile Menu Toggle -->
-            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
+            <!-- JOURNAL -->
+            <div class="nav-item nav-item--simple">
+                <a href="journal.html" class="nav-link" data-nav="journal">
+                    Journal
+                </a>
+            </div>
+
+            <!-- TOOLS -->
+            <div class="nav-item nav-item--simple">
+                <a href="tools.html" class="nav-link" data-nav="tools">
+                    Tools
+                </a>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="nav-item nav-item--simple">
+                <a href="about.html" class="nav-link" data-nav="about">
+                    About
+                </a>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+
+        <!-- Right Utilities -->
+        <div class="navbar-utilities">
+            <!-- Search -->
+            <button class="search-btn" id="searchBtn" aria-label="Search">
+                <i class="ri-search-line"></i>
             </button>
 
-            <!-- Right Utilities -->
-            <div class="navbar-utilities">
-                <!-- Search -->
-                <button class="search-btn" id="searchBtn" aria-label="Search">
-                    <i class="ri-search-line"></i>
-                </button>
-
-                <!-- Subscribe Button -->
-                <button class="subscribe-btn type1" id="subscribeBtn" aria-label="Subscribe to newsletter">
-                </button>
-            </div>
-        </div>
-
-        <!-- Reading Progress Bar -->
-        <div class="progress-bar" id="progressBar"></div>
-    </header>
-
-    <!-- Search Modal -->
-    <div class="search-modal" id="searchModal">
-        <div class="search-modal__content">
-            <div class="search-modal__header">
-                <i class="ri-search-line"></i>
-                <input type="search" class="search-input" id="searchInput" name="q" placeholder="Search LifeSyncWell..."
-                    maxlength="200" inputmode="search" autocomplete="off" spellcheck="false"
-                    aria-label="Search LifeSyncWell" autofocus>
-                <button class="search-close" id="searchClose" aria-label="Close search">
-                    <i class="ri-close-line"></i>
-                </button>
-            </div>
-            <div class="search-modal__hints">
-                <span>Press <kbd>ESC</kbd> to close</span>
-            </div>
+            <!-- Book a consult -->
+            <a href="contact.html" class="subscribe-btn" id="subscribeBtn" data-nav="contact">
+                <span class="subscribe-btn__label">Book a consult</span>
+            </a>
         </div>
     </div>
 
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+</header>
 
+<!-- Search Modal -->
+<div class="search-modal" id="searchModal">
+    <div class="search-modal__content">
+        <div class="search-modal__header">
+            <i class="ri-search-line"></i>
+            <input type="search" class="search-input" id="searchInput" name="q" placeholder="Search LifeSyncWell..."
+                maxlength="200" inputmode="search" autocomplete="off" spellcheck="false"
+                aria-label="Search LifeSyncWell" autofocus>
+            <button class="search-close" id="searchClose" aria-label="Close search">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="search-modal__hints">
+            <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> to browse &middot; <kbd>Enter</kbd> to open</span>
+            <span>Press <kbd>ESC</kbd> to close</span>
+        </div>
+    </div>
+</div>
 
-    <!-- Placeholder content for scroll testing -->
-    <main>
+<main id="main-content">
 
-        <!-- Hero Section -->
+<!-- Hero Section -->
 
         <section class="hero-section">
+            <div class="hero-top">
+                <p class="hero-top__eyebrow">The Biological Command Center</p>
+                <p class="hero-top__line">Three systems. One physician. Run them from here.</p>
+            </div>
             <div class="hero-grid">
 
                 <!-- LEFT COLUMN: CAROUSEL (IMAGES) -->
@@ -283,7 +350,7 @@
                 <div class="stack-wrapper">
 
                     <!-- CARD 1 -->
-                    <a href="#" class="stack-card card-1">
+                    <a href="article.html" class="stack-card card-1">
                         <div class="stack-content">
                             <span class="s-category">Ancestral Nutrition</span>
                             <h3 class="s-title">The Surprising Benefits of Garlic and Honey</h3>
@@ -293,7 +360,7 @@
                     </a>
 
                     <!-- CARD 2 -->
-                    <a href="#" class="stack-card card-2">
+                    <a href="article.html" class="stack-card card-2">
                         <div class="stack-content">
                             <span class="s-category">Flow State</span>
                             <h3 class="s-title">Rates of Autism Diagnostics in Children</h3>
@@ -302,7 +369,7 @@
                     </a>
 
                     <!-- CARD 3 -->
-                    <a href="#" class="stack-card card-3">
+                    <a href="article.html" class="stack-card card-3">
                         <div class="stack-content">
                             <span class="s-category">Metabolic Flex</span>
                             <h3 class="s-title">What is Type 5 Diabetes? A New Study.</h3>
@@ -317,12 +384,19 @@
         </section>
 
 
+        <!-- Kinetic strip -->
+        <div class="kinetic-strip" aria-hidden="true">
+            <div class="kinetic-strip__track" id="kineticTrack">
+                <span>Evidence over trends</span><em>&mdash;</em><span>Protocols over promises</span><em>&mdash;</em><span>Nutrition</span><em>&mdash;</em><span>Movement</span><em>&mdash;</em><span>Mindset</span><em>&mdash;</em><span>Port Harcourt</span><em>&mdash;</em>
+            </div>
+        </div>
+
         <section class="genre">
             <div class="genre-container">
                 <h1 class="genre-title">Pick a Genre</h1>
 
                 <div class="genre-grid">
-                    <a href="#" class="genre-card">
+                    <a href="nutrition.html" class="genre-card">
                         <div class="genre-card__icon">
                             <i class="ri-leaf-line"></i>
                         </div>
@@ -330,7 +404,7 @@
                         <p class="genre-card__subtitle">Optimize your nutrition</p>
                     </a>
 
-                    <a href="#" class="genre-card">
+                    <a href="movement.html" class="genre-card">
                         <div class="genre-card__icon">
                             <i class="ri-run-line"></i>
                         </div>
@@ -338,7 +412,7 @@
                         <p class="genre-card__subtitle">Optimize your movement</p>
                     </a>
 
-                    <a href="#" class="genre-card">
+                    <a href="mindset.html" class="genre-card">
                         <div class="genre-card__icon">
                             <i class="ri-brain-line"></i>
                         </div>
@@ -347,6 +421,52 @@
                     </a>
                 </div>
             </div>
+        </section>
+
+        <!-- Method -->
+        <section class="method" aria-labelledby="methodTitle">
+            <div class="method__head">
+                <p class="method__eyebrow">How it works</p>
+                <h2 class="method__title" id="methodTitle">Four moves, then you're running</h2>
+            </div>
+            <ol class="method__steps">
+                <li class="method__step">
+                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="1" x2="64" y2="1" />
+                    </svg>
+                    <span class="method__no">01</span>
+                    <h3>Pick a system</h3>
+                    <p>Nutrition, movement or mindset — start where the friction actually is, not where the
+                        trend is loudest.</p>
+                </li>
+                <li class="method__step">
+                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="1" x2="64" y2="1" />
+                    </svg>
+                    <span class="method__no">02</span>
+                    <h3>Run the numbers</h3>
+                    <p>Zone 2 ranges, protein targets, fasting windows — the calculators the practice uses in
+                        consults, free and on the page.</p>
+                </li>
+                <li class="method__step">
+                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="1" x2="64" y2="1" />
+                    </svg>
+                    <span class="method__no">03</span>
+                    <h3>Read the field notes</h3>
+                    <p>Every protocol on this site is argued in the journal first — trials, trade-offs and the
+                        honest caveats.</p>
+                </li>
+                <li class="method__step">
+                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
+                        <line x1="0" y1="1" x2="64" y2="1" />
+                    </svg>
+                    <span class="method__no">04</span>
+                    <h3>Book when stuck</h3>
+                    <p>Seventy-five minutes with Dr. Okonkwo turns the reading into a written, dosed protocol
+                        you can actually keep.</p>
+                </li>
+            </ol>
         </section>
 
         <!-- Latest Articles Section -->
@@ -371,7 +491,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Sarah Chen</strong></span>
                             <span class="article-card__date">January 15, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -393,7 +513,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Marcus Rivera</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -414,7 +534,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Emily Watson</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -435,7 +555,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>James Mitchell</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -457,7 +577,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Coach Alex Turner</strong></span>
                             <span class="article-card__date">January 6, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -479,7 +599,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Nina Patel</strong></span>
                             <span class="article-card__date">January 4, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -501,7 +621,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Ryan Kowalski</strong></span>
                             <span class="article-card__date">January 2, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -523,7 +643,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Michael Brooks</strong></span>
                             <span class="article-card__date">December 30, 2025</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -544,7 +664,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Coach Lisa Chen</strong></span>
                             <span class="article-card__date">December 28, 2025</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -565,7 +685,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Steven Kotler</strong></span>
                             <span class="article-card__date">December 25, 2025</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -586,7 +706,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Chris Kresser</strong></span>
                             <span class="article-card__date">December 22, 2025</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -607,7 +727,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Cal Newport</strong></span>
                             <span class="article-card__date">December 20, 2025</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -617,6 +737,26 @@
         </section>
 
         <!-- Video Feature Section -->
+        <!-- Proof strip -->
+        <section class="proof" aria-label="Practice numbers">
+            <div class="proof__item">
+                <p class="proof__value"><span data-count="18">0</span></p>
+                <p class="proof__label">years in clinical practice</p>
+            </div>
+            <div class="proof__item">
+                <p class="proof__value"><span data-count="4000">0</span>+</p>
+                <p class="proof__label">patients consulted</p>
+            </div>
+            <div class="proof__item">
+                <p class="proof__value"><span data-count="3">0</span></p>
+                <p class="proof__label">systems, one protocol</p>
+            </div>
+            <div class="proof__item">
+                <p class="proof__value"><span data-count="0">0</span></p>
+                <p class="proof__label">supplements sold in-house</p>
+            </div>
+        </section>
+
         <section class="video-feature">
             <div class="video-feature__container">
                 <div class="video-feature__media">
@@ -630,30 +770,61 @@
                     <p class="video-feature__text">Research from Harvard Medical School shows that regular yoga practice
                         reduces cortisol levels by up to 27%, improves flexibility, and enhances mental clarity through
                         mindful movement.</p>
-                    <button class="feature-cta">
+                    <a href="article.html" class="feature-cta">
                         <span class="feature-cta__text">Read</span>
                         <span class="feature-cta__arrows">
                             <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                             <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                             <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                         </span>
-                    </button>
+                    </a>
                 </div>
             </div>
         </section>
 
         <!-- Intermittent Fasting Section -->
+        <!-- Field notes / voices -->
+        <section class="voices" aria-labelledby="voicesTitle">
+            <div class="voices__head">
+                <p class="voices__eyebrow">Field notes</p>
+                <h2 class="voices__title" id="voicesTitle">What patients say eight weeks later</h2>
+            </div>
+            <div class="voices__grid">
+                <figure class="voice">
+                    <blockquote>
+                        <p>"The protocol bent when my posting changed city — instead of collapsing like every
+                            diet I'd tried. That's the first time a plan survived contact with my life."</p>
+                    </blockquote>
+                    <figcaption>Chinedu O. <span>legal counsel, Port Harcourt</span></figcaption>
+                </figure>
+                <figure class="voice">
+                    <blockquote>
+                        <p>"She threw out half my supplement shelf in the first consult and told me exactly which
+                            half. Eight weeks later my numbers agreed with her."</p>
+                    </blockquote>
+                    <figcaption>Ada N. <span>engineer, Rivers State</span></figcaption>
+                </figure>
+                <figure class="voice">
+                    <blockquote>
+                        <p>"I came for the fasting window and stayed for the sleep pressure lecture. My
+                            Garmin data finally matches how I feel."</p>
+                    </blockquote>
+                    <figcaption>Ifeoma K. <span>consultant, virtual round</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
         <section class="topic-section" id="intermittent-fasting">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Intermittent Fasting</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -673,7 +844,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Mark Mattson</strong></span>
                             <span class="article-card__date">January 18, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -694,7 +865,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Satchin Panda</strong></span>
                             <span class="article-card__date">January 16, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -717,7 +888,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Sandrine Thuret</strong></span>
                             <span class="article-card__date">January 14, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -739,7 +910,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Jason Fung</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -761,7 +932,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Valter Longo</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -783,7 +954,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. David Sinclair</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -795,14 +966,14 @@
         <section class="topic-section" id="metabolic-flexibility">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Metabolic Flexibility</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -820,7 +991,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Gerald Shulman</strong></span>
                             <span class="article-card__date">January 17, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -839,7 +1010,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Jeff Volek</strong></span>
                             <span class="article-card__date">January 15, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -858,7 +1029,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Benjamin Bikman</strong></span>
                             <span class="article-card__date">January 13, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -877,7 +1048,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Louise Burke</strong></span>
                             <span class="article-card__date">January 11, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -896,7 +1067,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. John Hawley</strong></span>
                             <span class="article-card__date">January 9, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -915,7 +1086,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Mike T. Nelson</strong></span>
                             <span class="article-card__date">January 7, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -927,14 +1098,14 @@
         <section class="topic-section" id="ancestral-nutrition">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Ancestral Nutrition</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -952,7 +1123,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Staffan Lindeberg</strong></span>
                             <span class="article-card__date">January 16, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -971,7 +1142,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Chris Masterjohn</strong></span>
                             <span class="article-card__date">January 14, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -990,7 +1161,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Justin Sonnenburg</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1009,7 +1180,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Sarah Ballantyne</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1028,7 +1199,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Jo Robinson</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1047,7 +1218,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Zoe Harcombe</strong></span>
                             <span class="article-card__date">January 6, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1059,14 +1230,14 @@
         <section class="topic-section" id="protein-synthesis">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Protein Synthesis</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -1083,7 +1254,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Layne Norton</strong></span>
                             <span class="article-card__date">January 17, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1101,7 +1272,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Stuart Phillips</strong></span>
                             <span class="article-card__date">January 15, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1120,7 +1291,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Luc van Loon</strong></span>
                             <span class="article-card__date">January 13, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1139,7 +1310,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Christopher Gardner</strong></span>
                             <span class="article-card__date">January 11, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1158,7 +1329,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Tim Snijders</strong></span>
                             <span class="article-card__date">January 9, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1177,7 +1348,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Brad Schoenfeld</strong></span>
                             <span class="article-card__date">January 7, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1189,14 +1360,14 @@
         <section class="topic-section" id="gut-health">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Gut Health</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -1213,7 +1384,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Rob Knight</strong></span>
                             <span class="article-card__date">January 18, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1232,7 +1403,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Emeran Mayer</strong></span>
                             <span class="article-card__date">January 16, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1251,7 +1422,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Tim Spector</strong></span>
                             <span class="article-card__date">January 14, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1270,7 +1441,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Alessio Fasano</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1289,7 +1460,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Gregor Reid</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1308,7 +1479,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Erica Sonnenburg</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1320,14 +1491,14 @@
         <section class="topic-section" id="hypertrophy-training">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Hypertrophy Training</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -1344,7 +1515,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Brad Schoenfeld</strong></span>
                             <span class="article-card__date">January 18, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1363,7 +1534,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Mike Israetel</strong></span>
                             <span class="article-card__date">January 16, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1381,7 +1552,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Stuart Phillips</strong></span>
                             <span class="article-card__date">January 14, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1400,7 +1571,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Eric Helms</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1419,7 +1590,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Jacob Schoenfeld</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1438,7 +1609,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Greg Nuckols</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1450,14 +1621,14 @@
         <section class="topic-section" id="strength-protocols">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Strength Protocols</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -1474,7 +1645,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Mark Rippetoe</strong></span>
                             <span class="article-card__date">January 17, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1493,7 +1664,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Vladimir Zatsiorsky</strong></span>
                             <span class="article-card__date">January 15, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1512,7 +1683,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Mike Zourdos</strong></span>
                             <span class="article-card__date">January 13, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1531,7 +1702,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Boris Sheiko</strong></span>
                             <span class="article-card__date">January 11, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1550,7 +1721,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Louie Simmons</strong></span>
                             <span class="article-card__date">January 9, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1569,7 +1740,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Jim Loehr</strong></span>
                             <span class="article-card__date">January 7, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1581,14 +1752,14 @@
         <section class="topic-section" id="posture-correction">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Posture Correction</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -1605,7 +1776,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Vladimir Janda</strong></span>
                             <span class="article-card__date">January 17, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1623,7 +1794,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Stuart McGill</strong></span>
                             <span class="article-card__date">January 15, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1642,7 +1813,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Kelly Starrett</strong></span>
                             <span class="article-card__date">January 13, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1661,7 +1832,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Alan Hedge</strong></span>
                             <span class="article-card__date">January 11, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1679,7 +1850,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. John Rusin</strong></span>
                             <span class="article-card__date">January 9, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1698,7 +1869,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Kenneth Hansraj</strong></span>
                             <span class="article-card__date">January 7, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1710,14 +1881,14 @@
         <section class="topic-section" id="zone-2-cardio">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Zone 2 Cardio</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -1734,7 +1905,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Iñigo San Millán</strong></span>
                             <span class="article-card__date">January 18, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1753,7 +1924,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Stephen Seiler</strong></span>
                             <span class="article-card__date">January 16, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1772,7 +1943,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Phil Maffetone</strong></span>
                             <span class="article-card__date">January 14, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1791,7 +1962,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Peter Attia</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1810,7 +1981,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. I-Min Lee</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1829,7 +2000,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Andy Galpin</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1841,14 +2012,14 @@
         <section class="topic-section" id="hiit-protocols">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">HIIT Protocols</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -1865,7 +2036,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Izumi Tabata</strong></span>
                             <span class="article-card__date">January 17, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1884,7 +2055,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Martin Gibala</strong></span>
                             <span class="article-card__date">January 15, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1903,7 +2074,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Martin Gibala</strong></span>
                             <span class="article-card__date">January 13, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1922,7 +2093,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Ulrik Wisløff</strong></span>
                             <span class="article-card__date">January 11, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1940,7 +2111,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Shona Halson</strong></span>
                             <span class="article-card__date">January 9, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1958,7 +2129,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. K. Sreekumaran Nair</strong></span>
                             <span class="article-card__date">January 7, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -1970,14 +2141,14 @@
         <section class="topic-section" id="deep-work">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Deep Work</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -1993,7 +2164,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Cal Newport</strong></span>
                             <span class="article-card__date">January 18, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2011,7 +2182,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Sophie Leroy</strong></span>
                             <span class="article-card__date">January 16, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2029,7 +2200,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Nir Eyal</strong></span>
                             <span class="article-card__date">January 14, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2047,7 +2218,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Gloria Mark</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2065,7 +2236,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Adam Grant</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2084,7 +2255,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Sally Augustin</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2096,14 +2267,14 @@
         <section class="topic-section" id="digital-minimalism">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Digital Minimalism</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -2120,7 +2291,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Tristan Harris</strong></span>
                             <span class="article-card__date">January 17, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2139,7 +2310,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Jonathan Haidt</strong></span>
                             <span class="article-card__date">January 15, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2158,7 +2329,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Cal Newport</strong></span>
                             <span class="article-card__date">January 13, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2177,7 +2348,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Adam Alter</strong></span>
                             <span class="article-card__date">January 11, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2196,7 +2367,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Sherry Turkle</strong></span>
                             <span class="article-card__date">January 9, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2215,7 +2386,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Laurie Santos</strong></span>
                             <span class="article-card__date">January 7, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2227,14 +2398,14 @@
         <section class="topic-section" id="flow-state">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Flow State</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -2251,7 +2422,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Mihaly Csikszentmihalyi</strong></span>
                             <span class="article-card__date">January 18, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2270,7 +2441,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Steven Kotler</strong></span>
                             <span class="article-card__date">January 16, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2290,7 +2461,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Jamie Wheal</strong></span>
                             <span class="article-card__date">January 14, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2309,7 +2480,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Susan Jackson</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2329,7 +2500,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Arne Dietrich</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2348,7 +2519,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Keith Sawyer</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2360,14 +2531,14 @@
         <section class="topic-section" id="sleep-optimization">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Sleep Optimization</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -2384,7 +2555,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Matthew Walker</strong></span>
                             <span class="article-card__date">January 18, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2403,7 +2574,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Andrew Huberman</strong></span>
                             <span class="article-card__date">January 16, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2421,7 +2592,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Craig Heller</strong></span>
                             <span class="article-card__date">January 14, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2439,7 +2610,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Charles Czeisler</strong></span>
                             <span class="article-card__date">January 12, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2458,7 +2629,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Michael Breus</strong></span>
                             <span class="article-card__date">January 10, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2477,7 +2648,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Tianyi Huang</strong></span>
                             <span class="article-card__date">January 8, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2489,14 +2660,14 @@
         <section class="topic-section" id="heat-cold-therapy">
             <div class="topic-section__header">
                 <h2 class="topic-section__title">Heat & Cold Therapy</h2>
-                <button class="feature-cta">
+                <a href="journal.html" class="feature-cta">
                     <span class="feature-cta__text">Read More</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
                     </span>
-                </button>
+                </a>
             </div>
 
             <div class="topic-section__grid">
@@ -2513,7 +2684,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Jari Laukkanen</strong></span>
                             <span class="article-card__date">January 17, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2531,7 +2702,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Andrew Huberman</strong></span>
                             <span class="article-card__date">January 15, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2550,7 +2721,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Susanna Søberg</strong></span>
                             <span class="article-card__date">January 13, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2568,7 +2739,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Matthijs Kox</strong></span>
                             <span class="article-card__date">January 11, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2587,7 +2758,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Rhonda Patrick</strong></span>
                             <span class="article-card__date">January 9, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2606,7 +2777,7 @@
                         <div class="article-card__meta">
                             <span class="article-card__author">By <strong>Dr. Wendy Suzuki</strong></span>
                             <span class="article-card__date">January 7, 2026</span>
-                            <a href="#" class="article-card__link" aria-label="Read full article"><i
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
                                     class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                         </div>
                     </div>
@@ -2615,7 +2786,56 @@
         </section>
 
         <!-- VIDEO MANIFESTO SECTION -->
-        <section class="video-manifesto" aria-labelledby="video-manifesto-heading">
+        <!-- Doctor band -->
+        <section class="doctor-band" aria-labelledby="doctorBandTitle">
+            <figure class="doctor-band__portrait">
+                <img src="Media/about-doctor.jpg" alt="Dr. Amara Okonkwo" loading="lazy" width="640" height="800">
+            </figure>
+            <div class="doctor-band__body">
+                <p class="doctor-band__eyebrow">Your physician</p>
+                <h2 class="doctor-band__title" id="doctorBandTitle">Dr. Amara Okonkwo</h2>
+                <p class="doctor-band__creds">MBBS, FWACP &middot; internal &amp; lifestyle medicine &middot;
+                    18 years at the bedside</p>
+                <p class="doctor-band__text">The practice behind every protocol on this site: one doctor, one
+                    consulting room on Aba Road, and a bias for plans that survive a bad week. No affiliate links,
+                    no supplement shelf — just the work.</p>
+                <a href="about.html" class="feature-cta">
+                    <span class="feature-cta__text">Meet Dr. Okonkwo</span>
+                    <span class="feature-cta__arrows">
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
+                            aria-hidden="true"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
+                            aria-hidden="true"></i>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Tools band -->
+        <section class="tools-band" aria-labelledby="toolsBandTitle">
+            <div class="tools-band__text">
+                <p class="tools-band__eyebrow">Protocol tools</p>
+                <h2 class="tools-band__title" id="toolsBandTitle">Run the numbers on yourself</h2>
+                <p class="tools-band__lede">Three calculators the practice uses in consults — no email capture,
+                    no accounts. Your inputs never leave the page.</p>
+            </div>
+            <ul class="tools-band__chips" aria-label="Available calculators">
+                <li>Zone 2 heart-rate</li>
+                <li>Protein target</li>
+                <li>Fasting window</li>
+            </ul>
+            <a href="tools.html" class="feature-cta">
+                <span class="feature-cta__text">Open the tools</span>
+                <span class="feature-cta__arrows">
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
+                        aria-hidden="true"></i>
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
+                        aria-hidden="true"></i>
+                </span>
+            </a>
+        </section>
+
+        <section class="video-manifesto" id="manifesto" aria-labelledby="video-manifesto-heading">
             <div class="video-manifesto__inner">
                 <h2 id="video-manifesto-heading" class="video-manifesto__title"> Health Made Simple.</h2>
                 <p class="video-manifesto__subtitle">
@@ -2649,7 +2869,7 @@
         <section class="video-watchlist" aria-labelledby="video-watchlist-title">
             <div class="video-watchlist__header">
                 <h2 id="video-watchlist-title" class="video-watchlist__title">Featured Intelligence</h2>
-                <button class="feature-cta">
+                <a href="#manifesto" class="feature-cta">
                     <span class="feature-cta__text">Watch</span>
                     <span class="feature-cta__arrows">
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
@@ -2659,11 +2879,11 @@
                         <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"
                             aria-hidden="true"></i>
                     </span>
-                </button>
+                </a>
                 <p class="video-watchlist__subtitle">Curated visual data.</p>
             </div>
             <div class="video-watchlist__grid">
-                <div class="video-card" role="button" tabindex="0" data-video-id="kPfGr1SBm7c">
+                <div class="video-card" role="button" tabindex="0" data-video-id="kPfGr1SBm7c" data-fallback="Media/pillar-nutrition.jpg">
                     <div class="thumb-wrapper">
                         <img class="video-thumb" alt="Metabolic Flexibility thumbnail">
                         <div class="play-glass">
@@ -2676,7 +2896,7 @@
                     </div>
                 </div>
 
-                <div class="video-card" role="button" tabindex="0" data-video-id="gLz05PhtlPg">
+                <div class="video-card" role="button" tabindex="0" data-video-id="gLz05PhtlPg" data-fallback="Media/pillar-movement.jpg">
                     <div class="thumb-wrapper">
                         <img class="video-thumb" alt="Exercise Mechanics thumbnail">
                         <div class="play-glass">
@@ -2689,7 +2909,7 @@
                     </div>
                 </div>
 
-                <div class="video-card" role="button" tabindex="0" data-video-id="QmOF0crdyRU">
+                <div class="video-card" role="button" tabindex="0" data-video-id="QmOF0crdyRU" data-fallback="Media/pillar-mindset.jpg">
                     <div class="thumb-wrapper">
                         <img class="video-thumb" alt="Dopamine Control thumbnail">
                         <div class="play-glass">
@@ -2700,8 +2920,8 @@
                         <span class="video-tag">Neuroscience</span>
                         <h3 class="video-title">Dopamine Control</h3>
                     </div>
-                    </a>
                 </div>
+            </div>
         </section>
 
         <!-- Featured Blogs Section -->
@@ -2714,6 +2934,7 @@
             <div class="featured-blogs__grid">
                 <!-- Main Featured Card -->
                 <article class="blog-card blog-card--main" data-category="Mind">
+                    <a href="article.html" class="blog-card__hit" aria-label="Read: The Neuro-Chemistry of Flow State"></a>
                     <div class="blog-card__media blog-card__media--flow"></div>
                     <div class="blog-card__chrome">
                         <div class="blog-card__top">
@@ -2735,6 +2956,7 @@
 
                 <!-- Small Card 1 -->
                 <article class="blog-card blog-card--small" data-category="Eat">
+                        <a href="article.html" class="blog-card__hit" aria-label="Read: Ancestral Eating Guide"></a>
                     <div class="blog-card__media blog-card__media--ancestral"></div>
                     <div class="blog-card__chrome">
                         <div class="blog-card__top">
@@ -2754,6 +2976,7 @@
 
                 <!-- Small Card 2 -->
                 <article class="blog-card blog-card--small" data-category="Move">
+                        <a href="article.html" class="blog-card__hit" aria-label="Read: Zone 2 Cardio Logic"></a>
                     <div class="blog-card__media blog-card__media--zone2"></div>
                     <div class="blog-card__chrome">
                         <div class="blog-card__top">
@@ -2773,6 +2996,7 @@
 
                 <!-- Small Card 3 -->
                 <article class="blog-card blog-card--small" data-category="Sleep">
+                        <a href="article.html" class="blog-card__hit" aria-label="Read: Blue Light Protocol"></a>
                     <div class="blog-card__media blog-card__media--blue-light"></div>
                     <div class="blog-card__chrome">
                         <div class="blog-card__top">
@@ -2792,6 +3016,7 @@
 
                 <!-- Small Card 4 -->
                 <article class="blog-card blog-card--small" data-category="Bio-Hack">
+                        <a href="article.html" class="blog-card__hit" aria-label="Read: Supplements that Work"></a>
                     <div class="blog-card__media blog-card__media--supplements"></div>
                     <div class="blog-card__chrome">
                         <div class="blog-card__top">
@@ -2809,12 +3034,129 @@
                     </div>
                 </article>
             </div>
+            </section>
+
+        <!-- Closing CTA -->
+        <section class="closing-cta" aria-labelledby="closingCtaTitle">
+            <p class="closing-cta__eyebrow">Begin</p>
+            <h2 class="closing-cta__title" id="closingCtaTitle">Start with a<br>conversation</h2>
+            <p class="closing-cta__sub">Seventy-five minutes, no packages, no auto-renewal. The practice replies
+                within two working days.</p>
+            <a href="contact.html" class="feature-cta">
+                <span class="feature-cta__text">Book a consult</span>
+                <span class="feature-cta__arrows">
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
+                        aria-hidden="true"></i>
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
+                        aria-hidden="true"></i>
+                </span>
+            </a>
         </section>
+</main>
+<!-- Footer — fuzzy critter footer (three.js, ported to the static stack) -->
+<footer class="fcf-root">
+    <div class="fcf-top">
+        <div>
+            <p class="fcf-name">LifeSyncWell</p>
+            <p class="fcf-tag">A physician-led practice for nutrition, movement and mind.
+                Evidence over trends. Protocols over promises.</p>
+            <address class="fcf-addr">
+                14b Aba Road, Rumuola<br>
+                Port Harcourt, Rivers State
+            </address>
+        </div>
 
-    </main>
+        <nav class="fcf-cols" aria-label="Footer">
+            <div>
+                <p class="fcf-ct">Practice</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="about.html">About Dr. Okonkwo</a></li>
+                    <li><a class="fcf-link" href="contact.html">Book a consult</a></li>
+                    <li><a class="fcf-link" href="journal.html">The Journal</a></li>
+                    <li><a class="fcf-link" href="tools.html">Protocol Tools</a></li>
+                    <li><a class="fcf-link" href="privacy.html">Privacy</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Nutrition</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="nutrition.html#intermittent-fasting">Intermittent fasting</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#metabolic-flexibility">Metabolic flexibility</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#ancestral-nutrition">Ancestral nutrition</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#gut-health">Gut health</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Movement</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="movement.html#zone-2-cardio">Zone 2 cardio</a></li>
+                    <li><a class="fcf-link" href="movement.html#strength-protocols">Strength protocols</a></li>
+                    <li><a class="fcf-link" href="movement.html#hypertrophy-training">Hypertrophy</a></li>
+                    <li><a class="fcf-link" href="movement.html#hiit-protocols">HIIT</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Mindset</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="mindset.html#sleep-optimization">Sleep optimization</a></li>
+                    <li><a class="fcf-link" href="mindset.html#deep-work">Deep work</a></li>
+                    <li><a class="fcf-link" href="mindset.html#flow-state">Flow state</a></li>
+                    <li><a class="fcf-link" href="mindset.html#heat-cold-therapy">Heat &amp; cold therapy</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
 
-    <script src="JavaScript/index.js"></script>
+    <div class="fcf-bottom">
+        <span>&copy; 2026 LifeSyncWell &middot; Educational content, not personal medical advice.</span>
+        <span class="fcf-legal">
+            <span class="fcf-social">
+                <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-instagram-line" aria-hidden="true"></i></a>
+                <a href="https://www.youtube.com/" aria-label="YouTube" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-youtube-line" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-linkedin-box-line" aria-hidden="true"></i></a>
+                <a href="mailto:hello@livesyncwell.com" aria-label="Email"><i class="ri-mail-line"
+                        aria-hidden="true"></i></a>
+            </span>
+            <a class="fcf-link" href="privacy.html">Privacy</a>
+            <button type="button" class="fcf-again">Drop them again</button>
+        </span>
+    </div>
+
+    <div class="fcf-word" role="img" aria-label="LifeSyncWell"></div>
+    <div class="fcf-stage" aria-hidden="true"></div>
+    <div class="fcf-haze" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="fcf-sr">Six fuzzy creatures sit along the bottom of the footer. Drag them around, or click one to make it
+        hop.</p>
+</footer>
+
+<!-- GSAP core + plugins (vendored, full suite) -->
+<script src="JavaScript/vendor/gsap/gsap.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="JavaScript/vendor/gsap/SplitText.min.js"></script>
+<script src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script src="JavaScript/vendor/gsap/Flip.min.js"></script>
+<script src="JavaScript/vendor/gsap/CustomEase.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrollToPlugin.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrambleTextPlugin.min.js"></script>
+
+<!-- Shared chrome behavior -->
+<script src="JavaScript/site.js"></script>
+
+<!-- Fuzzy critter footer (three.js as ES modules) -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "./JavaScript/vendor/three/three.module.js"
+  }
+}
+</script>
+<script type="module" src="JavaScript/fuzzy-footer.js"></script>
+
+<!-- Page-specific behavior -->
+<script src="JavaScript/home1.js"></script>
 
 </body>
-
 </html>

@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Architecture | LifeSyncWell</title>
+    <meta name="description" content="Intermittent fasting, metabolic flexibility, ancestral nutrition, protein synthesis and gut health - evidence-based nutrition protocols.">
+    <meta name="theme-color" content="#0e1513">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LifeSyncWell">
+    <meta property="og:title" content="Nutrition Architecture | LifeSyncWell">
+    <meta property="og:description" content="Intermittent fasting, metabolic flexibility, ancestral nutrition, protein synthesis and gut health - evidence-based nutrition protocols.">
+    <meta property="og:url" content="https://livesyncwell.com/nutrition.html">
+    <meta property="og:image" content="https://livesyncwell.com/Media/home2-hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nutrition Architecture | LifeSyncWell">
+    <meta name="twitter:description" content="Intermittent fasting, metabolic flexibility, ancestral nutrition, protein synthesis and gut health - evidence-based nutrition protocols.">
+    <meta name="twitter:image" content="https://livesyncwell.com/Media/home2-hero.jpg">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalBusiness",
+        "name": "LifeSyncWell",
+        "description": "A physician-led practice for nutrition, movement and mind in Port Harcourt, Rivers State.",
+        "url": "https://livesyncwell.com/",
+        "logo": "https://livesyncwell.com/Media/logo.png",
+        "image": "https://livesyncwell.com/Media/home2-hero.jpg",
+        "email": "hello@livesyncwell.com",
+        "telephone": "+234-803-000-0000",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "14b Aba Road, Rumuola",
+            "addressLocality": "Port Harcourt",
+            "addressRegion": "Rivers State",
+            "addressCountry": "NG"
+        },
+        "founder": {
+            "@type": "Physician",
+            "name": "Dr. Amara Okonkwo",
+            "honorificSuffix": "MBBS, FWACP",
+            "worksFor": { "@type": "MedicalBusiness", "name": "LifeSyncWell" }
+        },
+        "openingHours": ["Tu-Fr 09:00-17:00", "Sa 10:00-13:00"]
+    }
+    </script>
+
+    <!-- Fonts (self-hosted) -->
+    <link href="CSS/vendor/fonts/fonts.css" rel="stylesheet">
+
+    <!-- Remix Icon (vendored) -->
+    <link href="CSS/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="Media/logo.png">
+
+    <!-- Shared chrome -->
+    <link rel="stylesheet" href="CSS/base.css">
+    <link rel="stylesheet" href="CSS/fuzzy-footer.css">
+    <link rel="stylesheet" href="CSS/pillar.css">
+</head>
+<body data-page="nutrition">
+<!-- Navbar -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="navbar" id="navbar">
+    <div class="navbar-container">
+        <!-- Logo -->
+        <a href="index.html" class="navbar-logo">
+            <img src="Media/logo.png" alt="LifeSyncWell Logo" class="logo-img">
+            <span class="logo-text">LifeSyncWell</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav class="navbar-nav">
+            <!-- HOME -->
+            <div class="nav-item">
+                <a href="index.html" class="nav-link" data-nav="home">
+                    Home
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Home dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board logic-board--mini">
+                    <div class="logic-board__links">
+                        <a href="index.html" class="logic-board__link" data-insight="home1">
+                            <i class="ri-layout-4-line"></i>
+                            Home Style 1
+                        </a>
+                        <a href="home-2.html" class="logic-board__link" data-insight="home2">
+                            <i class="ri-layout-5-line"></i>
+                            Home Style 2
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-home">
+                            <i class="ri-home-smile-2-line insight-icon"></i>
+                            <span class="insight-title">Welcome Home</span>
+                            <p class="insight-text">Your wellness journey starts here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NUTRITION -->
+            <div class="nav-item">
+                <a href="nutrition.html" class="nav-link is-active" data-nav="nutrition">
+                    Nutrition
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Nutrition dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="nutrition.html#intermittent-fasting" class="logic-board__link" data-insight="eat">
+                            <i class="ri-timer-flash-line"></i>
+                            Intermittent Fasting
+                        </a>
+                        <a href="nutrition.html#metabolic-flexibility" class="logic-board__link" data-insight="eat">
+                            <i class="ri-scales-3-line"></i>
+                            Metabolic Flexibility
+                        </a>
+                        <a href="nutrition.html#ancestral-nutrition" class="logic-board__link" data-insight="eat">
+                            <i class="ri-ancient-pavilion-line"></i>
+                            Ancestral Nutrition
+                        </a>
+                        <a href="nutrition.html#protein-synthesis" class="logic-board__link" data-insight="eat">
+                            <i class="ri-flask-line"></i>
+                            Protein Synthesis
+                        </a>
+                        <a href="nutrition.html#gut-health" class="logic-board__link" data-insight="eat">
+                            <i class="ri-microscope-line"></i>
+                            Gut Health
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-eat">
+                            <i class="ri-leaf-line insight-icon"></i>
+                            <span class="insight-title">Nutrition Architecture</span>
+                            <p class="insight-text">Build your body with precision fuel strategies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MOVEMENT -->
+            <div class="nav-item">
+                <a href="movement.html" class="nav-link" data-nav="movement">
+                    Movement
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Movement dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="movement.html#hypertrophy-training" class="logic-board__link" data-insight="move">
+                            <i class="ri-boxing-line"></i>
+                            Hypertrophy Training
+                        </a>
+                        <a href="movement.html#strength-protocols" class="logic-board__link" data-insight="move">
+                            <i class="ri-sword-line"></i>
+                            Strength Protocols
+                        </a>
+                        <a href="movement.html#posture-correction" class="logic-board__link" data-insight="move">
+                            <i class="ri-body-scan-line"></i>
+                            Posture Correction
+                        </a>
+                        <a href="movement.html#zone-2-cardio" class="logic-board__link" data-insight="move">
+                            <i class="ri-heart-pulse-line"></i>
+                            Zone 2 Cardio
+                        </a>
+                        <a href="movement.html#hiit-protocols" class="logic-board__link" data-insight="move">
+                            <i class="ri-flashlight-line"></i>
+                            HIIT Protocols
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-move">
+                            <i class="ri-run-line insight-icon"></i>
+                            <span class="insight-title">Body Engineering</span>
+                            <p class="insight-text">Optimize physical performance through movement science.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MINDSET -->
+            <div class="nav-item">
+                <a href="mindset.html" class="nav-link" data-nav="mindset">
+                    Mindset
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Mindset dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="mindset.html#deep-work" class="logic-board__link" data-insight="mind">
+                            <i class="ri-focus-3-line"></i>
+                            Deep Work
+                        </a>
+                        <a href="mindset.html#digital-minimalism" class="logic-board__link" data-insight="mind">
+                            <i class="ri-smartphone-line"></i>
+                            Digital Minimalism
+                        </a>
+                        <a href="mindset.html#flow-state" class="logic-board__link" data-insight="mind">
+                            <i class="ri-mental-health-line"></i>
+                            Flow State
+                        </a>
+                        <a href="mindset.html#sleep-optimization" class="logic-board__link" data-insight="mind">
+                            <i class="ri-moon-line"></i>
+                            Sleep Optimization
+                        </a>
+                        <a href="mindset.html#heat-cold-therapy" class="logic-board__link" data-insight="mind">
+                            <i class="ri-temp-hot-line"></i>
+                            Heat &amp; Cold Therapy
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-mind">
+                            <i class="ri-brain-line insight-icon"></i>
+                            <span class="insight-title">Cognitive OS</span>
+                            <p class="insight-text">Upgrade your mental operating system for peak clarity.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JOURNAL -->
+            <div class="nav-item nav-item--simple">
+                <a href="journal.html" class="nav-link" data-nav="journal">
+                    Journal
+                </a>
+            </div>
+
+            <!-- TOOLS -->
+            <div class="nav-item nav-item--simple">
+                <a href="tools.html" class="nav-link" data-nav="tools">
+                    Tools
+                </a>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="nav-item nav-item--simple">
+                <a href="about.html" class="nav-link" data-nav="about">
+                    About
+                </a>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+
+        <!-- Right Utilities -->
+        <div class="navbar-utilities">
+            <!-- Search -->
+            <button class="search-btn" id="searchBtn" aria-label="Search">
+                <i class="ri-search-line"></i>
+            </button>
+
+            <!-- Book a consult -->
+            <a href="contact.html" class="subscribe-btn" id="subscribeBtn" data-nav="contact">
+                <span class="subscribe-btn__label">Book a consult</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+</header>
+
+<!-- Search Modal -->
+<div class="search-modal" id="searchModal">
+    <div class="search-modal__content">
+        <div class="search-modal__header">
+            <i class="ri-search-line"></i>
+            <input type="search" class="search-input" id="searchInput" name="q" placeholder="Search LifeSyncWell..."
+                maxlength="200" inputmode="search" autocomplete="off" spellcheck="false"
+                aria-label="Search LifeSyncWell" autofocus>
+            <button class="search-close" id="searchClose" aria-label="Close search">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="search-modal__hints">
+            <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> to browse &middot; <kbd>Enter</kbd> to open</span>
+            <span>Press <kbd>ESC</kbd> to close</span>
+        </div>
+    </div>
+</div>
+
+<main id="main-content">
+
+    <!-- Pillar hero -->
+    <section class="pillar-hero">
+        <div class="pillar-hero__text">
+            <p class="pillar-hero__eyebrow">Pillar 01 — Eat</p>
+            <h1 class="pillar-hero__title">Nutrition Architecture</h1>
+            <p class="pillar-hero__lede">Food is information. These five protocols translate nutritional biochemistry into what you actually eat — from fasting windows to the bacteria that run your gut.</p>
+            <dl class="pillar-hero__stats">
+                <div><dt>16:8</dt><dd>most-researched fasting window</dd></div>
+                <div><dt>30g</dt><dd>protein per meal, minimum</dd></div>
+                <div><dt>10g</dt><dd>fibre per 1000 kcal</dd></div>
+            </dl>
+        </div>
+        <figure class="pillar-hero__figure">
+            <img src="Media/pillar-nutrition.jpg" alt="Whole foods arranged on a dark walnut table" width="1200" height="800" fetchpriority="high">
+        </figure>
+    </section>
+
+    <!-- Topic index -->
+    <nav class="pillar-index" aria-label="Topics on this page">
+        <ol>
+            <li><a href="#intermittent-fasting"><i class="ri-timer-flash-line" aria-hidden="true"></i><span>Intermittent Fasting</span></a></li>
+            <li><a href="#metabolic-flexibility"><i class="ri-scales-3-line" aria-hidden="true"></i><span>Metabolic Flexibility</span></a></li>
+            <li><a href="#ancestral-nutrition"><i class="ri-ancient-pavilion-line" aria-hidden="true"></i><span>Ancestral Nutrition</span></a></li>
+            <li><a href="#protein-synthesis"><i class="ri-flask-line" aria-hidden="true"></i><span>Protein Synthesis</span></a></li>
+            <li><a href="#gut-health"><i class="ri-microscope-line" aria-hidden="true"></i><span>Gut Health</span></a></li>
+        </ol>
+    </nav>
+
+<section class="topic-section" id="intermittent-fasting">
+            <div class="topic-section__header">
+                <h2 class="topic-section__title">Intermittent Fasting</h2>
+                <a href="journal.html" class="feature-cta">
+                    <span class="feature-cta__text">Read More</span>
+                    <span class="feature-cta__arrows">
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div class="topic-section__grid">
+                <!-- Card 1 -->
+                <article class="article-card">
+                    <div class="article-card__icon">
+                        <i class="ri-timer-flash-line"></i>
+                    </div>
+                    <div class="article-card__image article-card__image--if1">
+                        <span class="article-card__badge">Research</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">New England Journal Study Confirms Fasting Boosts Cellular
+                            Repair</h3>
+                        <p class="article-card__desc">Harvard researchers find that 16-hour fasting windows activate
+                            autophagy pathways, promoting cellular cleanup and longevity markers in adults over 50.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Mark Mattson</strong></span>
+                            <span class="article-card__date">January 18, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="article-card">
+                    <div class="article-card__icon">
+                        <i class="ri-heart-pulse-line"></i>
+                    </div>
+                    <div class="article-card__image article-card__image--if2">
+                        <span class="article-card__badge">Heart Health</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Time-Restricted Eating Reduces Cardiovascular Risk by 21%</h3>
+                        <p class="article-card__desc">American Heart Association study reveals that eating within an
+                            8-hour window significantly lowers blood pressure and improves cholesterol profiles.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Satchin Panda</strong></span>
+                            <span class="article-card__date">January 16, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="article-card">
+                    <div class="article-card__icon">
+                        <i class="ri-brain-line"></i>
+                    </div>
+                    <div class="article-card__image article-card__image--if3">
+                        <span class="article-card__badge">Brain Health</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Fasting Triggers BDNF Production, Enhancing Memory Formation
+                        </h3>
+                        <p class="article-card__desc">NIH-funded research shows intermittent fasting increases
+                            brain-derived neurotrophic factor by up to 400%, supporting cognitive function and
+                            neuroplasticity.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Sandrine Thuret</strong></span>
+                            <span class="article-card__date">January 14, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="article-card">
+                    <div class="article-card__icon">
+                        <i class="ri-scales-3-line"></i>
+                    </div>
+                    <div class="article-card__image article-card__image--if4">
+                        <span class="article-card__badge">Weight Management</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">The 5:2 Method: Stanford Study Shows Sustainable Fat Loss
+                            Results</h3>
+                        <p class="article-card__desc">Two years of clinical data reveal that modified fasting two days
+                            per week leads to 7% body fat reduction while preserving muscle mass.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Jason Fung</strong></span>
+                            <span class="article-card__date">January 12, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="article-card">
+                    <div class="article-card__icon">
+                        <i class="ri-flask-line"></i>
+                    </div>
+                    <div class="article-card__image article-card__image--if5">
+                        <span class="article-card__badge">Metabolism</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Insulin Sensitivity Improves Within 3 Days of Intermittent
+                            Fasting</h3>
+                        <p class="article-card__desc">Johns Hopkins researchers discover rapid metabolic adaptations in
+                            new fasters, with glucose regulation improving before significant weight loss occurs.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Valter Longo</strong></span>
+                            <span class="article-card__date">January 10, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="article-card">
+                    <div class="article-card__icon">
+                        <i class="ri-shield-star-line"></i>
+                    </div>
+                    <div class="article-card__image article-card__image--if6">
+                        <span class="article-card__badge">Longevity</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">MIT Study Links Time-Restricted Eating to Longer Healthspan</h3>
+                        <p class="article-card__desc">Groundbreaking research on aging biomarkers shows consistent
+                            fasting protocols reduce inflammation and oxidative stress, key factors in healthy aging.
+                        </p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. David Sinclair</strong></span>
+                            <span class="article-card__date">January 8, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+<section class="topic-section" id="metabolic-flexibility">
+            <div class="topic-section__header">
+                <h2 class="topic-section__title">Metabolic Flexibility</h2>
+                <a href="journal.html" class="feature-cta">
+                    <span class="feature-cta__text">Read More</span>
+                    <span class="feature-cta__arrows">
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div class="topic-section__grid">
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-scales-3-line"></i></div>
+                    <div class="article-card__image article-card__image--mf1">
+                        <span class="article-card__badge">Research</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Cell Metabolism Study: Switching Between Fuel Sources Extends
+                            Lifespan</h3>
+                        <p class="article-card__desc">Yale researchers demonstrate that metabolic flexibility—the
+                            ability to switch between glucose and fat oxidation—is a key predictor of longevity and
+                            disease resistance.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Gerald Shulman</strong></span>
+                            <span class="article-card__date">January 17, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-fire-line"></i></div>
+                    <div class="article-card__image article-card__image--mf2">
+                        <span class="article-card__badge">Fat Adaptation</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Ketone Utilization: Training Your Body for Dual-Fuel Performance
+                        </h3>
+                        <p class="article-card__desc">Sports science journal reports elite endurance athletes show 40%
+                            greater fat oxidation rates after metabolic conditioning protocols.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Jeff Volek</strong></span>
+                            <span class="article-card__date">January 15, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-heart-pulse-line"></i></div>
+                    <div class="article-card__image article-card__image--mf3">
+                        <span class="article-card__badge">Insulin Sensitivity</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Diabetes Prevention: Metabolic Flexibility as Primary Defense
+                        </h3>
+                        <p class="article-card__desc">CDC-funded research shows individuals with high metabolic
+                            flexibility have 60% lower risk of developing type 2 diabetes regardless of body weight.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Benjamin Bikman</strong></span>
+                            <span class="article-card__date">January 13, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-restaurant-line"></i></div>
+                    <div class="article-card__image article-card__image--mf4">
+                        <span class="article-card__badge">Nutrition</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Carb Cycling Strategies: Periodizing Fuel for Optimal Adaptation
+                        </h3>
+                        <p class="article-card__desc">International Journal of Sport Nutrition outlines evidence-based
+                            carbohydrate periodization protocols for enhancing metabolic switching capacity.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Louise Burke</strong></span>
+                            <span class="article-card__date">January 11, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-run-line"></i></div>
+                    <div class="article-card__image article-card__image--mf5">
+                        <span class="article-card__badge">Exercise</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Fasted Training: Building Metabolic Machinery Through Strategic
+                            Exercise</h3>
+                        <p class="article-card__desc">Exercise physiology research confirms morning fasted workouts
+                            upregulate mitochondrial biogenesis and fat oxidation enzymes within 6 weeks.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. John Hawley</strong></span>
+                            <span class="article-card__date">January 9, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-test-tube-line"></i></div>
+                    <div class="article-card__image article-card__image--mf6">
+                        <span class="article-card__badge">Testing</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Measuring Your Metabolic Flexibility: Lab Tests and Home Methods
+                        </h3>
+                        <p class="article-card__desc">Clinical guidelines for assessing substrate oxidation patterns
+                            using respiratory exchange ratio and practical at-home indicators.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Mike T. Nelson</strong></span>
+                            <span class="article-card__date">January 7, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+<section class="topic-section" id="ancestral-nutrition">
+            <div class="topic-section__header">
+                <h2 class="topic-section__title">Ancestral Nutrition</h2>
+                <a href="journal.html" class="feature-cta">
+                    <span class="feature-cta__text">Read More</span>
+                    <span class="feature-cta__arrows">
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div class="topic-section__grid">
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-ancient-pavilion-line"></i></div>
+                    <div class="article-card__image article-card__image--an1">
+                        <span class="article-card__badge">Anthropology</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Harvard Study: Hunter-Gatherer Diets Show Remarkable Disease
+                            Resistance</h3>
+                        <p class="article-card__desc">Analysis of modern hunter-gatherer populations reveals near-zero
+                            rates of heart disease, diabetes, and obesity despite genetic similarity to Western
+                            populations.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Staffan Lindeberg</strong></span>
+                            <span class="article-card__date">January 16, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-leaf-line"></i></div>
+                    <div class="article-card__image article-card__image--an2">
+                        <span class="article-card__badge">Whole Foods</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Nutrient Density Revolution: Why Traditional Foods Outperform
+                            Modern Diets</h3>
+                        <p class="article-card__desc">USDA data reveals organ meats, wild fish, and traditional
+                            preparations contain 10-100x more micronutrients than processed alternatives.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Chris Masterjohn</strong></span>
+                            <span class="article-card__date">January 14, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-seedling-line"></i></div>
+                    <div class="article-card__image article-card__image--an3">
+                        <span class="article-card__badge">Fermentation</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Ancient Fermentation Practices: Modern Science Validates
+                            Traditional Wisdom</h3>
+                        <p class="article-card__desc">Microbiome research confirms fermented foods like sauerkraut,
+                            kimchi, and kefir contain unique probiotic strains absent from supplements.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Justin Sonnenburg</strong></span>
+                            <span class="article-card__date">January 12, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-drop-line"></i></div>
+                    <div class="article-card__image article-card__image--an4">
+                        <span class="article-card__badge">Bone Broth</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Collagen and Glycine: The Forgotten Amino Acids in Modern Diets
+                        </h3>
+                        <p class="article-card__desc">Nutrition research highlights how nose-to-tail eating provides
+                            essential amino acids missing from muscle-meat-only consumption patterns.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Sarah Ballantyne</strong></span>
+                            <span class="article-card__date">January 10, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-plant-line"></i></div>
+                    <div class="article-card__image article-card__image--an5">
+                        <span class="article-card__badge">Phytochemicals</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Wild Plants vs Cultivated: Nutrient Decline in Modern
+                            Agriculture</h3>
+                        <p class="article-card__desc">Comparative analysis shows wild edible plants contain
+                            significantly higher levels of phytonutrients and antioxidants than farmed varieties.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Jo Robinson</strong></span>
+                            <span class="article-card__date">January 8, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-sun-line"></i></div>
+                    <div class="article-card__image article-card__image--an6">
+                        <span class="article-card__badge">Traditional Fats</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">The Return of Saturated Fat: New Meta-Analysis Challenges
+                            Decades of Advice</h3>
+                        <p class="article-card__desc">Lancet review of 135,000 participants finds no association between
+                            saturated fat intake and cardiovascular mortality, vindicating traditional cooking fats.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Zoe Harcombe</strong></span>
+                            <span class="article-card__date">January 6, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+<section class="topic-section" id="protein-synthesis">
+            <div class="topic-section__header">
+                <h2 class="topic-section__title">Protein Synthesis</h2>
+                <a href="journal.html" class="feature-cta">
+                    <span class="feature-cta__text">Read More</span>
+                    <span class="feature-cta__arrows">
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div class="topic-section__grid">
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-flask-line"></i></div>
+                    <div class="article-card__image article-card__image--ps1">
+                        <span class="article-card__badge">Research</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Leucine Threshold: The 3g Trigger for Muscle Protein Synthesis
+                        </h3>
+                        <p class="article-card__desc">University of Texas research identifies the minimum leucine dose
+                            required to maximally stimulate mTOR signaling and muscle building.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Layne Norton</strong></span>
+                            <span class="article-card__date">January 17, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-time-line"></i></div>
+                    <div class="article-card__image article-card__image--ps2">
+                        <span class="article-card__badge">Timing</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Protein Distribution: Why 4-5 Meals Beats One Large Serving</h3>
+                        <p class="article-card__desc">Journal of Nutrition study shows evenly distributed protein intake
+                            across meals increases 24-hour muscle protein synthesis by 25%.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Stuart Phillips</strong></span>
+                            <span class="article-card__date">January 15, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-user-heart-line"></i></div>
+                    <div class="article-card__image article-card__image--ps3">
+                        <span class="article-card__badge">Aging</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Anabolic Resistance: Why Older Adults Need More Protein Per Meal
+                        </h3>
+                        <p class="article-card__desc">Geriatric medicine research shows adults over 60 require 40g+
+                            protein per meal to achieve the same anabolic response as younger individuals.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Luc van Loon</strong></span>
+                            <span class="article-card__date">January 13, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-restaurant-2-line"></i></div>
+                    <div class="article-card__image article-card__image--ps4">
+                        <span class="article-card__badge">Sources</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Complete vs Incomplete Proteins: Combining Plant Sources
+                            Effectively</h3>
+                        <p class="article-card__desc">American Journal of Clinical Nutrition provides evidence-based
+                            guidance on achieving optimal amino acid profiles through plant protein combinations.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Christopher Gardner</strong></span>
+                            <span class="article-card__date">January 11, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-moon-line"></i></div>
+                    <div class="article-card__image article-card__image--ps5">
+                        <span class="article-card__badge">Recovery</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Pre-Sleep Protein: Casein's Role in Overnight Muscle Recovery
+                        </h3>
+                        <p class="article-card__desc">Sleep research demonstrates 40g casein before bed elevates
+                            overnight muscle protein synthesis rates by 22% in resistance-trained adults.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Tim Snijders</strong></span>
+                            <span class="article-card__date">January 9, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-scales-2-line"></i></div>
+                    <div class="article-card__image article-card__image--ps6">
+                        <span class="article-card__badge">Requirements</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">The 1.6g/kg Threshold: Updated Protein Guidelines for Active
+                            Adults</h3>
+                        <p class="article-card__desc">Meta-analysis of 49 studies establishes optimal daily protein
+                            intake for muscle gain at 1.6-2.2g per kilogram of body weight.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Brad Schoenfeld</strong></span>
+                            <span class="article-card__date">January 7, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+<section class="topic-section" id="gut-health">
+            <div class="topic-section__header">
+                <h2 class="topic-section__title">Gut Health</h2>
+                <a href="journal.html" class="feature-cta">
+                    <span class="feature-cta__text">Read More</span>
+                    <span class="feature-cta__arrows">
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
+                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
+                    </span>
+                </a>
+            </div>
+
+            <div class="topic-section__grid">
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-microscope-line"></i></div>
+                    <div class="article-card__image article-card__image--gh1">
+                        <span class="article-card__badge">Microbiome</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">NIH Human Microbiome Project: 10,000 Species Living in Your Gut
+                        </h3>
+                        <p class="article-card__desc">Landmark research catalogs the diverse bacterial ecosystem in our
+                            intestines and links species diversity to immune function and mental health.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Rob Knight</strong></span>
+                            <span class="article-card__date">January 18, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-brain-line"></i></div>
+                    <div class="article-card__image article-card__image--gh2">
+                        <span class="article-card__badge">Gut-Brain Axis</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Your Second Brain: How Gut Bacteria Produce 95% of Your
+                            Serotonin</h3>
+                        <p class="article-card__desc">Caltech research reveals the enteric nervous system and gut
+                            microbiota directly influence mood, anxiety, and cognitive function.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Emeran Mayer</strong></span>
+                            <span class="article-card__date">January 16, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-seedling-line"></i></div>
+                    <div class="article-card__image article-card__image--gh3">
+                        <span class="article-card__badge">Prebiotics</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Fiber Diversity: Why 30 Different Plants Per Week Transforms
+                            Your Gut</h3>
+                        <p class="article-card__desc">American Gut Project data shows individuals eating 30+ plant
+                            varieties weekly have significantly more diverse microbiomes than those eating fewer.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Tim Spector</strong></span>
+                            <span class="article-card__date">January 14, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-heart-pulse-line"></i></div>
+                    <div class="article-card__image article-card__image--gh4">
+                        <span class="article-card__badge">Inflammation</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Leaky Gut Syndrome: Intestinal Permeability and Autoimmune
+                            Disease</h3>
+                        <p class="article-card__desc">Gastroenterology research links increased intestinal permeability
+                            to rheumatoid arthritis, Hashimoto's, and multiple sclerosis onset.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Alessio Fasano</strong></span>
+                            <span class="article-card__date">January 12, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-medicine-bottle-line"></i></div>
+                    <div class="article-card__image article-card__image--gh5">
+                        <span class="article-card__badge">Probiotics</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Strain-Specific Effects: Not All Probiotics Are Created Equal
+                        </h3>
+                        <p class="article-card__desc">Clinical trials identify specific bacterial strains for different
+                            conditions—Lactobacillus rhamnosus GG for diarrhea, Bifidobacterium longum for anxiety.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Gregor Reid</strong></span>
+                            <span class="article-card__date">January 10, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__icon"><i class="ri-capsule-line"></i></div>
+                    <div class="article-card__image article-card__image--gh6">
+                        <span class="article-card__badge">Antibiotics</span>
+                    </div>
+                    <div class="article-card__content">
+                        <h3 class="article-card__title">Microbiome Recovery: Rebuilding Gut Flora After Antibiotic
+                            Treatment</h3>
+                        <p class="article-card__desc">Stanford Medicine outlines evidence-based protocols for restoring
+                            gut bacteria diversity following antibiotic courses—timing, strains, and foods.</p>
+                        <div class="article-card__meta">
+                            <span class="article-card__author">By <strong>Dr. Erica Sonnenburg</strong></span>
+                            <span class="article-card__date">January 8, 2026</span>
+                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
+                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+    <!-- Pillar CTA -->
+    <section class="pillar-cta">
+        <div class="pillar-cta__inner">
+            <h2 class="pillar-cta__title">Not sure where to start?</h2>
+            <p class="pillar-cta__text">Dr. Okonkwo reads your history, bloods and habits before writing a single recommendation. The first consult is 75 minutes.</p>
+            <a href="contact.html" class="feature-cta">
+                <span class="feature-cta__text">Book a consult</span>
+                <span class="feature-cta__arrows">
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one" aria-hidden="true"></i>
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two" aria-hidden="true"></i>
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three" aria-hidden="true"></i>
+                </span>
+            </a>
+        </div>
+    </section>
+
+</main>
+<!-- Footer — fuzzy critter footer (three.js, ported to the static stack) -->
+<footer class="fcf-root">
+    <div class="fcf-top">
+        <div>
+            <p class="fcf-name">LifeSyncWell</p>
+            <p class="fcf-tag">A physician-led practice for nutrition, movement and mind.
+                Evidence over trends. Protocols over promises.</p>
+            <address class="fcf-addr">
+                14b Aba Road, Rumuola<br>
+                Port Harcourt, Rivers State
+            </address>
+        </div>
+
+        <nav class="fcf-cols" aria-label="Footer">
+            <div>
+                <p class="fcf-ct">Practice</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="about.html">About Dr. Okonkwo</a></li>
+                    <li><a class="fcf-link" href="contact.html">Book a consult</a></li>
+                    <li><a class="fcf-link" href="journal.html">The Journal</a></li>
+                    <li><a class="fcf-link" href="tools.html">Protocol Tools</a></li>
+                    <li><a class="fcf-link" href="privacy.html">Privacy</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Nutrition</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="nutrition.html#intermittent-fasting">Intermittent fasting</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#metabolic-flexibility">Metabolic flexibility</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#ancestral-nutrition">Ancestral nutrition</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#gut-health">Gut health</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Movement</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="movement.html#zone-2-cardio">Zone 2 cardio</a></li>
+                    <li><a class="fcf-link" href="movement.html#strength-protocols">Strength protocols</a></li>
+                    <li><a class="fcf-link" href="movement.html#hypertrophy-training">Hypertrophy</a></li>
+                    <li><a class="fcf-link" href="movement.html#hiit-protocols">HIIT</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Mindset</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="mindset.html#sleep-optimization">Sleep optimization</a></li>
+                    <li><a class="fcf-link" href="mindset.html#deep-work">Deep work</a></li>
+                    <li><a class="fcf-link" href="mindset.html#flow-state">Flow state</a></li>
+                    <li><a class="fcf-link" href="mindset.html#heat-cold-therapy">Heat &amp; cold therapy</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="fcf-bottom">
+        <span>&copy; 2026 LifeSyncWell &middot; Educational content, not personal medical advice.</span>
+        <span class="fcf-legal">
+            <span class="fcf-social">
+                <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-instagram-line" aria-hidden="true"></i></a>
+                <a href="https://www.youtube.com/" aria-label="YouTube" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-youtube-line" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-linkedin-box-line" aria-hidden="true"></i></a>
+                <a href="mailto:hello@livesyncwell.com" aria-label="Email"><i class="ri-mail-line"
+                        aria-hidden="true"></i></a>
+            </span>
+            <a class="fcf-link" href="privacy.html">Privacy</a>
+            <button type="button" class="fcf-again">Drop them again</button>
+        </span>
+    </div>
+
+    <div class="fcf-word" role="img" aria-label="LifeSyncWell"></div>
+    <div class="fcf-stage" aria-hidden="true"></div>
+    <div class="fcf-haze" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="fcf-sr">Six fuzzy creatures sit along the bottom of the footer. Drag them around, or click one to make it
+        hop.</p>
+</footer>
+
+<!-- GSAP core + plugins (vendored, full suite) -->
+<script src="JavaScript/vendor/gsap/gsap.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="JavaScript/vendor/gsap/SplitText.min.js"></script>
+<script src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script src="JavaScript/vendor/gsap/Flip.min.js"></script>
+<script src="JavaScript/vendor/gsap/CustomEase.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrollToPlugin.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrambleTextPlugin.min.js"></script>
+
+<!-- Shared chrome behavior -->
+<script src="JavaScript/site.js"></script>
+
+<!-- Fuzzy critter footer (three.js as ES modules) -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "./JavaScript/vendor/three/three.module.js"
+  }
+}
+</script>
+<script type="module" src="JavaScript/fuzzy-footer.js"></script>
+
+<!-- Page-specific behavior -->
+<script src="JavaScript/pillar.js"></script>
+
+</body>
+</html>

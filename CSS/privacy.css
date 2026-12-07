@@ -1,0 +1,90 @@
+/* ============================================
+   LifeSyncWell - privacy.css
+   Legal reading: narrow measure, quiet header.
+   (prose from base.css)
+   ============================================ */
+
+
+/* ---------- Legal structure ---------- */
+.legal-hero {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 140px 30px 10px;
+}
+
+.legal-hero__eyebrow {
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin: 0 0 16px;
+}
+
+.legal-hero__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.05;
+  color: var(--color-text-heading);
+  margin: 0;
+}
+
+.legal-hero__meta {
+  margin-top: 18px;
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+}
+
+.legal-body {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 30px 90px;
+  color: var(--color-text-body);
+  font-size: 0.99rem;
+  line-height: 1.75;
+}
+
+.legal-body__lede {
+  font-size: 1.12rem;
+  line-height: 1.7;
+  color: var(--color-text-heading);
+  margin: 0 0 10px;
+}
+
+.legal-body h2 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 1.65rem;
+  line-height: 1.2;
+  color: var(--color-text-heading);
+  margin: 46px 0 14px;
+}
+
+.legal-body p {
+  margin: 0 0 14px;
+}
+
+.legal-body ul {
+  margin: 0 0 8px;
+  padding-left: 22px;
+}
+
+.legal-body li {
+  margin: 8px 0;
+}
+
+.legal-body strong {
+  color: var(--color-text-heading);
+}
+
+.legal-body a {
+  color: var(--color-teal-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-body address {
+  font-style: normal;
+  color: var(--color-text-body);
+}
+

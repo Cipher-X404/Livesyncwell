@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocol Tools | LifeSyncWell</title>
+    <meta name="description" content="Zone 2 heart-rate zones, protein targets and fasting windows - three live calculators from the LifeSyncWell practice.">
+    <meta name="theme-color" content="#0e1513">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LifeSyncWell">
+    <meta property="og:title" content="Protocol Tools | LifeSyncWell">
+    <meta property="og:description" content="Zone 2 heart-rate zones, protein targets and fasting windows - three live calculators from the LifeSyncWell practice.">
+    <meta property="og:url" content="https://livesyncwell.com/tools.html">
+    <meta property="og:image" content="https://livesyncwell.com/Media/home2-hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Protocol Tools | LifeSyncWell">
+    <meta name="twitter:description" content="Zone 2 heart-rate zones, protein targets and fasting windows - three live calculators from the LifeSyncWell practice.">
+    <meta name="twitter:image" content="https://livesyncwell.com/Media/home2-hero.jpg">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalBusiness",
+        "name": "LifeSyncWell",
+        "description": "A physician-led practice for nutrition, movement and mind in Port Harcourt, Rivers State.",
+        "url": "https://livesyncwell.com/",
+        "logo": "https://livesyncwell.com/Media/logo.png",
+        "image": "https://livesyncwell.com/Media/home2-hero.jpg",
+        "email": "hello@livesyncwell.com",
+        "telephone": "+234-803-000-0000",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "14b Aba Road, Rumuola",
+            "addressLocality": "Port Harcourt",
+            "addressRegion": "Rivers State",
+            "addressCountry": "NG"
+        },
+        "founder": {
+            "@type": "Physician",
+            "name": "Dr. Amara Okonkwo",
+            "honorificSuffix": "MBBS, FWACP",
+            "worksFor": { "@type": "MedicalBusiness", "name": "LifeSyncWell" }
+        },
+        "openingHours": ["Tu-Fr 09:00-17:00", "Sa 10:00-13:00"]
+    }
+    </script>
+
+    <!-- Fonts (self-hosted) -->
+    <link href="CSS/vendor/fonts/fonts.css" rel="stylesheet">
+
+    <!-- Remix Icon (vendored) -->
+    <link href="CSS/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="Media/logo.png">
+
+    <!-- Shared chrome -->
+    <link rel="stylesheet" href="CSS/base.css">
+    <link rel="stylesheet" href="CSS/fuzzy-footer.css">
+    <link rel="stylesheet" href="CSS/tools.css">
+</head>
+<body data-page="tools">
+<!-- Navbar -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="navbar" id="navbar">
+    <div class="navbar-container">
+        <!-- Logo -->
+        <a href="index.html" class="navbar-logo">
+            <img src="Media/logo.png" alt="LifeSyncWell Logo" class="logo-img">
+            <span class="logo-text">LifeSyncWell</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav class="navbar-nav">
+            <!-- HOME -->
+            <div class="nav-item">
+                <a href="index.html" class="nav-link" data-nav="home">
+                    Home
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Home dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board logic-board--mini">
+                    <div class="logic-board__links">
+                        <a href="index.html" class="logic-board__link" data-insight="home1">
+                            <i class="ri-layout-4-line"></i>
+                            Home Style 1
+                        </a>
+                        <a href="home-2.html" class="logic-board__link" data-insight="home2">
+                            <i class="ri-layout-5-line"></i>
+                            Home Style 2
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-home">
+                            <i class="ri-home-smile-2-line insight-icon"></i>
+                            <span class="insight-title">Welcome Home</span>
+                            <p class="insight-text">Your wellness journey starts here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NUTRITION -->
+            <div class="nav-item">
+                <a href="nutrition.html" class="nav-link" data-nav="nutrition">
+                    Nutrition
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Nutrition dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="nutrition.html#intermittent-fasting" class="logic-board__link" data-insight="eat">
+                            <i class="ri-timer-flash-line"></i>
+                            Intermittent Fasting
+                        </a>
+                        <a href="nutrition.html#metabolic-flexibility" class="logic-board__link" data-insight="eat">
+                            <i class="ri-scales-3-line"></i>
+                            Metabolic Flexibility
+                        </a>
+                        <a href="nutrition.html#ancestral-nutrition" class="logic-board__link" data-insight="eat">
+                            <i class="ri-ancient-pavilion-line"></i>
+                            Ancestral Nutrition
+                        </a>
+                        <a href="nutrition.html#protein-synthesis" class="logic-board__link" data-insight="eat">
+                            <i class="ri-flask-line"></i>
+                            Protein Synthesis
+                        </a>
+                        <a href="nutrition.html#gut-health" class="logic-board__link" data-insight="eat">
+                            <i class="ri-microscope-line"></i>
+                            Gut Health
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-eat">
+                            <i class="ri-leaf-line insight-icon"></i>
+                            <span class="insight-title">Nutrition Architecture</span>
+                            <p class="insight-text">Build your body with precision fuel strategies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MOVEMENT -->
+            <div class="nav-item">
+                <a href="movement.html" class="nav-link" data-nav="movement">
+                    Movement
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Movement dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="movement.html#hypertrophy-training" class="logic-board__link" data-insight="move">
+                            <i class="ri-boxing-line"></i>
+                            Hypertrophy Training
+                        </a>
+                        <a href="movement.html#strength-protocols" class="logic-board__link" data-insight="move">
+                            <i class="ri-sword-line"></i>
+                            Strength Protocols
+                        </a>
+                        <a href="movement.html#posture-correction" class="logic-board__link" data-insight="move">
+                            <i class="ri-body-scan-line"></i>
+                            Posture Correction
+                        </a>
+                        <a href="movement.html#zone-2-cardio" class="logic-board__link" data-insight="move">
+                            <i class="ri-heart-pulse-line"></i>
+                            Zone 2 Cardio
+                        </a>
+                        <a href="movement.html#hiit-protocols" class="logic-board__link" data-insight="move">
+                            <i class="ri-flashlight-line"></i>
+                            HIIT Protocols
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-move">
+                            <i class="ri-run-line insight-icon"></i>
+                            <span class="insight-title">Body Engineering</span>
+                            <p class="insight-text">Optimize physical performance through movement science.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MINDSET -->
+            <div class="nav-item">
+                <a href="mindset.html" class="nav-link" data-nav="mindset">
+                    Mindset
+                </a>
+                <button class="dropdown-toggle" aria-label="Toggle Mindset dropdown">
+                    <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                </button>
+                <div class="logic-board">
+                    <div class="logic-board__links">
+                        <a href="mindset.html#deep-work" class="logic-board__link" data-insight="mind">
+                            <i class="ri-focus-3-line"></i>
+                            Deep Work
+                        </a>
+                        <a href="mindset.html#digital-minimalism" class="logic-board__link" data-insight="mind">
+                            <i class="ri-smartphone-line"></i>
+                            Digital Minimalism
+                        </a>
+                        <a href="mindset.html#flow-state" class="logic-board__link" data-insight="mind">
+                            <i class="ri-mental-health-line"></i>
+                            Flow State
+                        </a>
+                        <a href="mindset.html#sleep-optimization" class="logic-board__link" data-insight="mind">
+                            <i class="ri-moon-line"></i>
+                            Sleep Optimization
+                        </a>
+                        <a href="mindset.html#heat-cold-therapy" class="logic-board__link" data-insight="mind">
+                            <i class="ri-temp-hot-line"></i>
+                            Heat &amp; Cold Therapy
+                        </a>
+                    </div>
+                    <div class="logic-board__insight">
+                        <div class="insight-content" id="insight-mind">
+                            <i class="ri-brain-line insight-icon"></i>
+                            <span class="insight-title">Cognitive OS</span>
+                            <p class="insight-text">Upgrade your mental operating system for peak clarity.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JOURNAL -->
+            <div class="nav-item nav-item--simple">
+                <a href="journal.html" class="nav-link" data-nav="journal">
+                    Journal
+                </a>
+            </div>
+
+            <!-- TOOLS -->
+            <div class="nav-item nav-item--simple">
+                <a href="tools.html" class="nav-link is-active" data-nav="tools">
+                    Tools
+                </a>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="nav-item nav-item--simple">
+                <a href="about.html" class="nav-link" data-nav="about">
+                    About
+                </a>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+
+        <!-- Right Utilities -->
+        <div class="navbar-utilities">
+            <!-- Search -->
+            <button class="search-btn" id="searchBtn" aria-label="Search">
+                <i class="ri-search-line"></i>
+            </button>
+
+            <!-- Book a consult -->
+            <a href="contact.html" class="subscribe-btn" id="subscribeBtn" data-nav="contact">
+                <span class="subscribe-btn__label">Book a consult</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+</header>
+
+<!-- Search Modal -->
+<div class="search-modal" id="searchModal">
+    <div class="search-modal__content">
+        <div class="search-modal__header">
+            <i class="ri-search-line"></i>
+            <input type="search" class="search-input" id="searchInput" name="q" placeholder="Search LifeSyncWell..."
+                maxlength="200" inputmode="search" autocomplete="off" spellcheck="false"
+                aria-label="Search LifeSyncWell" autofocus>
+            <button class="search-close" id="searchClose" aria-label="Close search">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="search-modal__hints">
+            <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> to browse &middot; <kbd>Enter</kbd> to open</span>
+            <span>Press <kbd>ESC</kbd> to close</span>
+        </div>
+    </div>
+</div>
+
+<main id="main-content">
+
+    <!-- Tools hero -->
+    <section class="tools-hero">
+        <p class="tools-hero__eyebrow">Protocol Tools</p>
+        <h1 class="tools-hero__title">Run the numbers<br>on yourself</h1>
+        <p class="tools-hero__lede">Three calculators the practice uses in consults — heart-rate zones, protein
+            targets and fasting windows. No email capture, no accounts. Your inputs never leave this page.</p>
+    </section>
+
+    <!-- Tool: Zone 2 -->
+    <section class="tool-card" id="tool-zone2" data-reveal>
+        <header class="tool-card__head">
+            <span class="tool-card__index">01</span>
+            <div>
+                <h2 class="tool-card__title">Zone 2 heart-rate</h2>
+                <p class="tool-card__sub">Karvonen method — zones built from your own heart-rate reserve, not a
+                    population guess.</p>
+            </div>
+        </header>
+
+        <div class="tool-card__body">
+            <div class="tool-card__inputs">
+                <div class="tool-field">
+                    <label for="z2-age">Age</label>
+                    <input type="number" id="z2-age" min="16" max="99" step="1" value="34" inputmode="numeric">
+                </div>
+                <div class="tool-field">
+                    <label for="z2-rhr">Resting heart rate <span class="tool-field__opt">on waking, bpm</span></label>
+                    <input type="number" id="z2-rhr" min="35" max="110" step="1" value="62" inputmode="numeric">
+                </div>
+            </div>
+
+            <div class="tool-card__result" aria-live="polite">
+                <p class="tool-result__label">Zone 2 range</p>
+                <p class="tool-result__figure"><span id="z2-low">—</span><span class="tool-result__dash">–</span><span
+                        id="z2-high">—</span><span class="tool-result__unit">bpm</span></p>
+                <div class="z2-bar" aria-hidden="true">
+                    <div class="z2-bar__zone" id="z2-zone"></div>
+                </div>
+                <p class="tool-result__note" id="z2-note">60–70% of your heart-rate reserve — conversational pace,
+                    nasal-breathing able.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool: Protein -->
+    <section class="tool-card" id="tool-protein" data-reveal>
+        <header class="tool-card__head">
+            <span class="tool-card__index">02</span>
+            <div>
+                <h2 class="tool-card__title">Protein target</h2>
+                <p class="tool-card__sub">Per-kilogram intake from the current sports-nutrition literature, split
+                    into practical meals.</p>
+            </div>
+        </header>
+
+        <div class="tool-card__body">
+            <div class="tool-card__inputs">
+                <div class="tool-field">
+                    <label for="pr-weight">Body weight</label>
+                    <div class="tool-field__combo">
+                        <input type="number" id="pr-weight" min="30" max="250" step="0.1" value="72" inputmode="decimal">
+                        <select id="pr-unit" aria-label="Weight unit">
+                            <option value="kg" selected>kg</option>
+                            <option value="lb">lb</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="tool-field">
+                    <label for="pr-load">Training load</label>
+                    <select id="pr-load">
+                        <option value="1.2">Mostly desk-based</option>
+                        <option value="1.6" selected>Training 3–4× / week</option>
+                        <option value="1.8">Training 5–6× / week</option>
+                        <option value="2.2">Athlete / leaning out</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="tool-card__result" aria-live="polite">
+                <p class="tool-result__label">Daily target</p>
+                <p class="tool-result__figure"><span id="pr-total">—</span><span class="tool-result__unit">g / day</span>
+                </p>
+                <p class="tool-result__split" id="pr-split">—</p>
+                <p class="tool-result__note">Spread across 3–4 feeds; leucine-rich sources first after training.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool: Fasting window -->
+    <section class="tool-card" id="tool-fasting" data-reveal>
+        <header class="tool-card__head">
+            <span class="tool-card__index">03</span>
+            <div>
+                <h2 class="tool-card__title">Fasting window</h2>
+                <p class="tool-card__sub">Anchor your eating window to the day you actually live — pick a protocol
+                    and a first-meal time.</p>
+            </div>
+        </header>
+
+        <div class="tool-card__body">
+            <div class="tool-card__inputs">
+                <div class="tool-field">
+                    <label for="fa-protocol">Protocol</label>
+                    <select id="fa-protocol">
+                        <option value="14">14:10 — gentle (beginner)</option>
+                        <option value="16" selected>16:8 — the standard</option>
+                        <option value="18">18:6 — tightened</option>
+                        <option value="20">20:4 — warrior</option>
+                        <option value="23">23:1 — one meal</option>
+                    </select>
+                </div>
+                <div class="tool-field">
+                    <label for="fa-start">First meal at</label>
+                    <input type="time" id="fa-start" value="12:00">
+                </div>
+            </div>
+
+            <div class="tool-card__result" aria-live="polite">
+                <p class="tool-result__label">Your day</p>
+                <p class="tool-result__figure tool-result__figure--time"><span id="fa-eat">—</span><span
+                        class="tool-result__dash">·</span><span id="fa-fast" class="tool-result__fast">—</span></p>
+                <p class="tool-result__split" id="fa-summary">—</p>
+                <p class="tool-result__note">Fast with water, black coffee or plain tea. Break the fast with protein,
+                    not sugar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Note + CTAs -->
+    <section class="tools-note" data-reveal>
+        <div class="tools-note__text">
+            <h2>These are estimates, not prescriptions.</h2>
+            <p>Formulas are population averages — useful for starting points, not for medical decisions. If you have
+                a cardiovascular condition, are pregnant, or take blood-pressure medication, talk to Dr. Okonkwo
+                before changing your training zones or eating window.</p>
+        </div>
+        <div class="tools-note__actions">
+            <a href="contact.html" class="feature-cta">
+                <span class="feature-cta__text">Book a consult</span>
+                <span class="feature-cta__arrows">
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one" aria-hidden="true"></i>
+                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two" aria-hidden="true"></i>
+                </span>
+            </a>
+            <a href="journal.html" class="tools-note__ghost">Read the journal</a>
+        </div>
+    </section>
+
+</main>
+<!-- Footer — fuzzy critter footer (three.js, ported to the static stack) -->
+<footer class="fcf-root">
+    <div class="fcf-top">
+        <div>
+            <p class="fcf-name">LifeSyncWell</p>
+            <p class="fcf-tag">A physician-led practice for nutrition, movement and mind.
+                Evidence over trends. Protocols over promises.</p>
+            <address class="fcf-addr">
+                14b Aba Road, Rumuola<br>
+                Port Harcourt, Rivers State
+            </address>
+        </div>
+
+        <nav class="fcf-cols" aria-label="Footer">
+            <div>
+                <p class="fcf-ct">Practice</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="about.html">About Dr. Okonkwo</a></li>
+                    <li><a class="fcf-link" href="contact.html">Book a consult</a></li>
+                    <li><a class="fcf-link" href="journal.html">The Journal</a></li>
+                    <li><a class="fcf-link" href="tools.html">Protocol Tools</a></li>
+                    <li><a class="fcf-link" href="privacy.html">Privacy</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Nutrition</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="nutrition.html#intermittent-fasting">Intermittent fasting</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#metabolic-flexibility">Metabolic flexibility</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#ancestral-nutrition">Ancestral nutrition</a></li>
+                    <li><a class="fcf-link" href="nutrition.html#gut-health">Gut health</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Movement</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="movement.html#zone-2-cardio">Zone 2 cardio</a></li>
+                    <li><a class="fcf-link" href="movement.html#strength-protocols">Strength protocols</a></li>
+                    <li><a class="fcf-link" href="movement.html#hypertrophy-training">Hypertrophy</a></li>
+                    <li><a class="fcf-link" href="movement.html#hiit-protocols">HIIT</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="fcf-ct">Mindset</p>
+                <ul class="fcf-list">
+                    <li><a class="fcf-link" href="mindset.html#sleep-optimization">Sleep optimization</a></li>
+                    <li><a class="fcf-link" href="mindset.html#deep-work">Deep work</a></li>
+                    <li><a class="fcf-link" href="mindset.html#flow-state">Flow state</a></li>
+                    <li><a class="fcf-link" href="mindset.html#heat-cold-therapy">Heat &amp; cold therapy</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="fcf-bottom">
+        <span>&copy; 2026 LifeSyncWell &middot; Educational content, not personal medical advice.</span>
+        <span class="fcf-legal">
+            <span class="fcf-social">
+                <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-instagram-line" aria-hidden="true"></i></a>
+                <a href="https://www.youtube.com/" aria-label="YouTube" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-youtube-line" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><i
+                        class="ri-linkedin-box-line" aria-hidden="true"></i></a>
+                <a href="mailto:hello@livesyncwell.com" aria-label="Email"><i class="ri-mail-line"
+                        aria-hidden="true"></i></a>
+            </span>
+            <a class="fcf-link" href="privacy.html">Privacy</a>
+            <button type="button" class="fcf-again">Drop them again</button>
+        </span>
+    </div>
+
+    <div class="fcf-word" role="img" aria-label="LifeSyncWell"></div>
+    <div class="fcf-stage" aria-hidden="true"></div>
+    <div class="fcf-haze" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="fcf-sr">Six fuzzy creatures sit along the bottom of the footer. Drag them around, or click one to make it
+        hop.</p>
+</footer>
+
+<!-- GSAP core + plugins (vendored, full suite) -->
+<script src="JavaScript/vendor/gsap/gsap.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="JavaScript/vendor/gsap/SplitText.min.js"></script>
+<script src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script src="JavaScript/vendor/gsap/Flip.min.js"></script>
+<script src="JavaScript/vendor/gsap/CustomEase.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrollToPlugin.min.js"></script>
+<script src="JavaScript/vendor/gsap/ScrambleTextPlugin.min.js"></script>
+
+<!-- Shared chrome behavior -->
+<script src="JavaScript/site.js"></script>
+
+<!-- Fuzzy critter footer (three.js as ES modules) -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "./JavaScript/vendor/three/three.module.js"
+  }
+}
+</script>
+<script type="module" src="JavaScript/fuzzy-footer.js"></script>
+
+<!-- Page-specific behavior -->
+<script src="JavaScript/tools.js"></script>
+
+</body>
+</html>
