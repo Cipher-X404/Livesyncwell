@@ -295,16 +295,117 @@
         });
     }
 
+    /* ---------- Newsletter modal ---------- */
+    function initNewsletter() {
+        var btn = document.getElementById("subscribeBtn");
+        var modal = document.getElementById("nlModal");
+        if (!btn || !modal) return null;
+        var closeBtn = document.getElementById("nlClose");
+        var form = document.getElementById("nlForm");
+        var email = document.getElementById("nlEmail");
+        var error = document.getElementById("nlError");
+        var success = document.getElementById("nlSuccess");
+
+        function showSuccess() {
+            if (form) form.hidden = true;
+            if (success) {
+                success.hidden = false;
+                var reduced = window.LSW && window.LSW.reduceMotion;
+                if (window.gsap && window.DrawSVGPlugin && !reduced) {
+                    var circle = success.querySelector("circle");
+                    var path = success.querySelector("path");
+                    if (circle && path) {
+                        gsap.fromTo(circle, { drawSVG: "0%" }, { drawSVG: "100%", duration: 0.7, ease: "power2.out" });
+                        gsap.fromTo(path, { drawSVG: "0%" }, { drawSVG: "100%", duration: 0.45, delay: 0.5, ease: "power2.out" });
+                    }
+                }
+            }
+        }
+
+        function open() {
+            modal.classList.add("active");
+            modal.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+            var stored = null;
+            try { stored = localStorage.getItem("lsw-newsletter"); } catch (e) { /* private mode */ }
+            if (stored && success && form) {
+                showSuccess();
+            }
+            setTimeout(function () {
+                if (email && !email.closest("form").hidden) email.focus();
+            }, 120);
+        }
+
+        function close() {
+            modal.classList.remove("active");
+            modal.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+        }
+
+        btn.addEventListener("click", open);
+        if (closeBtn) closeBtn.addEventListener("click", close);
+        modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+
+        if (form) {
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+                var value = (email.value || "").trim();
+                var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value);
+                if (!valid) {
+                    if (error) error.hidden = false;
+                    email.focus();
+                    return;
+                }
+                if (error) error.hidden = true;
+                try { localStorage.setItem("lsw-newsletter", value); } catch (err) { /* ignore */ }
+                showSuccess();
+            });
+            if (email) email.addEventListener("input", function () { if (error) error.hidden = true; });
+        }
+
+        return { close: close, modal: modal };
+    }
+
+    /* ---------- Floating coffee: DrawSVG loop + gentle float ---------- */
+    function initCoffeeFab() {
+        var fab = document.getElementById("coffeeFab");
+        if (!fab || !window.gsap) return;
+        var paths = fab.querySelectorAll(".cf-draw");
+        if (!paths.length) return;
+        var reduced = window.LSW ? window.LSW.reduceMotion : false;
+        if (reduced || !window.DrawSVGPlugin) return; /* strokes render fully by default */
+        gsap.set(paths, { drawSVG: "0%" });
+        gsap.to(paths, {
+            drawSVG: "100%",
+            duration: 1.7,
+            stagger: 0.22,
+            ease: "power1.inOut",
+            repeat: -1,
+            repeatDelay: 0.9,
+            yoyo: true
+        });
+        gsap.to(fab, {
+            y: -5,
+            duration: 2.6,
+            ease: "sine.inOut",
+            repeat: -1,
+            yoyo: true
+        });
+    }
+
     /* ---------- Boot ---------- */
     document.addEventListener("DOMContentLoaded", function () {
         var navbar = initNavbar();
         var search = initSearch();
+        var newsletter = initNewsletter();
+        initCoffeeFab();
         initInsights();
         initAnchors();
 
         document.addEventListener("keydown", function (e) {
             if (e.key === "Escape") {
                 if (search && search.searchModal.classList.contains("active")) search.closeSearch();
+                if (newsletter && newsletter.modal.classList.contains("active")) newsletter.close();
                 if (navbar && navbar.navbarNav.classList.contains("active")) navbar.closeMobileMenu();
                 var vModal = document.getElementById("videoManifestoModal");
                 if (vModal && vModal.classList.contains("active")) {

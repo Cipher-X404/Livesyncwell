@@ -14,6 +14,9 @@
             <button type="button" class="article-print" id="articlePrint">
                 <i class="ri-printer-line" aria-hidden="true"></i> Print
             </button>
+            <button type="button" class="article-print" id="articleShare">
+                <i class="ri-share-line" aria-hidden="true"></i> <span id="shareLabel">Share</span>
+            </button>
         </div>
     </header>
 
@@ -55,6 +58,18 @@
             <blockquote class="article-quote">
                 <p>The microbiome is not a personality. It is an organ with inputs — and we already know most of the inputs.</p>
             </blockquote>
+
+            <!-- Inline video -->
+            <figure class="article-video" data-video-src="Media/129423-744370596_medium.mp4">
+                <button type="button" class="article-video__poster" aria-label="Play video: the two-way street, explained">
+                    <img src="Media/video image.png" alt="" width="960" height="540" loading="lazy">
+                    <span class="article-video__play"><i class="ri-play-fill" aria-hidden="true"></i></span>
+                    <span class="article-video__badge"><i class="ri-vidicon-line" aria-hidden="true"></i> Watch ·
+                        4 min</span>
+                </button>
+                <figcaption>The two-way street, explained — how the vagus nerve carries gut signals upward, and
+                    what a psychobiotic trial actually measures.</figcaption>
+            </figure>
 
             <h2 id="psychobiotics">Psychobiotics, honestly</h2>
             <p>"Psychobiotic" is a useful word for a specific claim: that a live organism, when taken in adequate amounts, produces a mental health benefit. The category is real. The category is also where most of the hype lives, so here is how I read a label before I'll recommend it:</p>
@@ -101,6 +116,33 @@
             </footer>
         </article>
     </div>
+
+    <!-- Discussion -->
+    <section class="article-comments" id="comments" aria-labelledby="commentsTitle">
+        <div class="article-comments__head">
+            <h2 id="commentsTitle">Discussion <span class="article-comments__count" id="commentCount">0</span>
+            </h2>
+            <p class="article-comments__sub">Keep it civil and specific. Comments are stored in your browser —
+                no account, no tracking.</p>
+        </div>
+
+        <form class="comment-form" id="commentForm" novalidate>
+            <div class="comment-form__row">
+                <label class="visually-hidden" for="commentName">Your name</label>
+                <input type="text" id="commentName" name="name" placeholder="Your name" maxlength="60"
+                    autocomplete="name" required>
+            </div>
+            <label class="visually-hidden" for="commentBody">Your comment</label>
+            <textarea id="commentBody" name="body" placeholder="Add to the discussion — a question, a counterpoint, something you tried…" rows="4" maxlength="2000" required></textarea>
+            <div class="comment-form__foot">
+                <p class="comment-form__error" id="commentError" hidden>Both a name and a comment are needed.</p>
+                <button type="submit" class="comment-form__submit">Post comment</button>
+            </div>
+        </form>
+
+        <p class="comment-empty" id="commentEmpty">No comments yet — start the discussion.</p>
+        <ul class="comment-list" id="commentList"></ul>
+    </section>
 
     <!-- Related -->
     <section class="article-related" aria-labelledby="related-title">

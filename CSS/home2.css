@@ -910,3 +910,56 @@ body[data-page="home2"] {
     gap: 8px;
   }
 }
+
+/* ---------- Coffee support section ---------- */
+.h2-coffee {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 100px 30px 40px;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.h2-coffee__body .h2-section-head__no {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.h2-coffee__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(2rem, 4.5vw, 3.4rem);
+  line-height: 1.05;
+  color: var(--h2-paper);
+  margin-bottom: 20px;
+}
+
+.h2-coffee__text {
+  color: var(--h2-muted);
+  line-height: 1.75;
+  max-width: 54ch;
+  margin-bottom: 30px;
+}
+
+.h2-coffee__cup {
+  justify-self: center;
+  color: var(--h2-accent);
+}
+
+.h2-coffee__cup i {
+  font-size: clamp(5rem, 10vw, 8.5rem);
+}
+
+@media (max-width: 767px) {
+  .h2-coffee {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-top: 70px;
+  }
+
+  .h2-coffee__cup {
+    justify-self: start;
+  }
+}

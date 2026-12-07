@@ -1985,3 +1985,87 @@
     padding-right: 0;
   }
 }
+
+/* ---------- Genre lede (site explainer) ---------- */
+.genre-lede {
+  max-width: 62ch;
+  margin: -8px auto 44px;
+  text-align: center;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+  font-size: 1.03rem;
+}
+
+/* ---------- Coffee CTA ---------- */
+.coffee-cta {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 90px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border-light);
+}
+
+.coffee-cta__text {
+  max-width: 640px;
+}
+
+.coffee-cta__eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-bottom: 16px;
+}
+
+.coffee-cta__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+  line-height: 1.05;
+  color: var(--color-text-heading);
+  margin-bottom: 18px;
+}
+
+.coffee-cta__sub {
+  color: var(--color-text-muted);
+  line-height: 1.75;
+  max-width: 56ch;
+}
+
+.coffee-cta__action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.coffee-cta__note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.coffee-cta__note i {
+  color: var(--color-teal);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 767px) {
+  .coffee-cta {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    gap: 34px;
+  }
+
+  .genre-lede {
+    text-align: left;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}

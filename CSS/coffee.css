@@ -1,0 +1,444 @@
+/* ============================================
+   LifeSyncWell - coffee.css
+   Support/donate page: hero + cup draw,
+   tiers, checkout panel, funds aside.
+   ============================================ */
+
+/* ---------- Hero ---------- */
+.coffee-hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 150px 30px 40px;
+  position: relative;
+}
+
+.coffee-hero__eyebrow {
+  font-size: 0.82rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-bottom: 18px;
+}
+
+.coffee-hero__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(2.8rem, 7vw, 5.2rem);
+  line-height: 1.02;
+  color: var(--color-text-heading);
+}
+
+.coffee-hero__lede {
+  max-width: 56ch;
+  margin-top: 24px;
+  color: var(--color-text-body);
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
+
+.coffee-hero__cup {
+  position: absolute;
+  right: 30px;
+  top: 130px;
+  width: clamp(120px, 16vw, 190px);
+  color: var(--color-teal);
+}
+
+.coffee-hero__cup svg {
+  width: 100%;
+  height: auto;
+}
+
+.cc-draw {
+  stroke: currentColor;
+  stroke-width: 3.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+/* ---------- Tiers ---------- */
+.coffee-tiers {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 30px 10px;
+}
+
+.coffee-tiers__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.coffee-tier {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 28px 26px 26px;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-body);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.coffee-tier:hover {
+  border-color: var(--border-medium);
+}
+
+.coffee-tier.is-active {
+  border-color: var(--color-teal);
+  background: #f2f8f7;
+}
+
+.coffee-tier:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+.coffee-tier__cup {
+  color: var(--color-teal);
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.coffee-tier__name {
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.coffee-tier__price {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.5vw, 2.7rem);
+  line-height: 1;
+  color: var(--color-text-heading);
+}
+
+.coffee-tier__price span {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.coffee-tier__note {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.coffee-custom {
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.coffee-custom label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-text-heading);
+}
+
+.coffee-custom__field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border-medium);
+  border-radius: 8px;
+  padding: 0.55rem 0.9rem;
+  background: #ffffff;
+}
+
+.coffee-custom__field span {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.coffee-custom__field input {
+  border: none;
+  outline: none;
+  width: 110px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text-body);
+}
+
+/* ---------- Checkout ---------- */
+.coffee-checkout {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 44px 30px 30px;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 44px;
+  align-items: start;
+}
+
+.coffee-checkout__panel {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 40px 40px 38px;
+}
+
+.coffee-checkout__eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-bottom: 12px;
+}
+
+.coffee-checkout__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  color: var(--color-text-heading);
+  margin-bottom: 8px;
+}
+
+.coffee-checkout__title span {
+  color: var(--color-teal);
+}
+
+.coffee-checkout__freq {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 26px;
+}
+
+.coffee-checkout__row {
+  margin-bottom: 18px;
+}
+
+.coffee-checkout__row label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-text-heading);
+  margin-bottom: 7px;
+}
+
+.coffee-checkout__row input {
+  width: 100%;
+  border: 1px solid var(--border-medium);
+  border-radius: 8px;
+  padding: 0.9rem 1.05rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text-body);
+  background: #ffffff;
+  transition: border-color 0.2s ease;
+}
+
+.coffee-checkout__row input:focus {
+  outline: none;
+  border-color: var(--color-teal);
+}
+
+.coffee-checkout__error {
+  color: #b42318;
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+
+.coffee-checkout__pay {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 8px;
+  padding: 1.05rem 1.5rem;
+  background: var(--color-teal);
+  color: #ffffff;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1.02rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.coffee-checkout__pay:hover {
+  background: var(--color-teal-dark);
+}
+
+.coffee-checkout__pay[disabled] {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.coffee-checkout__secure {
+  margin-top: 14px;
+  font-size: 0.82rem;
+  color: var(--color-text-light);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: center;
+}
+
+.coffee-checkout__success {
+  text-align: center;
+  padding: 26px 0 10px;
+}
+
+.coffee-checkout__success svg {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  display: block;
+}
+
+.coffee-checkout__success circle,
+.coffee-checkout__success path {
+  fill: none;
+  stroke: var(--color-teal);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.coffee-checkout__success h3 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  color: var(--color-text-heading);
+  margin-bottom: 10px;
+}
+
+.coffee-checkout__success p {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.coffee-checkout__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-teal);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.coffee-checkout__back:hover {
+  color: var(--color-teal-dark);
+}
+
+/* ---------- Funds aside ---------- */
+.coffee-funds {
+  background: #0e1513;
+  color: #e7edeb;
+  border-radius: 16px;
+  padding: 38px 34px;
+}
+
+.coffee-funds h3 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin-bottom: 22px;
+  color: #ffffff;
+}
+
+.coffee-funds ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-bottom: 26px;
+}
+
+.coffee-funds li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.coffee-funds li i {
+  font-size: 1.35rem;
+  color: var(--color-teal-light, #6fc0b4);
+  margin-top: 2px;
+}
+
+.coffee-funds li strong {
+  display: block;
+  font-size: 0.97rem;
+  margin-bottom: 4px;
+  color: #ffffff;
+}
+
+.coffee-funds li span {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #9fb0ab;
+}
+
+.coffee-funds__promise {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  padding-top: 20px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #9fb0ab;
+  font-style: italic;
+}
+
+/* ---------- Back link ---------- */
+.coffee-back {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 30px 110px;
+}
+
+.coffee-back a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.coffee-back a:hover {
+  color: var(--color-teal);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .coffee-checkout {
+    grid-template-columns: 1fr;
+  }
+
+  .coffee-hero__cup {
+    position: static;
+    margin-top: 34px;
+    width: 130px;
+  }
+}
+
+@media (max-width: 767px) {
+  .coffee-hero {
+    padding-top: 130px;
+  }
+
+  .coffee-tiers__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .coffee-checkout__panel {
+    padding: 30px 22px;
+  }
+}
