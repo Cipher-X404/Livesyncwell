@@ -11,5 +11,15 @@
 <!-- Shared chrome behavior -->
 <script src="JavaScript/site.js"></script>
 
+<!-- Fuzzy critter footer (three.js as ES modules) -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "./JavaScript/vendor/three/three.module.js"
+  }
+}
+</script>
+<script type="module" src="JavaScript/fuzzy-footer.js"></script>
+
 <!-- Page-specific behavior -->
 {{PAGE_JS}}
