@@ -2577,3 +2577,31 @@ button {
 :where(section, h1, h2, h3, article)[id] {
   scroll-margin-top: 110px;
 }
+
+/* ---------- WebGL shader background (shader-bg.js) ---------- */
+/* Fixed canvas mounted as <body>'s first child: paints above the propagated
+   body background (z-index:-1) and below all content — navbar (z:1000),
+   cards, FAB (z:1500), modals (z:1600+), fuzzy footer. Never intercepts
+   pointer events; the script listens on window instead. */
+.shader-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  display: block;
+  pointer-events: none;
+}
+
+/* Dark-mesh recipe: full strength on the dark page (Home 2), gently
+   veiled on the light pages so dark text keeps its contrast — the mesh
+   reads as a smoky drift over #fafbfc instead of a black band. */
+body:not([data-page="home2"]) .shader-bg {
+  opacity: 0.18;
+}
+
+@media print {
+  .shader-bg {
+    display: none !important;
+  }
+}
