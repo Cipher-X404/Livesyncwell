@@ -8,8 +8,8 @@
             <span class="logo-text">LifeSyncWell</span>
         </a>
 
-        <!-- Navigation Links -->
-        <nav class="navbar-nav">
+        <!-- Navigation Links (uncluttered primary pillars) -->
+        <nav class="navbar-nav" aria-label="Primary navigation">
             <!-- HOME -->
             <div class="nav-item">
                 <a href="index.html" class="nav-link" data-nav="home">
@@ -161,46 +161,22 @@
                     </div>
                 </div>
             </div>
-
-            <!-- JOURNAL -->
-            <div class="nav-item nav-item--simple">
-                <a href="journal.html" class="nav-link" data-nav="journal">
-                    Journal
-                </a>
-            </div>
-
-            <!-- TOOLS -->
-            <div class="nav-item nav-item--simple">
-                <a href="tools.html" class="nav-link" data-nav="tools">
-                    Tools
-                </a>
-            </div>
-
-            <!-- ABOUT -->
-            <div class="nav-item nav-item--simple">
-                <a href="about.html" class="nav-link" data-nav="about">
-                    About
-                </a>
-            </div>
         </nav>
 
-        <!-- Mobile Menu Toggle -->
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-        </button>
-
-        <!-- Right Utilities -->
+        <!-- Right Utilities: Search + Menu Bar Trigger -->
         <div class="navbar-utilities">
-            <!-- Search -->
-            <button class="search-btn" id="searchBtn" aria-label="Search">
-                <i class="ri-search-line"></i>
+            <button class="search-btn" id="searchBtn" aria-label="Search site">
+                <i class="ri-search-line" aria-hidden="true"></i>
+                <kbd class="search-btn__key" aria-hidden="true">/</kbd>
             </button>
 
-            <!-- Newsletter -->
-            <button type="button" class="subscribe-btn" id="subscribeBtn" aria-haspopup="dialog">
-                <span class="subscribe-btn__label">Subscribe</span>
+            <button type="button" class="menu-bar-btn" id="menuBarBtn" aria-label="Open practice menu"
+                aria-expanded="false" aria-controls="menuBar">
+                <span class="menu-bar-btn__label">Menu</span>
+                <span class="menu-bar-btn__lines" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                </span>
             </button>
         </div>
     </div>
@@ -208,6 +184,103 @@
     <!-- Reading Progress Bar -->
     <div class="progress-bar" id="progressBar"></div>
 </header>
+
+<!-- Slide-Over Practice Menu Bar -->
+<div class="menu-bar-overlay" id="menuBarOverlay" aria-hidden="true"></div>
+<aside class="menu-bar" id="menuBar" role="dialog" aria-modal="true" aria-labelledby="menuBarTitle" aria-hidden="true">
+    <div class="menu-bar__head">
+        <div>
+            <p class="menu-bar__kicker" id="menuBarTitle">Practice Menu</p>
+            <p class="menu-bar__sub">LifeSyncWell &middot; Port Harcourt</p>
+        </div>
+        <button type="button" class="menu-bar__close" id="menuBarClose" aria-label="Close practice menu">
+            <i class="ri-close-line" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <div class="menu-bar__scroll">
+        <!-- Mobile/Tablet Primary Navigation (mirrors center bar on <= 991px) -->
+        <nav class="menu-bar__pillars" aria-label="Primary sections">
+            <p class="menu-bar__group-label">Systems &amp; Editions</p>
+            <div class="menu-bar__pillar-grid">
+                <a href="index.html" class="menu-bar__pillar">
+                    <i class="ri-layout-4-line" aria-hidden="true"></i>
+                    <span>Home Style 1</span>
+                </a>
+                <a href="home-2.html" class="menu-bar__pillar">
+                    <i class="ri-layout-5-line" aria-hidden="true"></i>
+                    <span>Home Style 2</span>
+                </a>
+                <a href="nutrition.html" class="menu-bar__pillar" data-nav="nutrition">
+                    <i class="ri-leaf-line" aria-hidden="true"></i>
+                    <span>Nutrition</span>
+                </a>
+                <a href="movement.html" class="menu-bar__pillar" data-nav="movement">
+                    <i class="ri-run-line" aria-hidden="true"></i>
+                    <span>Movement</span>
+                </a>
+                <a href="mindset.html" class="menu-bar__pillar" data-nav="mindset">
+                    <i class="ri-brain-line" aria-hidden="true"></i>
+                    <span>Mindset</span>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Practice Index: Tools, About, Research, Support -->
+        <nav class="menu-bar__section" aria-label="Practice resources">
+            <p class="menu-bar__group-label">Practice &amp; Tools</p>
+
+            <a href="tools.html" class="menu-bar__link" data-nav="tools">
+                <span class="menu-bar__icon"><i class="ri-calculator-line" aria-hidden="true"></i></span>
+                <span class="menu-bar__meta">
+                    <span class="menu-bar__name">Protocol Tools</span>
+                    <span class="menu-bar__desc">Zone 2 heart rate, protein dosing &amp; fasting calculators</span>
+                </span>
+                <i class="ri-arrow-right-up-line menu-bar__arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="about.html" class="menu-bar__link" data-nav="about">
+                <span class="menu-bar__icon"><i class="ri-stethoscope-line" aria-hidden="true"></i></span>
+                <span class="menu-bar__meta">
+                    <span class="menu-bar__name">About Dr. Okonkwo</span>
+                    <span class="menu-bar__desc">Internal &amp; lifestyle medicine &middot; 18 years in practice</span>
+                </span>
+                <i class="ri-arrow-right-up-line menu-bar__arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="article.html" class="menu-bar__link">
+                <span class="menu-bar__icon"><i class="ri-microscope-line" aria-hidden="true"></i></span>
+                <span class="menu-bar__meta">
+                    <span class="menu-bar__name">Featured Monograph</span>
+                    <span class="menu-bar__desc">The Microbiome Revolution &amp; the gut-brain axis</span>
+                </span>
+                <i class="ri-arrow-right-up-line menu-bar__arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="coffee.html" class="menu-bar__link">
+                <span class="menu-bar__icon"><i class="ri-cup-line" aria-hidden="true"></i></span>
+                <span class="menu-bar__meta">
+                    <span class="menu-bar__name">Buy the Doctor a Coffee</span>
+                    <span class="menu-bar__desc">Reader-funded essays, trials &amp; video explainers</span>
+                </span>
+                <i class="ri-arrow-right-up-line menu-bar__arrow" aria-hidden="true"></i>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Menu Bar Action Buttons -->
+    <div class="menu-bar__actions">
+        <button type="button" class="menu-bar__btn menu-bar__btn--primary" id="subscribeBtn" aria-haspopup="dialog">
+            <span class="subscribe-btn__label">Subscribe to Weekly Protocol</span>
+            <i class="ri-mail-send-line" aria-hidden="true"></i>
+        </button>
+        <a href="contact.html" class="menu-bar__btn menu-bar__btn--ghost" data-nav="contact">
+            <span>Book a Consultation</span>
+            <i class="ri-arrow-right-line" aria-hidden="true"></i>
+        </a>
+        <p class="menu-bar__foot">14b Aba Road, Rumuola &middot; Port Harcourt &middot; Tue&ndash;Sat</p>
+    </div>
+</aside>
 
 <!-- Search Modal -->
 <div class="search-modal" id="searchModal">

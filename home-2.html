@@ -72,8 +72,8 @@
             <span class="logo-text">LifeSyncWell</span>
         </a>
 
-        <!-- Navigation Links -->
-        <nav class="navbar-nav">
+        <!-- Navigation Links (uncluttered primary pillars) -->
+        <nav class="navbar-nav" aria-label="Primary navigation">
             <!-- HOME -->
             <div class="nav-item">
                 <a href="index.html" class="nav-link is-active" data-nav="home">
@@ -225,46 +225,22 @@
                     </div>
                 </div>
             </div>
-
-            <!-- JOURNAL -->
-            <div class="nav-item nav-item--simple">
-                <a href="journal.html" class="nav-link" data-nav="journal">
-                    Journal
-                </a>
-            </div>
-
-            <!-- TOOLS -->
-            <div class="nav-item nav-item--simple">
-                <a href="tools.html" class="nav-link" data-nav="tools">
-                    Tools
-                </a>
-            </div>
-
-            <!-- ABOUT -->
-            <div class="nav-item nav-item--simple">
-                <a href="about.html" class="nav-link" data-nav="about">
-                    About
-                </a>
-            </div>
         </nav>
 
-        <!-- Mobile Menu Toggle -->
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-        </button>
-
-        <!-- Right Utilities -->
+        <!-- Right Utilities: Search + Menu Bar Trigger -->
         <div class="navbar-utilities">
-            <!-- Search -->
-            <button class="search-btn" id="searchBtn" aria-label="Search">
-                <i class="ri-search-line"></i>
+            <button class="search-btn" id="searchBtn" aria-label="Search site">
+                <i class="ri-search-line" aria-hidden="true"></i>
+                <kbd class="search-btn__key" aria-hidden="true">/</kbd>
             </button>
 
-            <!-- Newsletter -->
-            <button type="button" class="subscribe-btn" id="subscribeBtn" aria-haspopup="dialog">
-                <span class="subscribe-btn__label">Subscribe</span>
+            <button type="button" class="menu-bar-btn" id="menuBarBtn" aria-label="Open practice menu"
+                aria-expanded="false" aria-controls="menuBar">
+                <span class="menu-bar-btn__label">Menu</span>
+                <span class="menu-bar-btn__lines" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                </span>
             </button>
         </div>
     </div>
@@ -272,6 +248,103 @@
     <!-- Reading Progress Bar -->
     <div class="progress-bar" id="progressBar"></div>
 </header>
+
+<!-- Slide-Over Practice Menu Bar -->
+<div class="menu-bar-overlay" id="menuBarOverlay" aria-hidden="true"></div>
+<aside class="menu-bar" id="menuBar" role="dialog" aria-modal="true" aria-labelledby="menuBarTitle" aria-hidden="true">
+    <div class="menu-bar__head">
+        <div>
+            <p class="menu-bar__kicker" id="menuBarTitle">Practice Menu</p>
+            <p class="menu-bar__sub">LifeSyncWell &middot; Port Harcourt</p>
+        </div>
+        <button type="button" class="menu-bar__close" id="menuBarClose" aria-label="Close practice menu">
+            <i class="ri-close-line" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <div class="menu-bar__scroll">
+        <!-- Mobile/Tablet Primary Navigation (mirrors center bar on <= 991px) -->
+        <nav class="menu-bar__pillars" aria-label="Primary sections">
+            <p class="menu-bar__group-label">Systems &amp; Editions</p>
+            <div class="menu-bar__pillar-grid">
+                <a href="index.html" class="menu-bar__pillar">
+                    <i class="ri-layout-4-line" aria-hidden="true"></i>
+                    <span>Home Style 1</span>
+                </a>
+                <a href="home-2.html" class="menu-bar__pillar">
+                    <i class="ri-layout-5-line" aria-hidden="true"></i>
+                    <span>Home Style 2</span>
+                </a>
+                <a href="nutrition.html" class="menu-bar__pillar" data-nav="nutrition">
+                    <i class="ri-leaf-line" aria-hidden="true"></i>
+                    <span>Nutrition</span>
+                </a>
+                <a href="movement.html" class="menu-bar__pillar" data-nav="movement">
+                    <i class="ri-run-line" aria-hidden="true"></i>
+                    <span>Movement</span>
+                </a>
+                <a href="mindset.html" class="menu-bar__pillar" data-nav="mindset">
+                    <i class="ri-brain-line" aria-hidden="true"></i>
+                    <span>Mindset</span>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Practice Index: Tools, About, Research, Support -->
+        <nav class="menu-bar__section" aria-label="Practice resources">
+            <p class="menu-bar__group-label">Practice &amp; Tools</p>
+
+            <a href="tools.html" class="menu-bar__link" data-nav="tools">
+                <span class="menu-bar__icon"><i class="ri-calculator-line" aria-hidden="true"></i></span>
+                <span class="menu-bar__meta">
+                    <span class="menu-bar__name">Protocol Tools</span>
+                    <span class="menu-bar__desc">Zone 2 heart rate, protein dosing &amp; fasting calculators</span>
+                </span>
+                <i class="ri-arrow-right-up-line menu-bar__arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="about.html" class="menu-bar__link" data-nav="about">
+                <span class="menu-bar__icon"><i class="ri-stethoscope-line" aria-hidden="true"></i></span>
+                <span class="menu-bar__meta">
+                    <span class="menu-bar__name">About Dr. Okonkwo</span>
+                    <span class="menu-bar__desc">Internal &amp; lifestyle medicine &middot; 18 years in practice</span>
+                </span>
+                <i class="ri-arrow-right-up-line menu-bar__arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="article.html" class="menu-bar__link">
+                <span class="menu-bar__icon"><i class="ri-microscope-line" aria-hidden="true"></i></span>
+                <span class="menu-bar__meta">
+                    <span class="menu-bar__name">Featured Monograph</span>
+                    <span class="menu-bar__desc">The Microbiome Revolution &amp; the gut-brain axis</span>
+                </span>
+                <i class="ri-arrow-right-up-line menu-bar__arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="coffee.html" class="menu-bar__link">
+                <span class="menu-bar__icon"><i class="ri-cup-line" aria-hidden="true"></i></span>
+                <span class="menu-bar__meta">
+                    <span class="menu-bar__name">Buy the Doctor a Coffee</span>
+                    <span class="menu-bar__desc">Reader-funded essays, trials &amp; video explainers</span>
+                </span>
+                <i class="ri-arrow-right-up-line menu-bar__arrow" aria-hidden="true"></i>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Menu Bar Action Buttons -->
+    <div class="menu-bar__actions">
+        <button type="button" class="menu-bar__btn menu-bar__btn--primary" id="subscribeBtn" aria-haspopup="dialog">
+            <span class="subscribe-btn__label">Subscribe to Weekly Protocol</span>
+            <i class="ri-mail-send-line" aria-hidden="true"></i>
+        </button>
+        <a href="contact.html" class="menu-bar__btn menu-bar__btn--ghost" data-nav="contact">
+            <span>Book a Consultation</span>
+            <i class="ri-arrow-right-line" aria-hidden="true"></i>
+        </a>
+        <p class="menu-bar__foot">14b Aba Road, Rumuola &middot; Port Harcourt &middot; Tue&ndash;Sat</p>
+    </div>
+</aside>
 
 <!-- Search Modal -->
 <div class="search-modal" id="searchModal">
@@ -335,36 +408,126 @@
 
 <main id="main-content" class="h2-main">
 
-    <!-- ============ MASTHEAD ============ -->
-    <section class="h2-masthead">
-        <div class="h2-masthead__issue">
-            <span>Issue 04</span>
-            <span>Port Harcourt</span>
-            <span>Feb 2026</span>
+    <!-- ============ ARCHITECTURAL DOSSIER HERO ============ -->
+    <section class="h2-hero" aria-label="Dr. Amara Okonkwo clinical practice overview">
+        <div class="h2-hero__backdrop" aria-hidden="true">
+            <img src="Media/home2-hero.jpg" alt="" width="1600" height="900" fetchpriority="high" class="h2-hero__img" id="h2HeroImg">
+            <div class="h2-hero__scrim"></div>
         </div>
-        <h1 class="h2-masthead__title" id="h2Title">
-            <span class="h2-line"><span class="h2-line-in">The body is</span></span>
-            <span class="h2-line"><span class="h2-line-in">a system.</span></span>
-            <span class="h2-line h2-line--accent"><span class="h2-line-in">Run it like one.</span></span>
-        </h1>
-        <p class="h2-masthead__lede">LifeSyncWell is the practice of Dr. Amara Okonkwo — nutrition, movement and mindset, prescribed with the rigour of medicine and the honesty of someone who has to look you in the eye eight weeks later.</p>
-        <div class="h2-masthead__actions">
-            <a href="contact.html" class="h2-btn h2-btn--solid">Book a consult</a>
-            <a href="journal.html" class="h2-btn h2-btn--ghost">Read the journal</a>
-        </div>
-        <div class="h2-masthead__hero">
-            <img src="Media/home2-hero.jpg" alt="Stethoscope, notebook and herbs on dark slate" width="1600" height="900"
-                fetchpriority="high">
-        </div>
-        <div class="h2-masthead__ticker" aria-hidden="true">
-            <div class="h2-ticker__track" id="h2Ticker">
-                <span>Zone 2 · 120 min/week</span><span>Protein · 1.6 g/kg</span><span>Sleep · 7.5 h window</span><span>Fibre · 30 g/day</span><span>Steps · 8,000 floor</span><span>Cold · 2 min @ 11°C</span><span>Deep work · 2 × 90 min</span><span>Fasting · 16:8</span>
+
+        <div class="h2-hero__inner">
+            <header class="h2-hero__bar">
+                <span class="h2-hero__loc">
+                    <span class="h2-pulse" aria-hidden="true"></span>
+                    14b Aba Road, Port Harcourt
+                </span>
+                <span class="h2-hero__meta">Internal &amp; Lifestyle Medicine &nbsp;&middot;&nbsp; Tue&ndash;Sat</span>
+            </header>
+
+            <div class="h2-hero__grid">
+                <!-- Left: Editorial Headline + Clinical Standfirst + Actions -->
+                <div class="h2-hero__copy">
+                    <h1 class="h2-hero__title" id="h2Title">
+                        <span class="h2-line"><span class="h2-line-in">Prescribed</span></span>
+                        <span class="h2-line"><span class="h2-line-in">like medicine.</span></span>
+                        <span class="h2-line h2-line--italic"><span class="h2-line-in">Kept like a habit.</span></span>
+                    </h1>
+
+                    <p class="h2-hero__lede">Dr. Amara Okonkwo&rsquo;s practice translates bloodwork, sleep architecture, and metabolic load into written protocols built for the weeks that don&rsquo;t go as planned.</p>
+
+                    <div class="h2-hero__actions">
+                        <a href="contact.html" class="h2-btn h2-btn--solid">
+                            <span>Book a 75-min consult</span>
+                            <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                        <a href="tools.html" class="h2-btn h2-btn--ghost">
+                            <span>Open protocol tools</span>
+                        </a>
+                        <a href="#h2Protocol" class="h2-hero__jump">
+                            <span>Four-pass method</span>
+                            <i class="ri-arrow-down-line" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Clinical Baseline Folio -->
+                <aside class="h2-folio" aria-label="Interactive protocol specimen">
+                    <div class="h2-folio__head">
+                        <span class="h2-folio__stamp">Protocol Specimen</span>
+                        <span class="h2-folio__cycle">8-Week Clinical Cycle</span>
+                    </div>
+
+                    <div class="h2-folio__tabs" role="tablist" aria-label="Select biological system">
+                        <button type="button" class="h2-folio__tab is-active" role="tab" aria-selected="true"
+                            aria-controls="h2FolioPanel" data-folio="nutrition">Nutrition</button>
+                        <button type="button" class="h2-folio__tab" role="tab" aria-selected="false"
+                            aria-controls="h2FolioPanel" data-folio="movement">Movement</button>
+                        <button type="button" class="h2-folio__tab" role="tab" aria-selected="false"
+                            aria-controls="h2FolioPanel" data-folio="mindset">Mindset</button>
+                    </div>
+
+                    <div class="h2-folio__body" id="h2FolioPanel" role="tabpanel" aria-live="polite">
+                        <p class="h2-folio__kicker" id="folioKicker">System 01 &mdash; Nutrition Architecture</p>
+                        <p class="h2-folio__dose" id="folioDose">16:8 window &middot; 1.6 g/kg protein &middot; 30 g fibre</p>
+                        <p class="h2-folio__note" id="folioNote">Stabilize post-prandial glucose and preserve lean mass without turning dinner into a spreadsheet.</p>
+
+                        <dl class="h2-folio__markers">
+                            <div>
+                                <dt>Primary Input</dt>
+                                <dd id="folioInput">Meal timing &amp; amino threshold</dd>
+                            </div>
+                            <div>
+                                <dt>8-Week Re-test</dt>
+                                <dd id="folioLab">Fasting insulin, HbA1c, apoB</dd>
+                            </div>
+                        </dl>
+
+                        <div class="h2-folio__foot">
+                            <a href="nutrition.html" class="h2-folio__link" id="folioLink">
+                                <span id="folioLinkText">Explore Nutrition</span>
+                                <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                            </a>
+                            <a href="tools.html" class="h2-folio__tool">
+                                <i class="ri-calculator-line" aria-hidden="true"></i>
+                                <span id="folioToolText">Protein &amp; fasting tools</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="h2-folio__cadence" aria-hidden="true">
+                        <span>Wk 01 Baseline</span>
+                        <span class="h2-folio__line"><i></i></span>
+                        <span>Wk 04 Calibration</span>
+                        <span class="h2-folio__line"><i></i></span>
+                        <span>Wk 08 Re-test</span>
+                    </div>
+                </aside>
             </div>
+
+            <!-- Quiet Architectural Index Rail -->
+            <nav class="h2-hero__rail" aria-label="Quick system jump">
+                <a href="nutrition.html" class="h2-rail__item">
+                    <span class="h2-rail__no">i</span>
+                    <span class="h2-rail__name">Nutrition Architecture</span>
+                </a>
+                <a href="movement.html" class="h2-rail__item">
+                    <span class="h2-rail__no">ii</span>
+                    <span class="h2-rail__name">Body Engineering</span>
+                </a>
+                <a href="mindset.html" class="h2-rail__item">
+                    <span class="h2-rail__no">iii</span>
+                    <span class="h2-rail__name">Cognitive OS</span>
+                </a>
+                <a href="tools.html" class="h2-rail__item">
+                    <span class="h2-rail__no">iv</span>
+                    <span class="h2-rail__name">Protocol Calculators</span>
+                </a>
+            </nav>
         </div>
     </section>
 
     <!-- ============ INDEX OF PILLARS ============ -->
-    <section class="h2-index" aria-labelledby="h2IndexTitle">
+    <section class="h2-index" id="h2-systems" aria-labelledby="h2IndexTitle">
         <div class="h2-section-head">
             <p class="h2-section-head__no">01</p>
             <h2 class="h2-section-head__title" id="h2IndexTitle">Three systems</h2>
@@ -450,7 +613,7 @@
         </div>
         <div class="h2-tiers__grid">
             <article class="h2-tier">
-                <p class="h2-tier__meta">75 minutes · in person</p>
+                <p class="h2-tier__meta">75 minutes &middot; in person</p>
                 <h3 class="h2-tier__name">First consult</h3>
                 <p class="h2-tier__desc">History, bloods, sleep and step data. We map what the labs say against
                     how you actually live — and you leave with a written protocol, dosed and scheduled.</p>
@@ -458,7 +621,7 @@
                         aria-hidden="true"></i></a>
             </article>
             <article class="h2-tier">
-                <p class="h2-tier__meta">40 minutes · in person or virtual</p>
+                <p class="h2-tier__meta">40 minutes &middot; in person or virtual</p>
                 <h3 class="h2-tier__name">Eight-week review</h3>
                 <p class="h2-tier__desc">Same markers, same lab, new numbers. What moved, we keep. What didn't,
                     we change — before the protocol quietly becomes a wish.</p>
@@ -466,7 +629,7 @@
                         aria-hidden="true"></i></a>
             </article>
             <article class="h2-tier">
-                <p class="h2-tier__meta">30 minutes · camera-side</p>
+                <p class="h2-tier__meta">30 minutes &middot; camera-side</p>
                 <h3 class="h2-tier__name">Virtual round</h3>
                 <p class="h2-tier__desc">Dosing tweaks, travel protocols, diaspora follow-ups. Saturday mornings,
                     same rigor as the room on Aba Road.</p>
@@ -564,30 +727,30 @@
         </div>
     </section>
 
-    <!-- ============ JOURNAL STRIP ============ -->
-    <section class="h2-journal" aria-labelledby="h2JournalTitle">
+    <!-- ============ CLINICAL BRIEFINGS ============ -->
+    <section class="h2-journal" aria-labelledby="h2BriefingsTitle">
         <div class="h2-section-head">
             <p class="h2-section-head__no">06</p>
-            <h2 class="h2-section-head__title" id="h2JournalTitle">From the journal</h2>
+            <h2 class="h2-section-head__title" id="h2BriefingsTitle">Selected briefings</h2>
         </div>
         <div class="h2-journal__grid">
             <a href="article.html" class="h2-journal__card h2-journal__card--lead">
                 <figure>
-                    <img src="Media/article-hero.jpg" alt="" loading="lazy" width="800" height="520">
+                    <img src="Media/article-hero.jpg" alt="Laboratory culture dish held to window light" loading="lazy" width="800" height="520">
                 </figure>
-                <p class="h2-journal__meta">Research · 14 min</p>
+                <p class="h2-journal__meta">Research Monograph &middot; 14 min</p>
                 <h3>The Microbiome Revolution: How Your Gut Controls Your Brain</h3>
             </a>
             <div class="h2-journal__stack">
-                <a href="article.html" class="h2-journal__row">
+                <a href="nutrition.html#intermittent-fasting" class="h2-journal__row">
                     <p class="h2-journal__meta">Nutrition</p>
                     <h3>The 16:8 Protocol: Autophagy Beyond Weight Loss</h3>
                 </a>
-                <a href="article.html" class="h2-journal__row">
+                <a href="movement.html#zone-2-cardio" class="h2-journal__row">
                     <p class="h2-journal__meta">Movement</p>
                     <h3>Zone 2 Is Boring. That's the Point.</h3>
                 </a>
-                <a href="journal.html" class="h2-journal__all">All entries <i class="ri-arrow-right-line"
+                <a href="tools.html" class="h2-journal__all">Open protocol calculators <i class="ri-arrow-right-line"
                         aria-hidden="true"></i></a>
             </div>
         </div>
@@ -598,7 +761,7 @@
         <div class="h2-coffee__body">
             <p class="h2-section-head__no">07 &mdash; Support</p>
             <h2 class="h2-coffee__title" id="h2CoffeeTitle">Reader-funded,<br>cup by cup.</h2>
-            <p class="h2-coffee__text">No ads, no supplement shelf, no placement money. If the journal has earned
+            <p class="h2-coffee__text">No ads, no supplement shelf, no placement money. If these protocols have earned
                 it, buy the doctor a coffee — it funds trial-reading hours, the Sunday letter and the video
                 explainers.</p>
             <a href="coffee.html" class="h2-btn h2-btn--solid">Buy a coffee</a>
@@ -612,7 +775,7 @@
     <section class="h2-manifesto">
         <blockquote>
             <p id="h2Manifesto">A prescription is a decision you make once. A protocol is a decision the patient makes a thousand times. I'd rather engineer the thousand.</p>
-            <footer>— Dr. Amara Okonkwo, <cite>founder's letter</cite></footer>
+            <footer>&mdash; Dr. Amara Okonkwo, <cite>founder's letter</cite></footer>
         </blockquote>
         <a href="about.html" class="h2-btn h2-btn--ghost">Meet the doctor</a>
     </section>
@@ -637,7 +800,7 @@
                 <ul class="fcf-list">
                     <li><a class="fcf-link" href="about.html">About Dr. Okonkwo</a></li>
                     <li><a class="fcf-link" href="contact.html">Book a consult</a></li>
-                    <li><a class="fcf-link" href="journal.html">The Journal</a></li>
+                    <li><a class="fcf-link" href="article.html">Featured research</a></li>
                     <li><a class="fcf-link" href="index.html#videos">Videos</a></li>
                     <li><a class="fcf-link" href="tools.html">Protocol Tools</a></li>
                     <li><a class="fcf-link" href="coffee.html">Buy me a coffee</a></li>

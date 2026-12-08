@@ -8,21 +8,139 @@
     "use strict";
     var reduceMotion = window.LSW ? window.LSW.reduceMotion : false;
 
-    /* ---------- Masthead: line-by-line rise ---------- */
+    /* ---------- Architectural Dossier Hero: reveal + interactive folio ---------- */
     function initMasthead() {
         if (!window.gsap || reduceMotion) return;
         var lines = document.querySelectorAll(".h2-line-in");
         if (!lines.length) return;
         var tl = gsap.timeline({ defaults: { ease: "lsw" } });
-        tl.from(".navbar", { y: -30, opacity: 0, duration: 0.7 })
-          .from(lines, { yPercent: 110, opacity: 0, duration: 0.9, stagger: 0.12 }, "-=0.3")
-          .from(".h2-masthead__lede", { y: 16, opacity: 0, duration: 0.6 }, "-=0.45")
-          .from(".h2-masthead__actions", { y: 14, opacity: 0, duration: 0.5 }, "-=0.4")
-          .from(".h2-masthead__hero img", { scale: 1.12, duration: 1.4, ease: "power2.out" }, "-=0.9")
-          .from(".h2-masthead__ticker", { opacity: 0, duration: 0.6 }, "-=0.6");
+        tl.from(".h2-hero__img", { scale: 1.09, opacity: 0.45, duration: 1.35, ease: "power2.out" })
+          .from(".h2-hero__bar", { y: -10, opacity: 0, duration: 0.55 }, 0.08)
+          .from(lines, { yPercent: 108, opacity: 0, duration: 0.85, stagger: 0.11 }, 0.15)
+          .from(".h2-hero__lede", { y: 16, opacity: 0, duration: 0.6 }, 0.45)
+          .from(".h2-hero__actions", { y: 14, opacity: 0, duration: 0.55 }, 0.56)
+          .from(".h2-folio", { y: 24, opacity: 0, duration: 0.75 }, 0.38)
+          .from(".h2-rail__item", { y: 12, opacity: 0, duration: 0.45, stagger: 0.06 }, 0.62);
     }
 
-    /* ---------- Ticker + credentials: seamless marquees ---------- */
+    function initHeroDepth() {
+        var hero = document.querySelector(".h2-hero");
+        var img = document.getElementById("h2HeroImg");
+        if (!hero || !img || !window.gsap || reduceMotion) return;
+        if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+        var xTo = gsap.quickTo(img, "x", { duration: 0.9, ease: "power3.out" });
+        var yTo = gsap.quickTo(img, "y", { duration: 0.9, ease: "power3.out" });
+
+        hero.addEventListener("mousemove", function (e) {
+            var rect = hero.getBoundingClientRect();
+            var nx = (e.clientX - rect.left) / rect.width - 0.5;
+            var ny = (e.clientY - rect.top) / rect.height - 0.5;
+            xTo(-nx * 18);
+            yTo(-ny * 12);
+        });
+        hero.addEventListener("mouseleave", function () {
+            xTo(0);
+            yTo(0);
+        });
+    }
+
+    function initFolio() {
+        var tabs = Array.prototype.slice.call(document.querySelectorAll(".h2-folio__tab"));
+        var body = document.getElementById("h2FolioPanel");
+        var kicker = document.getElementById("folioKicker");
+        var dose = document.getElementById("folioDose");
+        var note = document.getElementById("folioNote");
+        var input = document.getElementById("folioInput");
+        var lab = document.getElementById("folioLab");
+        var link = document.getElementById("folioLink");
+        var linkText = document.getElementById("folioLinkText");
+        var toolText = document.getElementById("folioToolText");
+        var cadenceBar = document.querySelector(".h2-folio__line i");
+        if (!tabs.length || !body) return;
+
+        var SPECIMENS = {
+            nutrition: {
+                kicker: "System 01 \u2014 Nutrition Architecture",
+                dose: "16:8 window \u00b7 1.6 g/kg protein \u00b7 30 g fibre",
+                note: "Stabilize post-prandial glucose and preserve lean mass without turning dinner into a spreadsheet.",
+                input: "Meal timing & amino threshold",
+                lab: "Fasting insulin, HbA1c, apoB",
+                href: "nutrition.html",
+                linkLabel: "Explore Nutrition",
+                toolLabel: "Protein & fasting tools",
+                progress: 0.42
+            },
+            movement: {
+                kicker: "System 02 \u2014 Body Engineering",
+                dose: "120 min Zone 2 \u00b7 2\u00d7 heavy load \u00b7 8,000 steps",
+                note: "Expand mitochondrial capacity and structural force production before layering high-intensity sprints.",
+                input: "Aerobic base & progressive load",
+                lab: "Resting HR, VO2 proxy, grip & hinge",
+                href: "movement.html",
+                linkLabel: "Explore Movement",
+                toolLabel: "Zone 2 HR calculator",
+                progress: 0.72
+            },
+            mindset: {
+                kicker: "System 03 \u2014 Cognitive OS",
+                dose: "7.5 h sleep window \u00b7 2 \u00d7 90 min focus \u00b7 thermal contrast",
+                note: "Rebuild natural adenosine sleep pressure and guard deep cognitive bandwidth from morning noise.",
+                input: "Sleep boundary & ultradian blocks",
+                lab: "Morning HRV, sleep latency, recall",
+                href: "mindset.html",
+                linkLabel: "Explore Mindset",
+                toolLabel: "Fasting & rhythm tools",
+                progress: 1
+            }
+        };
+
+        function selectTab(tab) {
+            var key = tab.getAttribute("data-folio");
+            var data = SPECIMENS[key];
+            if (!data) return;
+
+            tabs.forEach(function (t) {
+                var active = t === tab;
+                t.classList.toggle("is-active", active);
+                t.setAttribute("aria-selected", active ? "true" : "false");
+            });
+
+            if (cadenceBar) cadenceBar.style.transform = "scaleX(" + data.progress + ")";
+
+            body.classList.add("is-swapping");
+            window.setTimeout(function () {
+                if (kicker) kicker.textContent = data.kicker;
+                if (dose) dose.textContent = data.dose;
+                if (note) note.textContent = data.note;
+                if (input) input.textContent = data.input;
+                if (lab) lab.textContent = data.lab;
+                if (link) link.setAttribute("href", data.href);
+                if (linkText) linkText.textContent = data.linkLabel;
+                if (toolText) toolText.textContent = data.toolLabel;
+                body.classList.remove("is-swapping");
+            }, reduceMotion ? 0 : 120);
+        }
+
+        tabs.forEach(function (tab, idx) {
+            tab.addEventListener("click", function () { selectTab(tab); });
+            tab.addEventListener("keydown", function (e) {
+                if (e.key === "ArrowRight") {
+                    e.preventDefault();
+                    var next = tabs[(idx + 1) % tabs.length];
+                    next.focus();
+                    selectTab(next);
+                } else if (e.key === "ArrowLeft") {
+                    e.preventDefault();
+                    var prev = tabs[(idx - 1 + tabs.length) % tabs.length];
+                    prev.focus();
+                    selectTab(prev);
+                }
+            });
+        });
+    }
+
+    /* ---------- Credentials marquee ---------- */
     function marquee(track, duration) {
         if (!track || !window.gsap || reduceMotion) return;
         track.innerHTML += track.innerHTML;
@@ -42,7 +160,6 @@
     }
 
     function initTickers() {
-        marquee(document.getElementById("h2Ticker"), 28);
         marquee(document.getElementById("h2Credentials"), 34);
     }
 
@@ -216,6 +333,8 @@
 
     document.addEventListener("DOMContentLoaded", function () {
         initMasthead();
+        initHeroDepth();
+        initFolio();
         initTickers();
         initIndexPeek();
         initProtocol();

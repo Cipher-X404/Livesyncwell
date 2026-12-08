@@ -25,18 +25,16 @@
         if (window.ScrambleTextPlugin) gsap.registerPlugin(ScrambleTextPlugin);
     }
 
-    /* ---------- Navbar ---------- */
+    /* ---------- Navbar + Slide-over Menu Bar ---------- */
     function initNavbar() {
         var navbar = document.getElementById("navbar");
         var progressBar = document.getElementById("progressBar");
-        var mobileMenuBtn = document.getElementById("mobileMenuBtn");
-        var navbarNav = document.querySelector(".navbar-nav");
+        var menuBarBtn = document.getElementById("menuBarBtn");
+        var menuBar = document.getElementById("menuBar");
+        var menuBarOverlay = document.getElementById("menuBarOverlay");
+        var menuBarClose = document.getElementById("menuBarClose");
         var navItems = document.querySelectorAll(".nav-item");
         if (!navbar) return null;
-
-        var overlay = document.createElement("div");
-        overlay.className = "mobile-nav-overlay";
-        document.body.appendChild(overlay);
 
         var ticking = false;
         function handleScroll() {
@@ -56,42 +54,55 @@
         }, { passive: true });
         handleScroll();
 
-        function openMobileMenu() {
-            mobileMenuBtn.classList.add("active");
-            mobileMenuBtn.setAttribute("aria-expanded", "true");
-            navbarNav.classList.add("active");
-            overlay.classList.add("active");
+        var lastFocus = null;
+        function openMenuBar() {
+            if (!menuBar || !menuBarBtn) return;
+            lastFocus = document.activeElement;
+            menuBar.classList.add("active");
+            menuBar.setAttribute("aria-hidden", "false");
+            if (menuBarOverlay) {
+                menuBarOverlay.classList.add("active");
+                menuBarOverlay.setAttribute("aria-hidden", "false");
+            }
+            menuBarBtn.setAttribute("aria-expanded", "true");
             document.body.style.overflow = "hidden";
+            setTimeout(function () {
+                if (menuBarClose) menuBarClose.focus();
+            }, 80);
         }
-        function closeMobileMenu() {
-            mobileMenuBtn.classList.remove("active");
-            mobileMenuBtn.setAttribute("aria-expanded", "false");
-            navbarNav.classList.remove("active");
-            overlay.classList.remove("active");
-            document.body.style.overflow = "";
-            navItems.forEach(function (item) { item.classList.remove("dropdown-open"); });
-        }
-        if (mobileMenuBtn) {
-            mobileMenuBtn.addEventListener("click", function () {
-                navbarNav.classList.contains("active") ? closeMobileMenu() : openMobileMenu();
-            });
-        }
-        overlay.addEventListener("click", closeMobileMenu);
 
-        // Dropdown toggles (mobile/tablet click, desktop hover via CSS)
-        document.querySelectorAll(".dropdown-toggle").forEach(function (toggle) {
-            toggle.addEventListener("click", function (e) {
-                if (window.innerWidth <= 991) {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    var navItem = toggle.closest(".nav-item");
-                    navItems.forEach(function (other) {
-                        if (other !== navItem) other.classList.remove("dropdown-open");
-                    });
-                    navItem.classList.toggle("dropdown-open");
-                }
+        function closeMenuBar(restoreFocus) {
+            if (!menuBar || !menuBarBtn) return;
+            menuBar.classList.remove("active");
+            menuBar.setAttribute("aria-hidden", "true");
+            if (menuBarOverlay) {
+                menuBarOverlay.classList.remove("active");
+                menuBarOverlay.setAttribute("aria-hidden", "true");
+            }
+            menuBarBtn.setAttribute("aria-expanded", "false");
+            document.body.style.overflow = "";
+            if (restoreFocus && lastFocus && typeof lastFocus.focus === "function") {
+                lastFocus.focus();
+            }
+        }
+
+        if (menuBarBtn && menuBar) {
+            menuBarBtn.addEventListener("click", function () {
+                menuBar.classList.contains("active") ? closeMenuBar(true) : openMenuBar();
             });
-        });
+        }
+        if (menuBarClose) {
+            menuBarClose.addEventListener("click", function () { closeMenuBar(true); });
+        }
+        if (menuBarOverlay) {
+            menuBarOverlay.addEventListener("click", function () { closeMenuBar(true); });
+        }
+        if (menuBar) {
+            menuBar.querySelectorAll("a").forEach(function (link) {
+                link.addEventListener("click", function () { closeMenuBar(false); });
+            });
+        }
+
         document.addEventListener("click", function (e) {
             if (!e.target.closest(".nav-item")) {
                 navItems.forEach(function (item) { item.classList.remove("dropdown-open"); });
@@ -103,38 +114,29 @@
             });
         });
 
-        var resizeTimer;
-        window.addEventListener("resize", function () {
-            clearTimeout(resizeTimer);
-            resizeTimer = setTimeout(function () {
-                if (window.innerWidth > 991) closeMobileMenu();
-            }, 100);
-        });
-
-        return { closeMobileMenu: closeMobileMenu, navbarNav: navbarNav };
+        return { closeMenuBar: closeMenuBar, menuBar: menuBar };
     }
 
-    /* ---------- Search (routes to journal) ---------- */
     /* ---------- Search (modal + live suggestions + "/" shortcut) ---------- */
     var SEARCH_INDEX = [
         { t: "Protocol Tools — Zone 2, protein & fasting calculators", u: "tools.html", k: "tools calculator zone 2 heart rate protein target fasting window karvonen bpm" },
-        { t: "The Microbiome Revolution: How Your Gut Controls Your Brain", u: "article.html", k: "microbiome gut brain axis article research" },
-        { t: "The 16:8 Protocol: Autophagy Beyond Weight Loss", u: "journal.html?q=16%3A8", k: "16 8 intermittent fasting autophagy nutrition" },
-        { t: "Zone 2 Is Boring. That's the Point.", u: "journal.html?q=Zone%202", k: "zone 2 cardio boring endurance movement" },
-        { t: "Sleep Pressure: The Only Sleep Hygiene That Matters", u: "journal.html?q=Sleep%20Pressure", k: "sleep pressure hygiene mindset recovery" },
-        { t: "Muscle After 40: Protein Timing Revisited", u: "journal.html?q=Muscle%20After%2040", k: "muscle protein timing age nutrition" },
-        { t: "The Garlic & Honey Question", u: "journal.html?q=Garlic", k: "garlic honey nutrition folk remedy" },
-        { t: "Posture Is a Capacity Problem, Not a Position Problem", u: "journal.html?q=Posture", k: "posture capacity movement desk" },
-        { t: "Digital Minimalism, Practically", u: "journal.html?q=Digital%20Minimalism", k: "digital minimalism phone focus mindset" },
-        { t: "Type 5 Diabetes: Reading the Study Carefully", u: "journal.html?q=Type%205%20Diabetes", k: "type 5 diabetes research study nutrition" },
+        { t: "The Microbiome Revolution: How Your Gut Controls Your Brain", u: "article.html", k: "microbiome gut brain axis article research monograph" },
+        { t: "The 16:8 Protocol: Intermittent Fasting", u: "nutrition.html#intermittent-fasting", k: "16 8 intermittent fasting autophagy nutrition" },
+        { t: "Zone 2 Cardio Protocols", u: "movement.html#zone-2-cardio", k: "zone 2 cardio endurance movement" },
+        { t: "Sleep Optimization & Sleep Pressure", u: "mindset.html#sleep-optimization", k: "sleep pressure hygiene mindset recovery" },
+        { t: "Protein Synthesis & Muscle After 40", u: "nutrition.html#protein-synthesis", k: "muscle protein timing age nutrition" },
+        { t: "Ancestral Nutrition & Whole Foods", u: "nutrition.html#ancestral-nutrition", k: "garlic honey ancestral nutrition food" },
+        { t: "Posture Correction & Load Capacity", u: "movement.html#posture-correction", k: "posture capacity movement desk" },
+        { t: "Digital Minimalism & Deep Work", u: "mindset.html#digital-minimalism", k: "digital minimalism phone focus mindset" },
+        { t: "Metabolic Flexibility & Insulin Sensitivity", u: "nutrition.html#metabolic-flexibility", k: "metabolic flexibility diabetes insulin research nutrition" },
         { t: "Nutrition Architecture", u: "nutrition.html", k: "nutrition fasting protein gut metabolic page" },
         { t: "Body Engineering", u: "movement.html", k: "movement strength hypertrophy zone 2 hiit posture page" },
         { t: "Cognitive OS", u: "mindset.html", k: "mindset deep work sleep flow focus page" },
-        { t: "The Journal", u: "journal.html", k: "journal articles field notes archive" },
         { t: "About Dr. Amara Okonkwo", u: "about.html", k: "about doctor founder amara okonkwo physician port harcourt" },
         { t: "Book a Consultation", u: "contact.html", k: "contact book consultation appointment consult" },
         { t: "After Hours — Home Style 2", u: "home-2.html", k: "home 2 after hours editorial dark" },
         { t: "Home Style 1 — Command Center", u: "index.html", k: "home 1 command center" },
+        { t: "Buy the Doctor a Coffee", u: "coffee.html", k: "coffee support donate reader funded" },
         { t: "Privacy Policy", u: "privacy.html", k: "privacy policy legal data" }
     ];
 
@@ -223,9 +225,8 @@
                         window.location.assign(rows[active].href);
                         return;
                     }
-                    var q = (searchInput.value || "").trim().slice(0, 200);
-                    if (q.length > 0) {
-                        window.location.assign("journal.html?q=" + encodeURIComponent(q));
+                    if (rows.length) {
+                        window.location.assign(rows[0].href);
                     }
                 }
             });
@@ -296,7 +297,7 @@
     }
 
     /* ---------- Newsletter modal ---------- */
-    function initNewsletter() {
+    function initNewsletter(navbarApi) {
         var btn = document.getElementById("subscribeBtn");
         var modal = document.getElementById("nlModal");
         if (!btn || !modal) return null;
@@ -323,6 +324,9 @@
         }
 
         function open() {
+            if (navbarApi && navbarApi.menuBar && navbarApi.menuBar.classList.contains("active")) {
+                navbarApi.closeMenuBar(false);
+            }
             modal.classList.add("active");
             modal.setAttribute("aria-hidden", "false");
             document.body.style.overflow = "hidden";
@@ -397,7 +401,7 @@
     document.addEventListener("DOMContentLoaded", function () {
         var navbar = initNavbar();
         var search = initSearch();
-        var newsletter = initNewsletter();
+        var newsletter = initNewsletter(navbar);
         initCoffeeFab();
         initInsights();
         initAnchors();
@@ -406,7 +410,7 @@
             if (e.key === "Escape") {
                 if (search && search.searchModal.classList.contains("active")) search.closeSearch();
                 if (newsletter && newsletter.modal.classList.contains("active")) newsletter.close();
-                if (navbar && navbar.navbarNav.classList.contains("active")) navbar.closeMobileMenu();
+                if (navbar && navbar.menuBar && navbar.menuBar.classList.contains("active")) navbar.closeMenuBar(true);
                 var vModal = document.getElementById("videoManifestoModal");
                 if (vModal && vModal.classList.contains("active")) {
                     vModal.classList.remove("active");
