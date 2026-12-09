@@ -1,0 +1,21 @@
+<section class="reader-margin wrap" id="comments" aria-labelledby="comments-heading">
+  <p class="postal-code">LSW / READER MARGIN</p>
+  <h2 id="comments-heading">Reader comments.</h2>
+  <div class="margin-columns">
+    <div><h3>Notes from readers</h3>
+      {% for row in rows %}<article class="margin-note"><header><strong>{{ row.byline }}</strong> · {{ row.created|stamp }}</header><p>{{ row.body }}</p></article>
+      {% else %}<p>No published notes on this page yet.</p>{% endfor %}
+      {% if older %}<a class="text-route" href="?before={{ older }}#comments">Older comments →</a>{% endif %}
+      {% if request.args.get('before') %}<a class="text-route" href="{{ slug }}.html#comments">Newest comments ↑</a>{% endif %}
+    </div>
+    <form method="post" action="{{ slug }}.html#comments">
+      <h3>Leave a note</h3>
+      {% if request.args.get('submitted') == 'yes' %}<p role="status">Thank you. Your comment is with the editors for review.</p>{% endif %}
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label>Display name (optional)<input name="byline" maxlength="60" placeholder="A reader"></label>
+      <label>Your comment<textarea name="comment" rows="5" maxlength="1500" required aria-describedby="comment-policy"></textarea></label>
+      <p id="comment-policy">Up to 1,500 characters. Editors review each note before it appears here. Leave out private medical details.</p>
+      <button class="atlas-button" type="submit">Submit for review →</button>
+    </form>
+  </div>
+</section>

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Split CSS/index.css into CSS/base.css (shared chrome + components)
-and CSS/home1.css (Home 1-only sections). Rule-level split inside @media.
+"""Split assets/css/index.css into assets/css/base.css (shared chrome + components)
+and assets/css/home1.css (Home 1-only sections). Rule-level split inside @media.
 """
 import re, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "CSS", "index.css")
-BASE_OUT = os.path.join(ROOT, "CSS", "base.css")
-HOME1_OUT = os.path.join(ROOT, "CSS", "home1.css")
+SRC = os.path.join(ROOT, "assets", "css", "index.css")
+BASE_OUT = os.path.join(ROOT, "assets", "css", "base.css")
+HOME1_OUT = os.path.join(ROOT, "assets", "css", "home1.css")
 
 BASE_EXACT = {":root", "*", "html", "body", "a", "button", "img", "main",
               "header", "footer", "section", "article", "figure", "input",

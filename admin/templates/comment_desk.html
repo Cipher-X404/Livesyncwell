@@ -1,0 +1,10 @@
+{% extends 'base.html' %}{% block title %}Reader comments{% endblock %}{% block main %}
+<p class="eyemark code">EDITION CONTROL / READER MARGIN</p><h1>Reader comments.</h1>
+<p><a href="/admin">← Edition control</a> · <a href="/admin/comments">Pending review</a> · <a href="/admin/comments?view=published">Published</a></p>
+<h2>{{ 'Published notes' if published else 'Awaiting review' }}</h2>
+{% for row in rows %}<article class="paper margin-review"><p class="code"><a href="/pages/{{ row.slug }}.html#comments">{{ row.slug }} ↗</a> · {{ row.created|stamp }}</p><h3>{{ row.byline }}</h3><p>{{ row.body }}</p>
+<form method="post" action="/admin/comments/{{ row.id }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="view" value="{{ 'published' if published else 'pending' }}">
+{% if not published %}<button class="ink-btn" name="decision" value="approve">Approve for publication</button>{% endif %}
+<button name="decision" value="remove">{{ 'Remove from article' if published else 'Discard note' }}</button></form></article>
+{% else %}<p>No comments in this view.</p>{% endfor %}
+{% if older %}<a href="?view={{ 'published' if published else 'pending' }}&amp;before={{ older }}">Older notes →</a>{% endif %}{% endblock %}
