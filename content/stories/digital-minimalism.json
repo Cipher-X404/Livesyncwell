@@ -1,0 +1,28 @@
+{
+  "desk": "Mindset",
+  "title": "Who gets through?",
+  "dek": "Treat notifications as invitations you can edit, not instructions you have to obey.",
+  "sections": [
+    {
+      "heading": "Read the interruption",
+      "paragraphs": [
+        "A delivery update and a message from a family member can arrive with the same sound. The phone does not know which one deserves your attention at that moment. Defaults often flatten important distinctions.",
+        "For part of a normal day, note which alerts changed what you were doing. Mark the ones you acted on immediately, the ones you could have checked later and the ones you never wanted."
+      ]
+    },
+    {
+      "heading": "Build a small exception list",
+      "paragraphs": [
+        "Choose one low-stakes app and turn off one class of alert. Keep urgent contacts reachable. If your work requires fast responses, agree on what counts as urgent and which channel carries it. A quiet phone should not mean uncertainty for the people around you.",
+        "Give less urgent information a destination. For example, check delivery updates after lunch rather than every time an offer arrives. The aim is to retrieve information when it helps, not to become harder to contact."
+      ]
+    },
+    {
+      "heading": "Review the trade",
+      "paragraphs": [
+        "After a few days, ask what you missed and what you gained. Restore any useful alert you removed. Keep the setting that reduced noise without creating new work. This is a design decision you can revise, not a test of self-control or a contest over screen time."
+      ]
+    }
+  ],
+  "takeaway": "Silence one category of promotional alert while leaving messages from people untouched. Review after a normal working day."
+}

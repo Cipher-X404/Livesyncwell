@@ -4,19 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Buy the Doctor a Coffee | LifeSyncWell</title>
+    <title>Buy Me a Coffee | LifeSyncWell</title>
     <meta name="description" content="Find out how to support the research, editing and filmmaking behind the free LifeSyncWell journal.">
     <meta name="theme-color" content="#141513">
 
     <!-- Open Graph / Twitter -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="LifeSyncWell">
-    <meta property="og:title" content="Buy the Doctor a Coffee | LifeSyncWell">
+    <meta property="og:title" content="Buy Me a Coffee | LifeSyncWell">
     <meta property="og:description" content="Find out how to support the research, editing and filmmaking behind the free LifeSyncWell journal.">
     <meta property="og:url" content="https://livesyncwell.com/coffee.html">
     <meta property="og:image" content="https://livesyncwell.com/Media/rhythm-cover.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Buy the Doctor a Coffee | LifeSyncWell">
+    <meta name="twitter:title" content="Buy Me a Coffee | LifeSyncWell">
     <meta name="twitter:description" content="Find out how to support the research, editing and filmmaking behind the free LifeSyncWell journal.">
     <meta name="twitter:image" content="https://livesyncwell.com/Media/rhythm-cover.jpg">
 
@@ -59,6 +59,9 @@
     <!-- Shared chrome -->
     <link rel="stylesheet" href="CSS/editorial.css">
     <link rel="stylesheet" href="CSS/atlas.css">
+    <link rel="stylesheet" href="CSS/edition.css">
+    <link rel="stylesheet" href="CSS/reader-extras.css">
+    <link rel="stylesheet" href="CSS/press.css">
     <link rel="stylesheet" href="CSS/fuzzy-footer.css">
 
 </head>
@@ -81,9 +84,11 @@
     >
     <nav id="navigation" aria-label="Main navigation">
       <a class="nav-link" data-nav="home" href="index.html">Journal</a
+      ><a class="nav-link" data-nav="library" href="library.html">Reading room</a
       ><a class="nav-link" data-nav="films" href="home-2.html">Film room</a
       ><a class="nav-link" data-nav="tools" href="tools.html">Tools</a
-      ><a class="nav-link" data-nav="about" href="about.html">The practice</a>
+      ><a class="nav-link" data-nav="about" href="about.html">About</a
+      ><a aria-current="page" class="nav-link is-active" data-nav="coffee" href="coffee.html">Buy me a coffee</a>
     </nav>
     <a class="consult" data-nav="contact" href="contact.html"
       >Book a consult
@@ -100,25 +105,34 @@
 </header>
 
 <main id="main-content">
-  <section class="slab">
-    <div class="slab-copy">
-      <p class="signal"><b></b>PATRON DESK / READER SUPPORT</p>
-      <h1>Coffee for the editor.</h1>
-      <p>
-        LifeSyncWell is free to read. If the journal has been useful, you can
-        help keep the research and film work going.
-      </p>
-      <a
-        class="atlas-button"
-        href="mailto:hello@livesyncwell.com?subject=Supporting%20the%20journal"
-        >Ask how to contribute
-        <i class="ri-arrow-right-up-line" aria-hidden="true"></i
-      ></a>
+  <section class="coffee-feature">
+    <div class="coffee-spread wrap">
+      <div class="coffee-copy">
+        <p class="signal"><b></b>THE READER FUND / LSW EDITIONS</p>
+        <h1>Buy me<br />a coffee<span>.</span></h1>
+        <p>
+          Behind every field note is a desk, a stack of papers and a cup gone
+          cold. If a story helped you, support the work behind the next one.
+        </p>
+        <a
+          class="atlas-button"
+          href="mailto:hello@livesyncwell.com?subject=Buy%20the%20editor%20a%20coffee&amp;body=Hello%20LifeSyncWell%2C%0A%0AI%27d%20like%20to%20support%20the%20journal.%20How%20can%20I%20contribute%3F"
+          >Ask how to contribute
+          <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+        ></a>
+        <small>Opens your email app. No payment is taken here.</small>
+      </div>
+      <figure class="coffee-print">
+        <div><span>LSW / STILL LIFE</span><span>PLATE 01</span></div>
+        <img
+          src="Media/coffee-desk.svg"
+          width="640"
+          height="510"
+          alt="A steaming coffee cup on a folded journal, drawn in espresso ink and apricot."
+        />
+        <figcaption>Fig. 01 <i></i> The editor’s desk</figcaption>
+      </figure>
     </div>
-    <figure>
-      <img src="Media/about-desk.jpg" alt="" />
-      <figcaption>LSW ARCHIVE &nbsp; / &nbsp; DESK / 01</figcaption>
-    </figure>
   </section>
   <section class="bench wrap">
     <p class="signal"><b></b>WHERE SUPPORT GOES</p>
@@ -252,8 +266,11 @@
 <script defer src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/Flip.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script defer src="JavaScript/video-player.js"></script>
 <script src="JavaScript/editorial.js" defer></script>
 <script defer src="JavaScript/atlas.js"></script>
+<script defer src="JavaScript/edition.js"></script>
+<script defer src="JavaScript/reader.js"></script>
 <script type="importmap">{"imports":{"three":"./JavaScript/vendor/three/three.module.js"}}</script>
 <script type="module" src="JavaScript/fuzzy-footer.js"></script>
 

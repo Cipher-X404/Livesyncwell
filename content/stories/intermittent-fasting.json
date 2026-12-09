@@ -1,0 +1,28 @@
+{
+  "desk": "Nutrition",
+  "title": "Time at the table.",
+  "dek": "Before choosing an eating window, map the hours you actually have.",
+  "sections": [
+    {
+      "heading": "Draw the real day",
+      "paragraphs": [
+        "A neat diagram divides the day into eating and fasting. Real days contain a long commute, a family meal that starts late and a lunch break that sometimes disappears. Write down the first and last time you eat, without trying to change either. Include what happened between them.",
+        "Often the interesting question is not how to make the window shorter. It is why lunch became impossible, or why a rushed evening meal left you hungry an hour later."
+      ]
+    },
+    {
+      "heading": "Timing is not the whole meal",
+      "paragraphs": [
+        "A schedule cannot tell you whether you have eaten enough. Two identical windows can contain very different amounts of food, fibre and protein. Nor does a window describe the pleasure of sitting down with another person. If a rule removes your only shared meal, count that as a cost.",
+        "If you want to test a change, begin by making one meal more predictable. You might bring lunch on a day you usually skip it. Notice energy and concentration before considering any restriction."
+      ]
+    },
+    {
+      "heading": "Know when not to experiment",
+      "paragraphs": [
+        "Fasting is not a universal health requirement. Pregnancy, a history of disordered eating, certain medicines and diabetes can make restriction unsafe. Discuss changes with a clinician who knows your history; do not adjust medication to fit a timetable from the internet."
+      ]
+    }
+  ],
+  "takeaway": "Sketch one working day and one day off. Circle the meal you would most like to make easier."
+}

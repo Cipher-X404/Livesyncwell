@@ -59,6 +59,9 @@
     <!-- Shared chrome -->
     <link rel="stylesheet" href="CSS/editorial.css">
     <link rel="stylesheet" href="CSS/atlas.css">
+    <link rel="stylesheet" href="CSS/edition.css">
+    <link rel="stylesheet" href="CSS/reader-extras.css">
+    <link rel="stylesheet" href="CSS/press.css">
     <link rel="stylesheet" href="CSS/fuzzy-footer.css">
     <link rel="stylesheet" href="CSS/physician.css">
 </head>
@@ -81,9 +84,11 @@
     >
     <nav id="navigation" aria-label="Main navigation">
       <a class="nav-link" data-nav="home" href="index.html">Journal</a
+      ><a class="nav-link" data-nav="library" href="library.html">Reading room</a
       ><a class="nav-link" data-nav="films" href="home-2.html">Film room</a
       ><a class="nav-link" data-nav="tools" href="tools.html">Tools</a
-      ><a aria-current="page" class="nav-link is-active" data-nav="about" href="about.html">The practice</a>
+      ><a aria-current="page" class="nav-link is-active" data-nav="about" href="about.html">About</a
+      ><a class="nav-link" data-nav="coffee" href="coffee.html">Buy me a coffee</a>
     </nav>
     <a class="consult" data-nav="contact" href="contact.html"
       >Book a consult
@@ -172,6 +177,8 @@
     <figcaption>LSW ARCHIVE &nbsp; / &nbsp; ROOMS / 01</figcaption>
   </figure>
 </section>
+<section class="desk-notes wrap"><p class="signal"><b></b>EDITORIAL STANDARDS / THE DESK</p><div class="desk-layout"><h2>Behind<br>the issue<span>.</span></h2><div><details open><summary>01 / How we approach evidence</summary><p>Our field notes distinguish between an observation, a research finding and something worth trying. When a study leaves a question open, the story should leave it open too.</p><a href="article.html" class="text-route">Read the research dispatch ↗</a></details><details><summary>02 / Where personal care begins</summary><p>The journal offers general education. An appointment makes room for your history, medication and priorities before deciding whether a change belongs in your life.</p><a class="text-route" href="contact.html">Ask about a consultation ↗</a></details><details><summary>03 / Send a correction or question</summary><p>Include the story title and the passage you want us to look at. Please keep personal medical information out of editorial emails.</p><a class="text-route" href="mailto:hello@livesyncwell.com?subject=Journal%20feedback">Write to the desk ↗</a></details></div></div></section>
+<section class="reading-room wrap"><p class="signal"><b></b>START READING / FROM THE EDITOR</p><div class="shelf-head"><h2>Three ways in<span>.</span></h2></div><nav class="desk-paths" aria-label="Start reading"><a href="gut-health.html"><small>01 / FOR THE TABLE</small>The variety plate ↗</a><a href="zone-2-cardio.html"><small>02 / FOR THE WALK</small>At conversation pace ↗</a><a href="sleep-optimization.html"><small>03 / FOR THE NIGHT</small>The morning after ↗</a></nav></section>
 <section class="handoff">
   <div class="wrap">
     <p class="signal"><b></b>FROM THE EDITOR</p>
@@ -274,8 +281,11 @@
 <script defer src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/Flip.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script defer src="JavaScript/video-player.js"></script>
 <script src="JavaScript/editorial.js" defer></script>
 <script defer src="JavaScript/atlas.js"></script>
+<script defer src="JavaScript/edition.js"></script>
+<script defer src="JavaScript/reader.js"></script>
 <script type="importmap">{"imports":{"three":"./JavaScript/vendor/three/three.module.js"}}</script>
 <script type="module" src="JavaScript/fuzzy-footer.js"></script>
 <script src="JavaScript/physician.js"></script>

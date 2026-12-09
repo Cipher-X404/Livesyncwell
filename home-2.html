@@ -59,6 +59,9 @@
     <!-- Shared chrome -->
     <link rel="stylesheet" href="CSS/editorial.css">
     <link rel="stylesheet" href="CSS/atlas.css">
+    <link rel="stylesheet" href="CSS/edition.css">
+    <link rel="stylesheet" href="CSS/reader-extras.css">
+    <link rel="stylesheet" href="CSS/press.css">
     <link rel="stylesheet" href="CSS/fuzzy-footer.css">
 
 </head>
@@ -81,9 +84,11 @@
     >
     <nav id="navigation" aria-label="Main navigation">
       <a class="nav-link" data-nav="home" href="index.html">Journal</a
+      ><a class="nav-link" data-nav="library" href="library.html">Reading room</a
       ><a aria-current="page" class="nav-link is-active" data-nav="films" href="home-2.html">Film room</a
       ><a class="nav-link" data-nav="tools" href="tools.html">Tools</a
-      ><a class="nav-link" data-nav="about" href="about.html">The practice</a>
+      ><a class="nav-link" data-nav="about" href="about.html">About</a
+      ><a class="nav-link" data-nav="coffee" href="coffee.html">Buy me a coffee</a>
     </nav>
     <a class="consult" data-nav="contact" href="contact.html"
       >Book a consult
@@ -190,6 +195,11 @@
       </button>
     </div>
   </section>
+  <section class="double-bill"><div class="wrap"><div class="bill-head"><div><p class="signal"><b></b>THE PROGRAMME / WATCH + READ</p><h2>Double <em>features.</em></h2></div><p>A film to start the conversation. A story to take it further.</p></div><div class="bill-grid">
+    <article><figure><img src="Media/track.jpg" alt="" loading="lazy"><span>Programme Nº 01</span></figure><small>MOVEMENT / EFFORT</small><h3>Find your pace.</h3><p>Watch the rhythm of a runner, then read why an easy walk doesn’t need a stopwatch.</p><button data-film="local" data-name="A moment of movement"><i class="ri-play-fill" aria-hidden="true"></i> Watch A moment of movement</button><a href="zone-2-cardio.html">Read At conversation pace ↗</a></article>
+    <article><figure><img src="Media/tomatoes.jpg" alt="" loading="lazy"><span>Programme Nº 02</span></figure><small>NUTRITION / ENERGY</small><h3>Fuel in context.</h3><p>Pair the metabolic flexibility film with a closer look at eating for the task ahead.</p><button data-film="kPfGr1SBm7c" data-name="Metabolic flexibility"><i class="ri-play-fill" aria-hidden="true"></i> Watch Metabolic flexibility</button><a href="metabolic-flexibility.html">Read Fuel for the job ↗</a></article>
+    <article><figure><img src="Media/surf.jpg" alt="" loading="lazy"><span>Programme Nº 03</span></figure><small>MINDSET / ATTENTION</small><h3>Choose the signal.</h3><p>Follow a film on attention with a practical question: which interruptions deserve to get through?</p><button data-film="QmOF0crdyRU" data-name="Dopamine control"><i class="ri-play-fill" aria-hidden="true"></i> Watch Dopamine control</button><a href="digital-minimalism.html">Read Who gets through? ↗</a></article>
+  </div></div></section>
   <section class="handoff">
     <div class="wrap">
       <p class="signal"><b></b>AFTER THE CREDITS</p>
@@ -292,8 +302,11 @@
 <script defer src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/Flip.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script defer src="JavaScript/video-player.js"></script>
 <script src="JavaScript/editorial.js" defer></script>
 <script defer src="JavaScript/atlas.js"></script>
+<script defer src="JavaScript/edition.js"></script>
+<script defer src="JavaScript/reader.js"></script>
 <script type="importmap">{"imports":{"three":"./JavaScript/vendor/three/three.module.js"}}</script>
 <script type="module" src="JavaScript/fuzzy-footer.js"></script>
 

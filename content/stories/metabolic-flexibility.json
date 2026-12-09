@@ -1,0 +1,28 @@
+{
+  "desk": "Nutrition",
+  "title": "Fuel for the job.",
+  "dek": "Your body uses more than one fuel. Dinner does not need to become a laboratory experiment.",
+  "sections": [
+    {
+      "heading": "A mixture, not a switch",
+      "paragraphs": [
+        "Walking to the bus and sprinting to catch it place different demands on your muscles. Carbohydrate and fat both supply energy, but the proportions shift as effort changes. The move from one mix to another is not an on-off switch.",
+        "Metabolic flexibility describes the ability to adapt fuel use to circumstances. It is a research concept, not a score you can reliably infer from whether you feel sleepy after lunch."
+      ]
+    },
+    {
+      "heading": "Use the next task as a guide",
+      "paragraphs": [
+        "Think about what comes after the meal. A long training session, a quiet afternoon at a desk and a physically demanding shift do not ask the same things of you. Practical questions often beat abstract ones: Will I have a chance to eat later? Is this meal comfortable before movement?",
+        "Keep a familiar meal steady while changing one detail, such as the time between eating and exercising. This makes it easier to learn whether a change helped than replacing the entire menu at once."
+      ]
+    },
+    {
+      "heading": "Keep measurements in context",
+      "paragraphs": [
+        "A wearable reading or a single blood test is a small piece of information. It is not an instruction to remove a food group. People managing diabetes should follow their own treatment plan and discuss unexpected readings with their care team. For most everyday decisions, regular meals and repeatable movement are useful places to start."
+      ]
+    }
+  ],
+  "takeaway": "Pack for the next part of your day rather than trying to eat for every possible goal at once."
+}

@@ -7,7 +7,10 @@ Combines partials/head.html + partials/navbar.html + content/<page>.html
 Usage:  python3 tools/build.py
 Output: index.html, home-2.html, about.html, ... (plain static HTML)
 """
+from html import escape
 import os, re
+from fieldkit import fieldkit, teaser
+from stories import reader_bar, ART, ALL, STORIES, library, story, shelf, save
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -51,7 +54,7 @@ PAGES = [
          desc="Deep work, digital minimalism, flow state, sleep optimization and heat-cold therapy - mindset protocols.",
          css=[]),
     dict(key="article", out="article.html", nav="", js=[],
-         title="The Microbiome Revolution | LifeSyncWell",
+         title="The Gut–Brain Exchange | LifeSyncWell",
          desc="What research tells us about the two-way conversation between the gut and the brain.",
          css=[]),
     dict(key="contact", out="contact.html", nav="contact", js=[],
@@ -62,8 +65,8 @@ PAGES = [
          title="Protocol Tools | LifeSyncWell",
          desc="Zone 2 heart-rate zones, protein targets and fasting windows - three live calculators from the LifeSyncWell practice.",
          css=[]),
-    dict(key="coffee", out="coffee.html", nav="", js=[],
-         title="Buy the Doctor a Coffee | LifeSyncWell",
+    dict(key="coffee", out="coffee.html", nav="coffee", js=[],
+         title="Buy Me a Coffee | LifeSyncWell",
          desc="Find out how to support the research, editing and filmmaking behind the free LifeSyncWell journal.",
          css=[]),
     dict(key="privacy", out="privacy.html", nav="", js=[],
@@ -71,6 +74,11 @@ PAGES = [
          desc="How LifeSyncWell collects, uses and protects your personal information.",
          css=[]),
 ]
+
+PAGES.append(dict(key="field-kit", out="field-kit.html", nav="", title="The Field Kit | LifeSyncWell Press", desc="Three illustrated, printable exercises for movement, food and the waking hour.", css=[]))
+PAGES.append(dict(key="library", out="library.html", nav="library", title="Reading Room | LifeSyncWell", desc="Browse, search and save all the stories in the LifeSyncWell journal.", css=[]))
+for key, record in STORIES.items():
+    PAGES.append(dict(key=key, out=f"{key}.html", nav="", title=record['title']+" | LifeSyncWell", desc=record['dek'], css=[]))
 
 def mark_active(nav_html, nav_key):
     if not nav_key:
@@ -101,13 +109,26 @@ def mark_active(nav_html, nav_key):
 def build():
     built = []
     for page in PAGES:
-        content = read(f"content/{page['key']}.html")
+        key = page['key']
+        if key in STORIES:
+            content = story(key)
+        elif key == 'field-kit':
+            content = fieldkit()
+        elif key == 'library':
+            content = library()
+        else:
+            content = read(f"content/{key}.html").replace("{{FIELD_KIT}}", teaser()).replace("{{SELECTED_READS}}", shelf()).replace("{{SAVE_DISPATCH}}", save('article'))
+        if key == 'article':
+            article = content.split('<article class="prose">', 1)[1].split('</article>', 1)[0]
+            content = content.replace('{{READER_BAR}}', reader_bar(re.sub(r'<[^>]+>', ' ', article)))
         css_links = "\n".join(
             f'    <link rel="stylesheet" href="{c}">' for c in page["css"])
         head = (HEAD
-                .replace("{{TITLE}}", page["title"])
+                .replace("{{TITLE}}", escape(page["title"]))
+                .replace("{{OG_TYPE}}", "article" if key in ALL else "website")
+                .replace("{{OG_IMAGE}}", ART[ALL[key]["desk"]] if key in ALL else "rhythm-cover.jpg")
                 .replace("{{PHYSICIAN}}", page.get("physician", "Dr. Chidi Okonkwo"))
-                .replace("{{DESC}}", page["desc"])
+                .replace("{{DESC}}", escape(page["desc"]))
                 .replace("{{PAGE}}", page["key"])
                 .replace("{{OUT}}", page["out"])
                 .replace("{{EXTRA_CSS}}", css_links))
