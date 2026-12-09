@@ -27,33 +27,10 @@
 
   const cover = $(".edition-cover");
   if (cover) {
-    const stories = [
-      [
-        "BODY IN",
-        "MOTION",
-        "THE MOVEMENT ISSUE",
-        "Finding a pace you can live with. A field guide to the unhurried art of everyday movement.",
-      ],
-      [
-        "THE DAILY",
-        "PLATE",
-        "THE NUTRITION ISSUE",
-        "A pot of beans, a handful of greens. Build a more varied plate from the food already in your kitchen.",
-      ],
-      [
-        "AFTER",
-        "HOURS",
-        "THE MINDSET ISSUE",
-        "A better night can begin on the other side of sleep. A field note on light, waking and the first hour of the day.",
-      ],
-    ];
     const plates = $$(".cover-plates img", cover);
     const fallback = $$(".rail-tabs a", cover);
-    const films = [
-      ["local", "A moment of movement"],
-      ["kPfGr1SBm7c", "Metabolic flexibility"],
-      ["QmOF0crdyRU", "Dopamine control"],
-    ];
+    const stories = fallback.map(({dataset:d}) => [d.top, d.bottom, d.desk, d.dek]);
+    const films = fallback.map(({dataset:d}) => [d.coverFilm, d.coverName]);
     const urls = fallback.map((a) => a.getAttribute("href"));
     const tabs = fallback.map((a) => {
       const b = document.createElement("button");

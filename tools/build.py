@@ -9,6 +9,7 @@ Output: index.html, home-2.html, about.html, ... (plain static HTML)
 """
 from html import escape
 import os, re
+from covers import cover_html
 from fieldkit import fieldkit, teaser
 from stories import reader_bar, ART, ALL, STORIES, library, story, shelf, save
 
@@ -76,6 +77,7 @@ PAGES = [
 ]
 
 PAGES.append(dict(key="field-kit", out="field-kit.html", nav="", title="The Field Kit | LifeSyncWell Press", desc="Three illustrated, printable exercises for movement, food and the waking hour.", css=[]))
+PAGES.append(dict(key="newsletter", out="newsletter.html", nav="", title="The Journal Letter | LifeSyncWell", desc="Receive editorial updates from LifeSyncWell by email.", css=[]))
 PAGES.append(dict(key="library", out="library.html", nav="library", title="Reading Room | LifeSyncWell", desc="Browse, search and save all the stories in the LifeSyncWell journal.", css=[]))
 for key, record in STORIES.items():
     PAGES.append(dict(key=key, out=f"{key}.html", nav="", title=record['title']+" | LifeSyncWell", desc=record['dek'], css=[]))
@@ -106,6 +108,30 @@ def mark_active(nav_html, nav_key):
 
     return tag_re.sub(repl, nav_html)
 
+def assemble(page, content, record=None):
+    key = page['key']
+    record = record or ALL.get(key)
+    css_links = "\n".join(
+        f'    <link rel="stylesheet" href="{c}">' for c in page["css"])
+    head = (HEAD
+            .replace("{{TITLE}}", escape(page["title"]))
+            .replace("{{OG_TYPE}}", "article" if record is not None else "website")
+            .replace("{{OG_IMAGE}}", ART[record["desk"]] if record is not None else "rhythm-cover.jpg")
+            .replace("{{PHYSICIAN}}", page.get("physician", "Dr. Chidi Okonkwo"))
+            .replace("{{DESC}}", escape(page["desc"]))
+            .replace("{{PAGE}}", page["key"])
+            .replace("{{OUT}}", page["out"])
+            .replace("{{EXTRA_CSS}}", css_links))
+    nav_html = mark_active(NAVBAR, page["nav"])
+    page_js = "\n".join(f'<script src="{s}"></script>' for s in page.get("js", []))
+    scripts = SCRIPTS.replace("{{PAGE_JS}}", page_js)
+    page_html = (head + "<body data-page=\"" + page["key"] + "\">\n"
+                 + nav_html + "\n"
+                 + content.rstrip() + "\n"
+                 + FOOTER + "\n"
+                 + scripts + "\n</body>\n</html>\n")
+    return page_html
+
 def build():
     built = []
     for page in PAGES:
@@ -117,29 +143,11 @@ def build():
         elif key == 'library':
             content = library()
         else:
-            content = read(f"content/{key}.html").replace("{{FIELD_KIT}}", teaser()).replace("{{SELECTED_READS}}", shelf()).replace("{{SAVE_DISPATCH}}", save('article'))
+            content = read(f"content/{key}.html").replace("{{COVER}}", cover_html()).replace("{{FIELD_KIT}}", teaser()).replace("{{SELECTED_READS}}", shelf()).replace("{{SAVE_DISPATCH}}", save('article')).replace("{{LETTER_FORM}}", '<p class="postal-code">PRINT EDITION / READER POST</p><h2>Subscription service offline.</h2><p>This static edition cannot collect email addresses. Visit the hosted journal or <a class="text-route" href="mailto:hello@livesyncwell.com">contact the editor</a> for updates.</p>')
         if key == 'article':
             article = content.split('<article class="prose">', 1)[1].split('</article>', 1)[0]
             content = content.replace('{{READER_BAR}}', reader_bar(re.sub(r'<[^>]+>', ' ', article)))
-        css_links = "\n".join(
-            f'    <link rel="stylesheet" href="{c}">' for c in page["css"])
-        head = (HEAD
-                .replace("{{TITLE}}", escape(page["title"]))
-                .replace("{{OG_TYPE}}", "article" if key in ALL else "website")
-                .replace("{{OG_IMAGE}}", ART[ALL[key]["desk"]] if key in ALL else "rhythm-cover.jpg")
-                .replace("{{PHYSICIAN}}", page.get("physician", "Dr. Chidi Okonkwo"))
-                .replace("{{DESC}}", escape(page["desc"]))
-                .replace("{{PAGE}}", page["key"])
-                .replace("{{OUT}}", page["out"])
-                .replace("{{EXTRA_CSS}}", css_links))
-        nav_html = mark_active(NAVBAR, page["nav"])
-        page_js = "\n".join(f'<script src="{s}"></script>' for s in page.get("js", []))
-        scripts = SCRIPTS.replace("{{PAGE_JS}}", page_js)
-        page_html = (head + "<body data-page=\"" + page["key"] + "\">\n"
-                     + nav_html + "\n"
-                     + content.rstrip() + "\n"
-                     + FOOTER + "\n"
-                     + scripts + "\n</body>\n</html>\n")
+        page_html = assemble(page, content)
         write(page["out"], page_html)
         built.append(page["out"])
     print("built:", ", ".join(built))

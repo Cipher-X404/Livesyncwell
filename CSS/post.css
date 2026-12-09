@@ -1,0 +1,259 @@
+/* A reader-post imprint, distinct from the editorial login and newsletter content. */
+.postal-code {
+  font: 600 10px/1.4 var(--atlas-code);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #853e2d;
+}
+.letter-strip {
+  background: #edd8c4;
+  border-block: 1px solid #bfad99;
+}
+.letter-strip > .wrap {
+  width: min(91.5%, 1540px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: clamp(36px, 4.7vw, 72px);
+}
+.letter-strip h2,
+.letter-mast h1 {
+  font: 400 clamp(58px, 6.5vw, 110px)/0.97 var(--atlas-display);
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  margin: 12px 0;
+}
+.letter-strip h2 em,
+.letter-mast h1 em {
+  font:
+    italic 1.03em/0.95 Boska,
+    Georgia,
+    serif;
+  text-transform: none;
+  letter-spacing: -0.05em;
+}
+.letter-strip p:not(.postal-code),
+.letter-mast > div:first-child > p:last-child {
+  font:
+    20px/1.45 Sentient,
+    Georgia,
+    serif;
+  max-width: 48ch;
+}
+.letter-library {
+  margin: 15px 0;
+}
+.letter-page {
+  width: min(91.5%, 1380px);
+  padding-block: clamp(30px, 4vw, 70px);
+}
+.letter-mast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 30px;
+}
+.postal-mark {
+  border: 4px double currentColor;
+  border-radius: 50%;
+  transform: rotate(-12deg);
+  display: grid;
+  place-content: center;
+  text-align: center;
+  width: 138px;
+  height: 138px;
+  flex: none;
+  color: #965638;
+  font: 700 12px/1.4 var(--atlas-code);
+  letter-spacing: 0.11em;
+}
+.postal-mark b {
+  font-size: 36px;
+}
+.postal-mark small {
+  font-size: 9px;
+}
+.letter-spread {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 8%;
+  margin-top: clamp(24px, 4vw, 56px);
+}
+.letter-spread h2,
+.consent-slip h2 {
+  font: 400 clamp(34px, 3.5vw, 58px)/1 var(--atlas-display);
+  letter-spacing: -0.03em;
+  margin: 12px 0;
+}
+.letter-spread aside p {
+  margin: 16px 0;
+  max-width: 40ch;
+}
+.envelope {
+  position: relative;
+  border: 1px solid #b7b7aa;
+  background: #eeeade;
+  padding: clamp(20px, 3vw, 44px);
+}
+.postal-rule {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5px;
+  background: repeating-linear-gradient(
+    125deg,
+    #99513b 0 14px,
+    #f4ecda 14px 28px,
+    #485977 28px 42px,
+    #f4ecda 42px 56px
+  );
+}
+.envelope form {
+  margin-top: 18px;
+}
+.envelope label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+.envelope input[type="email"] {
+  margin: 6px 0 12px;
+}
+.envelope .permission {
+  display: flex;
+  align-items: start;
+  gap: 8px;
+  line-height: 1.5;
+  font-weight: 400;
+  margin: 12px 0 18px;
+}
+.envelope .permission input {
+  width: 18px;
+  height: 18px;
+  margin: 1px 0;
+  flex: none;
+  accent-color: var(--ink);
+}
+.envelope .delivery-note {
+  font: 12px/1.5 Arial;
+  color: #5c564c;
+  border-block-start: 1px dashed #aeaa9d;
+  margin-top: 16px;
+  padding-top: 10px;
+}
+.envelope .text-route {
+  display: inline-block;
+  margin-top: 12px;
+}
+.consent-slip {
+  box-sizing: border-box;
+  position: fixed;
+  z-index: 10;
+  left: max(16px, env(safe-area-inset-left));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  width: min(355px, calc(100% - 32px));
+  max-height: 75dvh;
+  overflow: auto;
+  background: #f8f5eb;
+  color: #252620;
+  border: 1px solid currentColor;
+  border-top: 4px solid #9b4c33;
+  box-shadow: 4px 4px 0 #28292070;
+  padding: 15px 17px;
+}
+.consent-slip[hidden] {
+  display: none;
+}
+.consent-slip h2 {
+  font-size: 28px;
+  margin: 6px 0;
+}
+.consent-slip h2 span {
+  color: #9b4c33;
+}
+.consent-slip p:not(.postal-code) {
+  font:
+    14px/1.4 Arial,
+    sans-serif;
+  margin: 9px 0 12px;
+}
+.consent-slip > div {
+  display: flex;
+  gap: 6px;
+}
+.consent-slip button {
+  border: 1px solid #4d4e43;
+  border-radius: 2px;
+  padding: 8px 9px;
+  min-height: 38px;
+  font: 600 12px Arial;
+  background: #eeeee5;
+  flex: 1;
+}
+.consent-slip button:hover,
+.consent-slip button:focus-visible {
+  background: #252620;
+  color: white;
+}
+.consent-slip > a {
+  display: inline-block;
+  font-size: 11px;
+  text-decoration: underline;
+  margin-top: 8px;
+}
+.prose [data-cookie-settings] {
+  background: #252620;
+  color: white;
+  padding: 9px 14px;
+  font: 600 14px Arial;
+}
+.letter-page input:focus-visible,
+.consent-slip :focus-visible {
+  outline: 3px solid #2957bd;
+  outline-offset: 3px;
+}
+@media (max-width: 680px) {
+  .letter-spread {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .letter-strip > .wrap {
+    align-items: start;
+    flex-direction: column;
+  }
+  .postal-mark {
+    width: 66px;
+    height: 66px;
+    font-size: 6px;
+  }
+  .postal-mark b {
+    font-size: 16px;
+  }
+  .postal-mark small {
+    font-size: 5px;
+  }
+  .letter-mast {
+    gap: 7px;
+    align-items: start;
+  }
+  .letter-mast h1 {
+    font-size: clamp(46px, 12vw, 70px);
+  }
+  .letter-mast > div:first-child > p:last-child {
+    font-size: 17px;
+  }
+  .consent-slip {
+    left: 9px;
+    bottom: max(9px, env(safe-area-inset-bottom));
+    width: min(355px, calc(100% - 18px));
+    padding: 12px 14px;
+  }
+}
+@media print {
+  .consent-slip,
+  .letter-strip {
+    display: none !important;
+  }
+}
