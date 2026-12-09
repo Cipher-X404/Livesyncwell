@@ -1,12 +1,44 @@
 <main id="main-content">
-  <header class="pagehead wrap">
-    <p class="eyebrow"><span></span>THE PRACTICE WORKBENCH</p>
-    <h1>Protocol tools.</h1>
-    <p>
-      Three working estimates for everyday decisions. Your numbers stay in your
-      browser.
-    </p>
-  </header>
+  <section class="slab">
+    <div class="slab-copy">
+      <p class="signal"><b></b>LAB / INTERACTIVE TOOLS</p>
+      <h1>The protocol lab.</h1>
+      <p>
+        Three estimates for planning a session, a meal or an eating window. No
+        account. Your inputs stay in this browser.
+      </p>
+    </div>
+    <figure class="instrument">
+      <span>Fig. 02 / Heart-rate reserve</span
+      ><svg viewBox="0 0 420 144" aria-hidden="true" fill="none">
+        <defs>
+          <pattern
+            id="pulse-grid"
+            width="21"
+            height="18"
+            patternUnits="userSpaceOnUse"
+          >
+            <path d="M21 0H0v18" stroke="white" opacity=".36" />
+          </pattern>
+        </defs>
+        <rect width="420" height="144" fill="url(#pulse-grid)" />
+        <path
+          d="M0 90h31l8-9 8 9h10l9-47 8 72 9-35 10 10h37l8-9 8 9h10l9-47 8 72 9-35 10 10h37l8-9 8 9h10l9-47 8 72 9-35 10 10h37l8-9 8 9h10l9-47 8 72 9-35 10 10h31"
+          stroke="currentColor"
+          stroke-width="3"
+        />
+      </svg>
+      <div class="instrument-axis">
+        <span>Rest</span><span>Reserve</span><span>Maximum</span>
+      </div>
+      <figcaption>Illustrative trace / Not a measurement</figcaption>
+    </figure>
+  </section>
+  <nav class="jumpbar wrap" aria-label="SELECT TOOL">
+    <strong>SELECT TOOL</strong><a href="#tool-zone2">Heart rate ↓</a
+    ><a href="#tool-protein">Protein ↓</a
+    ><a href="#tool-fasting">Fasting window ↓</a>
+  </nav>
   <div class="wrap calculators">
     <section class="tool-card" id="tool-zone2" data-reveal>
       <header class="tool-card__head">
@@ -179,4 +211,47 @@
       a health condition.
     </p>
   </div>
+  <section class="bench wrap">
+    <p class="signal"><b></b>INTERPRETING THE OUTPUT</p>
+    <h2>After the numbers.</h2>
+    <div class="bench-grid">
+      <article>
+        <small>01 / Context</small>
+        <h3>Keep the units.</h3>
+        <p>
+          Write down both the estimate and the inputs so you can compare like
+          with like.
+        </p>
+      </article>
+      <article>
+        <small>02 / Variation</small>
+        <h3>Expect a range.</h3>
+        <p>Sleep, stress and medication can all change how a session feels.</p>
+      </article>
+      <article>
+        <small>03 / Decision</small>
+        <h3>Ask before adjusting.</h3>
+        <p>
+          An estimate is a starting point for discussion, not a replacement for
+          clinical advice.
+        </p>
+      </article>
+    </div>
+  </section>
+  <section class="handoff">
+    <div class="wrap">
+      <p class="signal"><b></b>CLINICAL CONTEXT</p>
+      <h2>Bring your questions.</h2>
+      <div>
+        <p>
+          If the result does not fit your experience, talk it through with the
+          practice.
+        </p>
+        <a class="atlas-button" href="contact.html"
+          >Contact the practice
+          <i class="ri-arrow-right-up-line" aria-hidden="true"></i
+        ></a>
+      </div>
+    </div>
+  </section>
 </main>

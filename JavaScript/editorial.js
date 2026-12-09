@@ -21,64 +21,6 @@
     }
   });
 
-  const features = [
-    [
-      "Wellness,",
-      "in motion.",
-      "A physician-led journal on nutrition, movement and mind.",
-      "For the way you actually live.",
-      "ridgeline",
-      "Runner crossing a mountain ridge",
-      "Movement",
-      "local",
-      "A moment of movement",
-    ],
-    [
-      "Food,",
-      "in focus.",
-      "A closer look at the way we fuel the body.",
-      "From everyday meals to metabolic flexibility.",
-      "tomatoes",
-      "Sunlit heirloom tomatoes",
-      "Nutrition",
-      "kPfGr1SBm7c",
-      "Metabolic flexibility",
-    ],
-    [
-      "Space",
-      "to think.",
-      "Field notes on attention, rest and recovery.",
-      "What happens when we give the mind a little room?",
-      "surf",
-      "Waves breaking on a quiet coast",
-      "Mindset",
-      "QmOF0crdyRU",
-      "Dopamine control",
-    ],
-  ];
-  if ($(".cover")) {
-    let pos = 0;
-    const change = (step) => {
-      pos = (pos + step + features.length) % features.length;
-      const [first, last, description, end, img, alt, category, id, name] =
-        features[pos];
-      $(".cover-img").src = `Media/${img}.jpg`;
-      $(".cover-img").alt = alt;
-      $(".cover-copy h1").innerHTML = `${first}<br><em>${last}</em>`;
-      $(".cover-copy>p").innerHTML = `${description}<br class="wide"> ${end}`;
-      $(".filmplay").dataset.film = id;
-      $(".filmplay").dataset.name = name;
-      $(".current").textContent = `0${pos + 1}`;
-      $(".segments").classList.add("changed");
-      document
-        .querySelectorAll(".segments b")
-        .forEach((bar, i) => bar.classList.toggle("selected", i === pos));
-      $(".credit").innerHTML =
-        `<i class="ri-focus-3-line"></i> FIELD STUDY &nbsp; 00${pos + 1} &nbsp; / &nbsp; ${category}`;
-    };
-    $(".prev").onclick = () => change(-1);
-    $(".next").onclick = () => change(1);
-  }
   if ($("[data-film]")) {
     const dialog = document.createElement("dialog");
     dialog.setAttribute("aria-labelledby", "film-title");
