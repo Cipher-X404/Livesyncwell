@@ -51,39 +51,6 @@
   gs.registerPlugin(ScrollTrigger, Flip, DrawSVGPlugin);
   const mm = gs.matchMedia();
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-    const cover = document.querySelector(".rhythm");
-    if (cover) {
-      const timeline = gs.timeline({ defaults: { ease: "power3.out" } });
-      timeline
-        .from(".cover-kicker,.issue", { y: 6, opacity: 0.3, duration: 0.35 })
-        .from(
-          ".rhythm h1>span",
-          {
-            yPercent: 15,
-            clipPath: "inset(0 0 65% 0)",
-            duration: 0.72,
-            stagger: 0.075,
-          },
-          0,
-        )
-        .from(
-          ".rhythm-body>p,.rhythm-actions",
-          { y: 9, opacity: 0.55, duration: 0.52, stagger: 0.07 },
-          0.15,
-        )
-        .from(".frame-caption path", { drawSVG: "0%", duration: 1.1 }, 0.12);
-      gs.to(".rhythm-image", {
-        yPercent: 7,
-        scale: 1.05,
-        ease: "none",
-        scrollTrigger: {
-          trigger: cover,
-          start: "top top",
-          end: "bottom top",
-          scrub: 0.6,
-        },
-      });
-    }
     // Drive a continuous line through the three-step sequence as the reader progresses.
     document.querySelectorAll(".bench-grid").forEach((grid) => {
       const lines = [...grid.children].map((cell) => {

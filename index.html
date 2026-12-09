@@ -59,6 +59,9 @@
     <!-- Shared chrome -->
     <link rel="stylesheet" href="CSS/editorial.css">
     <link rel="stylesheet" href="CSS/atlas.css">
+    <link rel="stylesheet" href="CSS/edition.css">
+    <link rel="stylesheet" href="CSS/reader-extras.css">
+    <link rel="stylesheet" href="CSS/press.css">
     <link rel="stylesheet" href="CSS/fuzzy-footer.css">
 
 </head>
@@ -81,9 +84,11 @@
     >
     <nav id="navigation" aria-label="Main navigation">
       <a aria-current="page" class="nav-link is-active" data-nav="home" href="index.html">Journal</a
+      ><a class="nav-link" data-nav="library" href="library.html">Reading room</a
       ><a class="nav-link" data-nav="films" href="home-2.html">Film room</a
       ><a class="nav-link" data-nav="tools" href="tools.html">Tools</a
-      ><a class="nav-link" data-nav="about" href="about.html">The practice</a>
+      ><a class="nav-link" data-nav="about" href="about.html">About</a
+      ><a class="nav-link" data-nav="coffee" href="coffee.html">Buy me a coffee</a>
     </nav>
     <a class="consult" data-nav="contact" href="contact.html"
       >Book a consult
@@ -100,60 +105,24 @@
 </header>
 
 <main id="main-content">
-  <section class="rhythm">
-    <img
-      class="rhythm-image"
-      src="Media/rhythm-cover.jpg"
-      fetchpriority="high"
-      alt="Silkscreen study of a sprinter in full stride"
-    />
-    <div class="rhythm-inner wrap">
-      <div class="rhythm-top">
-        <span class="cover-kicker"><b></b> INDEPENDENT WELLNESS JOURNAL</span
-        ><span class="issue">VOL. 01 <i></i> ISSUE 001</span>
+  <section class="edition-cover" aria-label="Featured cover stories" data-slide="0">
+    <div class="cover-stage">
+      <div class="cover-plates" aria-hidden="true"><img src="Media/rhythm-cover.jpg" fetchpriority="high" alt=""><img src="Media/tomatoes.jpg" alt="" hidden><img src="Media/surf.jpg" alt="" hidden></div>
+      <div class="edition-inner wrap">
+        <div class="edition-line"><span><b></b> INDEPENDENT WELLNESS JOURNAL</span><span>VOL. 01 <i></i> DEC 2026</span></div>
+        <div class="cover-story"><p class="cover-section">Nº 01 &nbsp; / &nbsp; THE MOVEMENT ISSUE</p>
+        <h1><span>BODY IN</span><span>MOTION<i>.</i></span></h1>
+        <p class="cover-dek">Finding a pace you can live with. A field guide to the unhurried art of everyday movement.</p>
+        <div class="cover-ctas"><a class="atlas-button acid-button" href="zone-2-cardio.html">Read the cover story <i class="ri-arrow-right-up-line"></i></a><button data-film="local" data-name="A moment of movement" class="play-line"><i class="ri-play-fill"></i> Watch film</button></div></div>
+        <div class="edition-stamp" aria-hidden="true"><span>LSW / FIG.</span><b>01</b></div>
       </div>
-      <div class="rhythm-body">
-        <h1>
-          <span>THE HUMAN</span><span>RHYTHM<span class="acid">.</span></span>
-        </h1>
-        <p>
-          A physician-led exploration of nutrition, movement<br class="wide" />
-          and mindset. Science for the way you live.
-        </p>
-        <div class="rhythm-actions">
-          <a href="#journal" class="atlas-button acid-button"
-            >Explore the journal <i class="ri-arrow-right-down-line"></i></a
-          ><button
-            data-film="local"
-            data-name="A moment of movement"
-            class="play-line"
-          >
-            <i class="ri-play-fill"></i> Watch the film
-          </button>
-        </div>
-      </div>
-      <div class="frame-caption">
-        <svg aria-hidden="true" viewBox="0 0 100 27" fill="none">
-          <path
-            d="M0 17h15l4-5 4 8 6-18 5 23 5-12 4 4h15l3-5 4 8 6-18 5 23 5-12 4 4h15"
-            stroke="currentColor"
-            stroke-width="1.5"
-          />
-        </svg>
-        FIG. 01 — HUMAN IN MOTION
-      </div>
-      <span class="cropmark" aria-hidden="true">+</span>
     </div>
+    <div class="edition-rail"><div class="wrap rail-in"><span class="rail-label">IN THIS<br>EDITION <i>↘</i></span><div class="rail-tabs" aria-label="Cover selection">
+      <a href="zone-2-cardio.html" data-cover="0" aria-current="true"><small>01 / MOVEMENT</small><strong>Body in motion</strong></a>
+      <a href="gut-health.html" data-cover="1"><small>02 / NUTRITION</small><strong>The daily plate</strong></a>
+      <a href="sleep-optimization.html" data-cover="2"><small>03 / MINDSET</small><strong>After hours</strong></a></div><button class="cover-pause" aria-label="Pause cover rotation" hidden><i class="ri-pause-line" aria-hidden="true"></i></button></div></div>
   </section>
-  <div class="signal-strip">
-    <div class="wrap">
-      <span class="on-air"><b></b> ON THE RADAR</span
-      ><a href="nutrition.html">Metabolic health</a><i>✳</i
-      ><a href="movement.html">Everyday movement</a><i>✳</i
-      ><a href="mindset.html">Rest &amp; recovery</a><i>✳</i
-      ><a href="article.html">The gut–brain axis</a>
-    </div>
-  </div>
+  <nav class="issue-register" aria-label="Inside this issue"><div class="wrap"><strong>Inside Issue 01 <i aria-hidden="true">↘</i></strong><a href="library.html"><b>16</b> Stories</a><a href="home-2.html#film-library"><b>05</b> Films</a><a href="field-kit.html"><b>03</b> Field cards</a><span>LSW PRESS &nbsp; / &nbsp; PORT HARCOURT</span></div></nav>
   <section class="atlas-index wrap" id="journal">
     <p class="signal"><b></b>CONTENT DIRECTORY &nbsp; / &nbsp; 001</p>
     <div class="atlas-heading">
@@ -235,6 +204,10 @@
       </button>
     </div>
   </section>
+  <section class="kit-teaser"><div class="wrap kit-spread"><div class="kit-copy"><p class="signal"><b></b>LSW PRESS / THE TAKEAWAY</p><h2>Off the <em>page.</em></h2><p>Three illustrated field cards for the kitchen, the pavement and the first hour of your day. Take an exercise out of the journal and into your week.</p><a class="atlas-button" href="field-kit.html">Open the field kit <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a><small>NO SIGN-UP &nbsp; / &nbsp; PRINT EDITION 01</small></div><div class="kit-deck" aria-hidden="true"><div class="deck-piece" style="--n:0"><div class="folio-card card-morning"><div class="card-register"><span>LSW / FIELD SERIES</span><b>03</b></div><img src="Media/field-kit/morning.svg" alt="" width="400" height="240"><b class="card-title">The waking hour.</b><div class="card-foot"><span>Mindset</span><span>ISSUE 01</span></div></div></div><div class="deck-piece" style="--n:1"><div class="folio-card card-plate"><div class="card-register"><span>LSW / FIELD SERIES</span><b>02</b></div><img src="Media/field-kit/plate.svg" alt="" width="400" height="240"><b class="card-title">The plate study.</b><div class="card-foot"><span>Nutrition</span><span>ISSUE 01</span></div></div></div><div class="deck-piece" style="--n:2"><div class="folio-card card-walk"><div class="card-register"><span>LSW / FIELD SERIES</span><b>01</b></div><img src="Media/field-kit/walk.svg" alt="" width="400" height="240"><b class="card-title">The walk test.</b><div class="card-foot"><span>Movement</span><span>ISSUE 01</span></div></div></div></div></div></section>
+  <section class="reading-room wrap"><p class="signal"><b></b>THE EDIT / ISSUE 01</p><div class="shelf-head"><h2>Selected reads<span>.</span></h2><a class="text-route" href="library.html">Browse all 16 stories ↗</a></div><ol class="listing-rows"><li class="listing" data-desk="Movement" data-key="zone-2-cardio"><a href="zone-2-cardio.html"><span class="folio-num">01</span><img src="Media/track.jpg" alt="" loading="lazy"><span class="listing-type"><small>Movement / Feature</small><strong>At conversation pace.</strong><span>How to find a walking pace you can repeat without letting a watch set the terms.</span></span><b aria-hidden="true">↗</b></a></li>
+<li class="listing" data-desk="Nutrition" data-key="gut-health"><a href="gut-health.html"><span class="folio-num">02</span><img src="Media/tomatoes.jpg" alt="" loading="lazy"><span class="listing-type"><small>Nutrition / Feature</small><strong>The variety plate.</strong><span>A case for building a more varied plate from the food already in your kitchen.</span></span><b aria-hidden="true">↗</b></a></li>
+<li class="listing" data-desk="Mindset" data-key="sleep-optimization"><a href="sleep-optimization.html"><span class="folio-num">03</span><img src="Media/surf.jpg" alt="" loading="lazy"><span class="listing-type"><small>Mindset / Feature</small><strong>The morning after.</strong><span>Why the first hour of the day is a useful place to start a conversation about sleep.</span></span><b aria-hidden="true">↗</b></a></li></ol></section>
   <section class="dispatch wrap">
     <figure>
       <img
@@ -274,36 +247,6 @@
       </button>
     </div>
   </section>
-  <section class="bench wrap">
-    <p class="signal"><b></b>THE PRACTICE / START HERE</p>
-    <h2>Pick your starting point.</h2>
-    <div class="bench-grid">
-      <article>
-        <small>01 / Observe</small>
-        <h3>Notice your rhythm.</h3>
-        <p>
-          Choose one ordinary day. Notice where eating, moving and resting fit
-          naturally.
-        </p>
-      </article>
-      <article>
-        <small>02 / Experiment</small>
-        <h3>Change one thing.</h3>
-        <p>
-          Find a field guide that answers a question you already have. Try a
-          manageable change.
-        </p>
-      </article>
-      <article>
-        <small>03 / Reflect</small>
-        <h3>Keep what fits.</h3>
-        <p>
-          A useful habit makes room for real life. Return to what helped and
-          leave what did not.
-        </p>
-      </article>
-    </div>
-  </section>
   <section class="handoff">
     <div class="wrap">
       <p class="signal"><b></b>FROM READING TO PRACTICE</p>
@@ -313,12 +256,16 @@
           Get to know Dr. Chidi Okonkwo and the approach behind the journal.
         </p>
         <a class="atlas-button" href="about.html"
-          >Inside the practice
+          >About LifeSyncWell
           <i class="ri-arrow-right-up-line" aria-hidden="true"></i
         ></a>
       </div>
     </div>
   </section>
+  <a class="coffee-float" href="coffee.html" aria-label="Buy me a coffee">
+    <svg aria-hidden="true" width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path class="cup-steam" d="M11 8c-3-3 3-3 0-6m6 6c-3-3 3-3 0-6"/><path d="M5 12h16v5a8 8 0 0 1-16 0zm16 1h3a3.5 3.5 0 0 1 0 7h-3M3 27h22"/></svg>
+    <span class="cup-tip" aria-hidden="true">Buy me a coffee</span>
+  </a>
 </main>
 <!-- Footer — fuzzy critter footer (three.js, ported to the static stack) -->
 <footer class="fcf-root">
@@ -405,8 +352,11 @@
 <script defer src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/Flip.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script defer src="JavaScript/video-player.js"></script>
 <script src="JavaScript/editorial.js" defer></script>
 <script defer src="JavaScript/atlas.js"></script>
+<script defer src="JavaScript/edition.js"></script>
+<script defer src="JavaScript/reader.js"></script>
 <script type="importmap">{"imports":{"three":"./JavaScript/vendor/three/three.module.js"}}</script>
 <script type="module" src="JavaScript/fuzzy-footer.js"></script>
 

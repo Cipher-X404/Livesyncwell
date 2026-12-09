@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 510" fill="none">
+ <defs>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#412719"/></pattern>
+  <pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="2" height="8" fill="#e49a54"/></pattern>
+ </defs>
+ <rect width="640" height="510" fill="#f4aa62"/>
+ <circle cx="375" cy="240" r="192" fill="#ffdba2"/><circle cx="375" cy="240" r="178" stroke="#412719" stroke-dasharray="2 9"/>
+ <g transform="rotate(-9 310 320)">
+ <path d="m95 334 259-43 179 81-262 64z" fill="#44291e"/><path d="m93 326 258-43 183 81-263 63z" fill="#f7eac9" stroke="#44291e" stroke-width="3"/><path d="m270 409 208-48M282 415l207-48" stroke="#44291e" stroke-width="2"/>
+ <ellipse cx="324" cy="317" rx="151" ry="46" fill="#45291f"/><ellipse cx="325" cy="309" rx="151" ry="44" fill="#efb773" stroke="#412719" stroke-width="4"/><ellipse cx="327" cy="309" rx="118" ry="30" fill="url(#stripe)" stroke="#412719" stroke-width="2"/>
+ <path d="M401 204q64-26 63 26t-73 51l5-19q40-4 48-27t-36-14z" fill="#faeaca" stroke="#412719" stroke-width="5"/>
+ <path d="M218 194q2 116 59 131 71 22 114-25 21-24 25-107z" fill="#f8eaca" stroke="#412719" stroke-width="5"/><path d="M221 204q15 114 85 123-65-30-50-119z" fill="url(#dots)"/><ellipse cx="317" cy="194" rx="99" ry="30" fill="#f1c28a" stroke="#412719" stroke-width="5"/><ellipse cx="318" cy="197" rx="85" ry="21" fill="#45291f"/><path d="M260 199q38-25 97-9m-75 10q28-12 52-8" stroke="#efa757" stroke-width="4" stroke-linecap="round"/>
+ <path d="M295 160c-37-38 27-40 4-83m27 74c-19-22 24-44 12-70" stroke="#412719" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <g stroke="#412719" stroke-width="2"><path d="M28 43V27h16m550 0h17v16M28 467v16h16m567-16v16h-17"/><path d="M56 448h84m-84 7h59m-59 7h39"/></g>
+</svg>

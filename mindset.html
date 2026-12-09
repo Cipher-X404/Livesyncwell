@@ -59,6 +59,9 @@
     <!-- Shared chrome -->
     <link rel="stylesheet" href="CSS/editorial.css">
     <link rel="stylesheet" href="CSS/atlas.css">
+    <link rel="stylesheet" href="CSS/edition.css">
+    <link rel="stylesheet" href="CSS/reader-extras.css">
+    <link rel="stylesheet" href="CSS/press.css">
     <link rel="stylesheet" href="CSS/fuzzy-footer.css">
 
 </head>
@@ -81,9 +84,11 @@
     >
     <nav id="navigation" aria-label="Main navigation">
       <a class="nav-link" data-nav="home" href="index.html">Journal</a
+      ><a class="nav-link" data-nav="library" href="library.html">Reading room</a
       ><a class="nav-link" data-nav="films" href="home-2.html">Film room</a
       ><a class="nav-link" data-nav="tools" href="tools.html">Tools</a
-      ><a class="nav-link" data-nav="about" href="about.html">The practice</a>
+      ><a class="nav-link" data-nav="about" href="about.html">About</a
+      ><a class="nav-link" data-nav="coffee" href="coffee.html">Buy me a coffee</a>
     </nav>
     <a class="consult" data-nav="contact" href="contact.html"
       >Book a consult
@@ -122,54 +127,59 @@
     <section id="deep-work" class="note">
       <div class="mono">Deep work</div>
       <div>
-        <h2>Protect one small block of attention.</h2>
+        <h2><a href="deep-work.html">One uninterrupted thing.</a></h2>
         <p>
           Pick one task, close the tabs you do not need, and leave the phone out
           of reach. Write down where to resume before you take a break.
         </p>
+        <a class="text-route" href="deep-work.html" aria-label="Read the full story: One uninterrupted thing.">Read full story ↗</a>
       </div>
     </section>
     <section id="digital-minimalism" class="note">
       <div class="mono">Digital minimalism</div>
       <div>
-        <h2>Choose which interruptions deserve access.</h2>
+        <h2><a href="digital-minimalism.html">Who gets through?</a></h2>
         <p>
           Turn off alerts you never act on. Keep a route open for important
           contacts and put less urgent messages into a planned check-in.
         </p>
+        <a class="text-route" href="digital-minimalism.html" aria-label="Read the full story: Who gets through?">Read full story ↗</a>
       </div>
     </section>
     <section id="flow-state" class="note">
       <div class="mono">Flow state</div>
       <div>
-        <h2>Make the next step clear.</h2>
+        <h2><a href="flow-state.html">Just enough friction.</a></h2>
         <p>
           Choose a task just challenging enough to need your attention. Set a
           concrete finish line and give yourself feedback you can use
           immediately.
         </p>
+        <a class="text-route" href="flow-state.html" aria-label="Read the full story: Just enough friction.">Read full story ↗</a>
       </div>
     </section>
     <section id="sleep-optimization" class="note">
       <div class="mono">Sleep optimization</div>
       <div>
-        <h2>Anchor the morning.</h2>
+        <h2><a href="sleep-optimization.html">The morning after.</a></h2>
         <p>
           A regular wake time and daylight early in the day can support your
           sleep rhythm. If poor sleep persists, bring a short sleep diary to
           your clinician.
         </p>
+        <a class="text-route" href="sleep-optimization.html" aria-label="Read the full story: The morning after.">Read full story ↗</a>
       </div>
     </section>
     <section id="heat-cold-therapy" class="note">
       <div class="mono">Heat & cold therapy</div>
       <div>
-        <h2>Recovery does not need an extreme.</h2>
+        <h2><a href="heat-cold-therapy.html">Recovery without extremes.</a></h2>
         <p>
           Intense heat and cold are not essential for recovery and may pose
           risks for people with certain conditions. Start with enough rest, food
           and fluids, and ask before trying temperature exposure.
         </p>
+        <a class="text-route" href="heat-cold-therapy.html" aria-label="Read the full story: Recovery without extremes.">Read full story ↗</a>
       </div>
     </section>
     <a class="inklink" href="tools.html"
@@ -300,8 +310,11 @@
 <script defer src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/Flip.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script defer src="JavaScript/video-player.js"></script>
 <script src="JavaScript/editorial.js" defer></script>
 <script defer src="JavaScript/atlas.js"></script>
+<script defer src="JavaScript/edition.js"></script>
+<script defer src="JavaScript/reader.js"></script>
 <script type="importmap">{"imports":{"three":"./JavaScript/vendor/three/three.module.js"}}</script>
 <script type="module" src="JavaScript/fuzzy-footer.js"></script>
 

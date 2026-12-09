@@ -59,6 +59,9 @@
     <!-- Shared chrome -->
     <link rel="stylesheet" href="CSS/editorial.css">
     <link rel="stylesheet" href="CSS/atlas.css">
+    <link rel="stylesheet" href="CSS/edition.css">
+    <link rel="stylesheet" href="CSS/reader-extras.css">
+    <link rel="stylesheet" href="CSS/press.css">
     <link rel="stylesheet" href="CSS/fuzzy-footer.css">
 
 </head>
@@ -81,9 +84,11 @@
     >
     <nav id="navigation" aria-label="Main navigation">
       <a class="nav-link" data-nav="home" href="index.html">Journal</a
+      ><a class="nav-link" data-nav="library" href="library.html">Reading room</a
       ><a class="nav-link" data-nav="films" href="home-2.html">Film room</a
       ><a class="nav-link" data-nav="tools" href="tools.html">Tools</a
-      ><a class="nav-link" data-nav="about" href="about.html">The practice</a>
+      ><a class="nav-link" data-nav="about" href="about.html">About</a
+      ><a class="nav-link" data-nav="coffee" href="coffee.html">Buy me a coffee</a>
     </nav>
     <a class="consult" data-nav="contact" href="contact.html"
       >Book a consult
@@ -123,57 +128,62 @@
     <section id="intermittent-fasting" class="note">
       <div class="mono">Intermittent fasting</div>
       <div>
-        <h2>Look at timing before you look at rules.</h2>
+        <h2><a href="intermittent-fasting.html">Time at the table.</a></h2>
         <p>
           Write down when you usually eat your first and last meals for a week.
           Consider whether the pattern supports your energy, sleep and work
           schedule. Fasting is not appropriate for everyone; discuss it with
           your clinician before making changes.
         </p>
+        <a class="text-route" href="intermittent-fasting.html" aria-label="Read the full story: Time at the table.">Read full story ↗</a>
       </div>
     </section>
     <section id="metabolic-flexibility" class="note">
       <div class="mono">Metabolic flexibility</div>
       <div>
-        <h2>Fuel for the task at hand.</h2>
+        <h2><a href="metabolic-flexibility.html">Fuel for the job.</a></h2>
         <p>
           Your body draws on different fuels at rest and during movement. Start
           with regular meals, enough energy and movement you can repeat, rather
           than chasing a particular blood reading.
         </p>
+        <a class="text-route" href="metabolic-flexibility.html" aria-label="Read the full story: Fuel for the job.">Read full story ↗</a>
       </div>
     </section>
     <section id="ancestral-nutrition" class="note">
       <div class="mono">Ancestral nutrition</div>
       <div>
-        <h2>Look closer to home.</h2>
+        <h2><a href="ancestral-nutrition.html">Closer to home.</a></h2>
         <p>
           Beans, leafy vegetables and local grains are a useful place to begin.
           Choose a familiar meal and try adding one seasonal ingredient rather
           than replacing the whole dish.
         </p>
+        <a class="text-route" href="ancestral-nutrition.html" aria-label="Read the full story: Closer to home.">Read full story ↗</a>
       </div>
     </section>
     <section id="protein-synthesis" class="note">
       <div class="mono">Protein synthesis</div>
       <div>
-        <h2>Build a meal around a source of protein.</h2>
+        <h2><a href="protein-synthesis.html">More than a number.</a></h2>
         <p>
           Eggs, fish, beans and yoghurt all contribute. Spread the foods you
           enjoy across the day, particularly when your training schedule
           changes.
         </p>
+        <a class="text-route" href="protein-synthesis.html" aria-label="Read the full story: More than a number.">Read full story ↗</a>
       </div>
     </section>
     <section id="gut-health" class="note">
       <div class="mono">Gut health</div>
       <div>
-        <h2>Make room for variety.</h2>
+        <h2><a href="gut-health.html">The variety plate.</a></h2>
         <p>
           A wider mix of plants gives gut microbes a wider mix of fibres.
           Introduce new foods gradually, and speak to a clinician about
           persistent symptoms.
         </p>
+        <a class="text-route" href="gut-health.html" aria-label="Read the full story: The variety plate.">Read full story ↗</a>
       </div>
     </section>
     <a class="inklink" href="tools.html"
@@ -301,8 +311,11 @@
 <script defer src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/Flip.min.js"></script>
 <script defer src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script defer src="JavaScript/video-player.js"></script>
 <script src="JavaScript/editorial.js" defer></script>
 <script defer src="JavaScript/atlas.js"></script>
+<script defer src="JavaScript/edition.js"></script>
+<script defer src="JavaScript/reader.js"></script>
 <script type="importmap">{"imports":{"three":"./JavaScript/vendor/three/three.module.js"}}</script>
 <script type="module" src="JavaScript/fuzzy-footer.js"></script>
 

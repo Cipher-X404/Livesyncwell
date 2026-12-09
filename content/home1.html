@@ -1,58 +1,22 @@
 <main id="main-content">
-  <section class="rhythm">
-    <img
-      class="rhythm-image"
-      src="Media/rhythm-cover.jpg"
-      fetchpriority="high"
-      alt="Silkscreen study of a sprinter in full stride"
-    />
-    <div class="rhythm-inner wrap">
-      <div class="rhythm-top">
-        <span class="cover-kicker"><b></b> INDEPENDENT WELLNESS JOURNAL</span
-        ><span class="issue">VOL. 01 <i></i> ISSUE 001</span>
+  <section class="edition-cover" aria-label="Featured cover stories" data-slide="0">
+    <div class="cover-stage">
+      <div class="cover-plates" aria-hidden="true"><img src="Media/rhythm-cover.jpg" fetchpriority="high" alt=""><img src="Media/tomatoes.jpg" alt="" hidden><img src="Media/surf.jpg" alt="" hidden></div>
+      <div class="edition-inner wrap">
+        <div class="edition-line"><span><b></b> INDEPENDENT WELLNESS JOURNAL</span><span>VOL. 01 <i></i> DEC 2026</span></div>
+        <div class="cover-story"><p class="cover-section">Nº 01 &nbsp; / &nbsp; THE MOVEMENT ISSUE</p>
+        <h1><span>BODY IN</span><span>MOTION<i>.</i></span></h1>
+        <p class="cover-dek">Finding a pace you can live with. A field guide to the unhurried art of everyday movement.</p>
+        <div class="cover-ctas"><a class="atlas-button acid-button" href="zone-2-cardio.html">Read the cover story <i class="ri-arrow-right-up-line"></i></a><button data-film="local" data-name="A moment of movement" class="play-line"><i class="ri-play-fill"></i> Watch film</button></div></div>
+        <div class="edition-stamp" aria-hidden="true"><span>LSW / FIG.</span><b>01</b></div>
       </div>
-      <div class="rhythm-body">
-        <h1>
-          <span>THE HUMAN</span><span>RHYTHM<span class="acid">.</span></span>
-        </h1>
-        <p>
-          A physician-led exploration of nutrition, movement<br class="wide" />
-          and mindset. Science for the way you live.
-        </p>
-        <div class="rhythm-actions">
-          <a href="#journal" class="atlas-button acid-button"
-            >Explore the journal <i class="ri-arrow-right-down-line"></i></a
-          ><button
-            data-film="local"
-            data-name="A moment of movement"
-            class="play-line"
-          >
-            <i class="ri-play-fill"></i> Watch the film
-          </button>
-        </div>
-      </div>
-      <div class="frame-caption">
-        <svg aria-hidden="true" viewBox="0 0 100 27" fill="none">
-          <path
-            d="M0 17h15l4-5 4 8 6-18 5 23 5-12 4 4h15l3-5 4 8 6-18 5 23 5-12 4 4h15"
-            stroke="currentColor"
-            stroke-width="1.5"
-          />
-        </svg>
-        FIG. 01 — HUMAN IN MOTION
-      </div>
-      <span class="cropmark" aria-hidden="true">+</span>
     </div>
+    <div class="edition-rail"><div class="wrap rail-in"><span class="rail-label">IN THIS<br>EDITION <i>↘</i></span><div class="rail-tabs" aria-label="Cover selection">
+      <a href="zone-2-cardio.html" data-cover="0" aria-current="true"><small>01 / MOVEMENT</small><strong>Body in motion</strong></a>
+      <a href="gut-health.html" data-cover="1"><small>02 / NUTRITION</small><strong>The daily plate</strong></a>
+      <a href="sleep-optimization.html" data-cover="2"><small>03 / MINDSET</small><strong>After hours</strong></a></div><button class="cover-pause" aria-label="Pause cover rotation" hidden><i class="ri-pause-line" aria-hidden="true"></i></button></div></div>
   </section>
-  <div class="signal-strip">
-    <div class="wrap">
-      <span class="on-air"><b></b> ON THE RADAR</span
-      ><a href="nutrition.html">Metabolic health</a><i>✳</i
-      ><a href="movement.html">Everyday movement</a><i>✳</i
-      ><a href="mindset.html">Rest &amp; recovery</a><i>✳</i
-      ><a href="article.html">The gut–brain axis</a>
-    </div>
-  </div>
+  <nav class="issue-register" aria-label="Inside this issue"><div class="wrap"><strong>Inside Issue 01 <i aria-hidden="true">↘</i></strong><a href="library.html"><b>16</b> Stories</a><a href="home-2.html#film-library"><b>05</b> Films</a><a href="field-kit.html"><b>03</b> Field cards</a><span>LSW PRESS &nbsp; / &nbsp; PORT HARCOURT</span></div></nav>
   <section class="atlas-index wrap" id="journal">
     <p class="signal"><b></b>CONTENT DIRECTORY &nbsp; / &nbsp; 001</p>
     <div class="atlas-heading">
@@ -134,6 +98,8 @@
       </button>
     </div>
   </section>
+  {{FIELD_KIT}}
+  {{SELECTED_READS}}
   <section class="dispatch wrap">
     <figure>
       <img
@@ -173,36 +139,6 @@
       </button>
     </div>
   </section>
-  <section class="bench wrap">
-    <p class="signal"><b></b>THE PRACTICE / START HERE</p>
-    <h2>Pick your starting point.</h2>
-    <div class="bench-grid">
-      <article>
-        <small>01 / Observe</small>
-        <h3>Notice your rhythm.</h3>
-        <p>
-          Choose one ordinary day. Notice where eating, moving and resting fit
-          naturally.
-        </p>
-      </article>
-      <article>
-        <small>02 / Experiment</small>
-        <h3>Change one thing.</h3>
-        <p>
-          Find a field guide that answers a question you already have. Try a
-          manageable change.
-        </p>
-      </article>
-      <article>
-        <small>03 / Reflect</small>
-        <h3>Keep what fits.</h3>
-        <p>
-          A useful habit makes room for real life. Return to what helped and
-          leave what did not.
-        </p>
-      </article>
-    </div>
-  </section>
   <section class="handoff">
     <div class="wrap">
       <p class="signal"><b></b>FROM READING TO PRACTICE</p>
@@ -212,10 +148,14 @@
           Get to know Dr. Chidi Okonkwo and the approach behind the journal.
         </p>
         <a class="atlas-button" href="about.html"
-          >Inside the practice
+          >About LifeSyncWell
           <i class="ri-arrow-right-up-line" aria-hidden="true"></i
         ></a>
       </div>
     </div>
   </section>
+  <a class="coffee-float" href="coffee.html" aria-label="Buy me a coffee">
+    <svg aria-hidden="true" width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path class="cup-steam" d="M11 8c-3-3 3-3 0-6m6 6c-3-3 3-3 0-6"/><path d="M5 12h16v5a8 8 0 0 1-16 0zm16 1h3a3.5 3.5 0 0 1 0 7h-3M3 27h22"/></svg>
+    <span class="cup-tip" aria-hidden="true">Buy me a coffee</span>
+  </a>
 </main>

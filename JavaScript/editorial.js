@@ -35,7 +35,7 @@
       $("#film-title").textContent = title;
       if (id === "local") {
         $(".screen").innerHTML =
-          '<video controls autoplay playsinline src="Media/129423-744370596_medium.mp4"></video>';
+          '<lsw-player><video controls autoplay playsinline aria-label="A moment of movement" poster="Media/track.jpg" src="Media/129423-744370596_medium.mp4"></video></lsw-player>';
       } else {
         const url =
           "https://www.youtube-nocookie.com/embed/" +
