@@ -27,8 +27,8 @@ SCRIPTS = read("partials/scripts.html")
 # key -> dict(out, nav, title, desc, css=[...])
 PAGES = [
     dict(key="home1", out="index.html", nav="home", js=[],
-         title="LifeSyncWell | The Field Journal",
-         desc="LifeSyncWell - Optimize your nutrition, movement, and mind with science-backed protocols.",
+         title="LifeSyncWell | The Human Rhythm",
+         desc="The Human Rhythm: field guides, short films and practical experiments in nutrition, movement and mindset.",
          css=[]),
     dict(key="home2", out="home-2.html", nav="films", js=[],
          title="Film Room | LifeSyncWell",
@@ -52,11 +52,11 @@ PAGES = [
          css=[]),
     dict(key="article", out="article.html", nav="", js=[],
          title="The Microbiome Revolution | LifeSyncWell",
-         desc="How your gut controls your brain - a deep dive into the gut-brain axis.",
+         desc="What research tells us about the two-way conversation between the gut and the brain.",
          css=[]),
     dict(key="contact", out="contact.html", nav="contact", js=[],
          title="Book a Consultation | LifeSyncWell",
-         desc="Book a consultation with Dr. Amara Okonkwo in Port Harcourt or request a virtual visit.",
+         desc="Book a consultation with Dr. Chidi Okonkwo in Port Harcourt or request a virtual visit.",
          css=[]),
     dict(key="tools", out="tools.html", nav="tools", js=["JavaScript/tools.js"],
          title="Protocol Tools | LifeSyncWell",
@@ -64,7 +64,7 @@ PAGES = [
          css=[]),
     dict(key="coffee", out="coffee.html", nav="", js=[],
          title="Buy the Doctor a Coffee | LifeSyncWell",
-         desc="Support LifeSyncWell directly — fund the journal, the Sunday letter and the video explainers. One cup, the kettle, or a monthly dose.",
+         desc="Find out how to support the research, editing and filmmaking behind the free LifeSyncWell journal.",
          css=[]),
     dict(key="privacy", out="privacy.html", nav="", js=[],
          title="Privacy Policy | LifeSyncWell",
@@ -94,7 +94,7 @@ def mark_active(nav_html, nav_key):
             new_cls = classes + " is-active"
         else:
             new_cls = "is-active"
-        return cls_re.sub(lambda _x: 'class="%s"' % new_cls, tag, count=1)
+        return cls_re.sub(lambda _x: 'aria-current="page" class="%s"' % new_cls, tag, count=1)
 
     return tag_re.sub(repl, nav_html)
 
@@ -106,7 +106,7 @@ def build():
             f'    <link rel="stylesheet" href="{c}">' for c in page["css"])
         head = (HEAD
                 .replace("{{TITLE}}", page["title"])
-                .replace("{{PHYSICIAN}}", page.get("physician", "Dr. Amara Okonkwo"))
+                .replace("{{PHYSICIAN}}", page.get("physician", "Dr. Chidi Okonkwo"))
                 .replace("{{DESC}}", page["desc"])
                 .replace("{{PAGE}}", page["key"])
                 .replace("{{OUT}}", page["out"])
