@@ -17,7 +17,8 @@
         apply(
           name,
           button,
-          localStorage.getItem(`lsw.reader.${name}`) === "on",
+          window.lswRememberReading?.() &&
+            localStorage.getItem(`lsw.reader.${name}`) === "on",
         );
       } catch {
         /* Session controls still work. */
@@ -30,7 +31,8 @@
       const enabled = button.getAttribute("aria-pressed") !== "true";
       apply(name, button, enabled);
       try {
-        if (enabled) localStorage.setItem(`lsw.reader.${name}`, "on");
+        if (enabled && window.lswRememberReading?.())
+          localStorage.setItem(`lsw.reader.${name}`, "on");
         else localStorage.removeItem(`lsw.reader.${name}`);
       } catch {
         /* Storage is optional. */
@@ -41,6 +43,7 @@
   actions
     .querySelector("[data-print]")
     .addEventListener("click", () => window.print());
+  addEventListener("lsw:privacy", load);
   addEventListener("storage", load);
   addEventListener("pageshow", load);
   const links = [

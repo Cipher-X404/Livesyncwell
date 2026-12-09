@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}Desk notice{% endblock %}{% block main %}<div class="error-page"><p class="eyemark code"><span>{{ code }}</span> DESK NOTICE</p><h1>Hold the <em>press.</em></h1><p>{{ message }}</p><a class="ink-btn" href="{{ '/admin' if user else '/pressroom' }}">Return to the desk →</a></div>{% endblock %}
