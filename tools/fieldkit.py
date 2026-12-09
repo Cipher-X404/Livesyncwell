@@ -15,7 +15,7 @@ BY_DESK={c['desk']:k for k,c in CARDS.items()}
 
 def cover(key):
     c=CARDS[key]; n=list(CARDS).index(key)+1
-    return f'''<div class="folio-card card-{key}"><div class="card-register"><span>LSW / FIELD SERIES</span><b>0{n}</b></div><img src="Media/field-kit/{key}.svg" alt="" width="400" height="240"><b class="card-title">{c['title']}.</b><div class="card-foot"><span>{c['desk']}</span><span>ISSUE 01</span></div></div>'''
+    return f'''<div class="folio-card card-{key}"><div class="card-register"><span>LSW / FIELD SERIES</span><b>0{n}</b></div><img src="assets/media/field-kit/{key}.svg" alt="" width="400" height="240"><b class="card-title">{c['title']}.</b><div class="card-foot"><span>{c['desk']}</span><span>ISSUE 01</span></div></div>'''
 
 def teaser():
     cards=''.join(f'<div class="deck-piece" style="--n:{i}">{cover(k)}</div>' for i,k in enumerate(reversed(CARDS)))
@@ -27,4 +27,4 @@ def fieldkit():
     for i,(key,c) in enumerate(CARDS.items(),1):
         steps=''.join(f'<li><small>0{j}</small><div><h3>{t}</h3><p>{d}</p></div></li>' for j,(t,d) in enumerate(c['steps'],1))
         sheets.append(f'''<section id="{key}" class="kit-sheet"><div class="sheet-front">{cover(key)}</div><div class="sheet-back"><p class="signal"><b></b>FIELD EXERCISE / 0{i}</p><h2>{c['title']}.</h2><p class="sheet-dek">{c['dek']}</p><ol>{steps}</ol><aside class="sheet-prompt"><small>IN THE MARGIN</small><p>{c['prompt']}</p></aside><a class="text-route" href="{c['story']}.html">Companion read: {c['story_title']} ↗</a></div></section>''')
-    return f'''<main class="kit-page wrap" id="main-content"><header class="kit-head"><div><p class="signal"><b></b>LSW PRESS / PRACTICAL EDITIONS</p><h1>The field kit<span>.</span></h1><p>Three cards to print, fold into a notebook or use right here. Pick one practice; leave the others for another day.</p></div><a class="atlas-button" href="Media/field-kit/issue-01.pdf" download>Download the kit <i class="ri-download-2-line" aria-hidden="true"></i><small>PDF / 3 sheets</small></a></header><nav class="kit-jump" aria-label="Jump to field card">{jump}</nav>{''.join(sheets)}</main>'''
+    return f'''<main class="kit-page wrap" id="main-content"><header class="kit-head"><div><p class="signal"><b></b>LSW PRESS / PRACTICAL EDITIONS</p><h1>The field kit<span>.</span></h1><p>Three cards to print, fold into a notebook or use right here. Pick one practice; leave the others for another day.</p></div><a class="atlas-button" href="assets/media/field-kit/issue-01.pdf" download>Download the kit <i class="ri-download-2-line" aria-hidden="true"></i><small>PDF / 3 sheets</small></a></header><nav class="kit-jump" aria-label="Jump to field card">{jump}</nav>{''.join(sheets)}</main>'''

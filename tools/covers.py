@@ -44,7 +44,7 @@ def cover_html(cards=COVERS):
         c = {k: e(v) for k, v in raw.items()}
         att = "hidden" if i else 'fetchpriority="high"'
         active = "" if i else 'aria-current="true"'
-        plates.append(f'<img src="Media/{c["image"]}" {att} alt="">')
+        plates.append(f'<img src="assets/media/{c["image"]}" {att} alt="">')
         tabs.append(
             f'''<a href="{c["slug"]}.html" data-cover="{i}" data-top="{c["top"]}" data-bottom="{c["bottom"]}" data-desk="THE {c["desk"].upper()} ISSUE" data-dek="{c["dek"]}" data-cover-film="{c["film"]}" data-cover-name="{c["name"]}" {active}><small>0{i + 1} / {c["desk"].upper()}</small><strong>{(c["top"] + " " + c["bottom"]).capitalize()}</strong></a>'''
         )
