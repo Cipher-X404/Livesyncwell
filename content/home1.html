@@ -1,605 +1,217 @@
 <main id="main-content">
-
-<!-- Hero Section -->
-
-        <section class="hero-section">
-            <div class="hero-top">
-                <p class="hero-top__eyebrow">The Biological Command Center</p>
-                <p class="hero-top__line">Three systems. One physician. Run them from here.</p>
-            </div>
-            <div class="hero-grid">
-
-                <!-- LEFT COLUMN: CAROUSEL (IMAGES) -->
-                <!-- Instructions: Put your Carousel Images here. Ensure they match the order of the Text Data in script. -->
-                <div class="carousel-wrapper">
-                    <div class="carousel-stage" id="carousel-stage">
-
-                        <!-- IMAGE 1: Garlic & Honey (Ancestral Nutrition) -->
-                        <picture class="slide-picture">
-                            <source media="(min-width: 1024px)" srcset="Media/garlic honey desktop.png">
-                            <source media="(min-width: 600px)" srcset="Media/garlic&honey tablets.png">
-                            <source media="(max-width: 599px)" srcset="Media/garlic&honey mobile.png">
-                            <img src="Media/garlic honey desktop.png" class="slide-image"
-                                alt="Garlic and Honey - Ancestral Nutrition">
-                        </picture>
-
-                        <!-- IMAGE 2: Autism Diagnostics (Flow State) -->
-                        <picture class="slide-picture">
-                            <source media="(min-width: 1024px)" srcset="Media/autism desktop.jpeg">
-                            <source media="(min-width: 600px)" srcset="Media/autism tablets.jpeg">
-                            <source media="(max-width: 599px)" srcset="Media/autism mobile.png">
-                            <img src="Media/autism desktop.jpeg" class="slide-image"
-                                alt="Autism Diagnostics - Flow State">
-                        </picture>
-
-                        <!-- IMAGE 3: Diabetes 5 (Metabolic Flex) -->
-                        <picture class="slide-picture">
-                            <source media="(min-width: 1024px)" srcset="Media/diabetes 5 desktop.png">
-                            <source media="(min-width: 600px)" srcset="Media/diabetes 5 tablet.png">
-                            <source media="(max-width: 599px)" srcset="Media/diabetes 5 mobile.jpeg">
-                            <img src="Media/diabetes 5 desktop.png" class="slide-image"
-                                alt="Type 5 Diabetes - Metabolic Flex">
-                        </picture>
-
-                    </div>
-
-                    <div class="carousel-info">
-                        <span class="c-category" id="c-cat">Loading...</span>
-                        <h2 class="c-title" id="c-title">Loading...</h2>
-                        <div id="c-progress">
-                            <!-- Dots generated automatically -->
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Instructions: Change background-image urls to your own images here -->
-                <div class="stack-wrapper">
-
-                    <!-- CARD 1 -->
-                    <a href="article.html" class="stack-card card-1">
-                        <div class="stack-content">
-                            <span class="s-category">Ancestral Nutrition</span>
-                            <h3 class="s-title">The Surprising Benefits of Garlic and Honey</h3>
-                            <div class="s-hidden-info">Why this ancient remedy is making a comeback in modern
-                                immunology.</div>
-                        </div>
-                    </a>
-
-                    <!-- CARD 2 -->
-                    <a href="article.html" class="stack-card card-2">
-                        <div class="stack-content">
-                            <span class="s-category">Flow State</span>
-                            <h3 class="s-title">Rates of Autism Diagnostics in Children</h3>
-                            <div class="s-hidden-info">New environmental data suggests factors play a larger role.</div>
-                        </div>
-                    </a>
-
-                    <!-- CARD 3 -->
-                    <a href="article.html" class="stack-card card-3">
-                        <div class="stack-content">
-                            <span class="s-category">Metabolic Flex</span>
-                            <h3 class="s-title">What is Type 5 Diabetes? A New Study.</h3>
-                            <div class="s-hidden-info">Understanding the connection between Alzheimer's and insulin
-                                resistance.</div>
-                        </div>
-                    </a>
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- Kinetic strip -->
-        <div class="kinetic-strip" aria-hidden="true">
-            <div class="kinetic-strip__track" id="kineticTrack">
-                <span>Evidence over trends</span><em>&mdash;</em><span>Protocols over promises</span><em>&mdash;</em><span>Nutrition</span><em>&mdash;</em><span>Movement</span><em>&mdash;</em><span>Mindset</span><em>&mdash;</em><span>Port Harcourt</span><em>&mdash;</em>
-            </div>
+  <section class="cover" aria-label="Featured films">
+    <img
+      class="cover-img"
+      alt="Runner crossing a mountain ridge"
+      src="Media/ridgeline.jpg"
+      fetchpriority="high"
+    />
+    <div class="cover-in wrap">
+      <div class="cover-top">
+        <span class="cover-label"><b></b> LIFESYNCWELL ORIGINALS</span
+        ><span class="edition">FIELD SERIES &nbsp; / &nbsp; VOL. 01</span>
+      </div>
+      <div class="cover-copy" aria-live="polite">
+        <h1>Wellness,<br /><em>in motion.</em></h1>
+        <p>
+          A physician-led journal on nutrition, movement and mind.<br
+            class="wide"
+          />
+          For the way you actually live.
+        </p>
+        <div class="actions">
+          <button
+            class="filmplay"
+            data-film="local"
+            data-name="A moment of movement"
+          >
+            <i class="ri-play-fill"></i> Watch the film</button
+          ><a class="coverlink" href="#journal"
+            >Explore the journal <i class="ri-arrow-right-down-line"></i
+          ></a>
         </div>
-
-        <section class="genre">
-            <div class="genre-container">
-                <h1 class="genre-title">What LifeSyncWell is</h1>
-                <p class="genre-lede">A physician-led practice about the three inputs that move chronic disease
-                    markers — food, movement and mind. Every protocol here is written by Dr. Amara Okonkwo,
-                    backed by clinical trials first, and dated so you know how fresh it is. Pick a system:</p>
-
-                <div class="genre-grid">
-                    <a href="nutrition.html" class="genre-card">
-                        <div class="genre-card__icon">
-                            <i class="ri-leaf-line"></i>
-                        </div>
-                        <h3 class="genre-card__title">Nutrition Architecture</h3>
-                        <p class="genre-card__subtitle">Optimize your nutrition</p>
-                    </a>
-
-                    <a href="movement.html" class="genre-card">
-                        <div class="genre-card__icon">
-                            <i class="ri-run-line"></i>
-                        </div>
-                        <h3 class="genre-card__title">Body Engineering</h3>
-                        <p class="genre-card__subtitle">Optimize your movement</p>
-                    </a>
-
-                    <a href="mindset.html" class="genre-card">
-                        <div class="genre-card__icon">
-                            <i class="ri-brain-line"></i>
-                        </div>
-                        <h3 class="genre-card__title">Cognitive OS</h3>
-                        <p class="genre-card__subtitle">Upgrade your mindset</p>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Method -->
-        <section class="method" aria-labelledby="methodTitle">
-            <div class="method__head">
-                <p class="method__eyebrow">How it works</p>
-                <h2 class="method__title" id="methodTitle">Four moves, then you're running</h2>
-            </div>
-            <ol class="method__steps">
-                <li class="method__step">
-                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
-                        <line x1="0" y1="1" x2="64" y2="1" />
-                    </svg>
-                    <span class="method__no">01</span>
-                    <h3>Pick a system</h3>
-                    <p>Nutrition, movement or mindset — start where the friction actually is, not where the
-                        trend is loudest.</p>
-                </li>
-                <li class="method__step">
-                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
-                        <line x1="0" y1="1" x2="64" y2="1" />
-                    </svg>
-                    <span class="method__no">02</span>
-                    <h3>Run the numbers</h3>
-                    <p>Zone 2 ranges, protein targets, fasting windows — the calculators the practice uses in
-                        consults, free and on the page.</p>
-                </li>
-                <li class="method__step">
-                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
-                        <line x1="0" y1="1" x2="64" y2="1" />
-                    </svg>
-                    <span class="method__no">03</span>
-                    <h3>Read the field notes</h3>
-                    <p>Every protocol on this site is built on primary clinical evidence — trials, trade-offs and the
-                        honest caveats.</p>
-                </li>
-                <li class="method__step">
-                    <svg class="method__rail" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true">
-                        <line x1="0" y1="1" x2="64" y2="1" />
-                    </svg>
-                    <span class="method__no">04</span>
-                    <h3>Book when stuck</h3>
-                    <p>Seventy-five minutes with Dr. Okonkwo turns the reading into a written, dosed protocol
-                        you can actually keep.</p>
-                </li>
-            </ol>
-        </section>
-
-        <!-- Latest Articles Section -->
-        <section class="latest-articles">
-            <div class="latest-articles__header">
-                <h2 class="latest-articles__title">Latest Articles</h2>
-            </div>
-
-            <div class="latest-articles__grid">
-                <!-- Card 1 -->
-                <article class="article-card">
-                    <div class="article-card__icon">
-                        <i class="ri-microscope-line"></i>
-                    </div>
-                    <div class="article-card__image article-card__image--1">
-                        <span class="article-card__badge">Gut Health</span>
-                    </div>
-                    <div class="article-card__content">
-                        <h3 class="article-card__title">The Microbiome Revolution: How Your Gut Controls Your Brain</h3>
-                        <p class="article-card__desc">Recent studies reveal the powerful gut-brain connection and how
-                            beneficial bacteria influence mental clarity and emotional wellbeing.</p>
-                        <div class="article-card__meta">
-                            <span class="article-card__author">By <strong>Dr. Sarah Chen</strong></span>
-                            <span class="article-card__date">January 15, 2026</span>
-                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
-                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Card 2 -->
-                <article class="article-card">
-                    <div class="article-card__icon">
-                        <i class="ri-flask-line"></i>
-                    </div>
-                    <div class="article-card__image article-card__image--2">
-                        <span class="article-card__badge">Protein Synthesis</span>
-                    </div>
-                    <div class="article-card__content">
-                        <h3 class="article-card__title">Muscle Building After 40: Science-Backed Protein Timing
-                            Strategies</h3>
-                        <p class="article-card__desc">New research reveals optimal protein distribution and timing
-                            protocols for maximizing muscle protein synthesis in aging adults.</p>
-                        <div class="article-card__meta">
-                            <span class="article-card__author">By <strong>Marcus Rivera</strong></span>
-                            <span class="article-card__date">January 12, 2026</span>
-                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
-                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Card 3 -->
-                <article class="article-card">
-                    <div class="article-card__icon">
-                        <i class="ri-timer-flash-line"></i>
-                    </div>
-                    <div class="article-card__image article-card__image--3">
-                        <span class="article-card__badge">Intermittent Fasting</span>
-                    </div>
-                    <div class="article-card__content">
-                        <h3 class="article-card__title">The 16:8 Protocol: Autophagy Benefits Beyond Weight Loss</h3>
-                        <p class="article-card__desc">Exploring how time-restricted eating triggers cellular repair
-                            mechanisms and supports longevity pathways.</p>
-                        <div class="article-card__meta">
-                            <span class="article-card__author">By <strong>Dr. Emily Watson</strong></span>
-                            <span class="article-card__date">January 10, 2026</span>
-                            <a href="article.html" class="article-card__link" aria-label="Read full article"><i
-                                    class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Card 4 -->
-
-                <!-- Card 5 -->
-
-                <!-- Card 6 -->
-
-                <!-- Card 7 -->
-
-                <!-- Card 8 -->
-
-                <!-- Card 9 -->
-
-                <!-- Card 10 -->
-
-                <!-- Card 11 -->
-
-                <!-- Card 12 -->
-
-            </div>
-        </section>
-
-        <!-- Video Feature Section -->
-        <!-- Proof strip -->
-        <section class="proof" aria-label="Practice numbers">
-            <div class="proof__item">
-                <p class="proof__value"><span data-count="18">0</span></p>
-                <p class="proof__label">years in clinical practice</p>
-            </div>
-            <div class="proof__item">
-                <p class="proof__value"><span data-count="4000">0</span>+</p>
-                <p class="proof__label">patients consulted</p>
-            </div>
-            <div class="proof__item">
-                <p class="proof__value"><span data-count="3">0</span></p>
-                <p class="proof__label">systems, one protocol</p>
-            </div>
-            <div class="proof__item">
-                <p class="proof__value"><span data-count="0">0</span></p>
-                <p class="proof__label">supplements sold in-house</p>
-            </div>
-        </section>
-
-        <section class="video-feature">
-            <div class="video-feature__container">
-                <div class="video-feature__media">
-                    <video class="video-feature__video" autoplay muted loop playsinline webkit-playsinline
-                        x-webkit-airplay="allow">
-                        <source src="Media/129423-744370596_medium.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="video-feature__content">
-                    <h2 class="video-feature__title">transform your body, <strong>calm your mind</strong></h2>
-                    <p class="video-feature__text">Research from Harvard Medical School shows that regular yoga practice
-                        reduces cortisol levels by up to 27%, improves flexibility, and enhances mental clarity through
-                        mindful movement.</p>
-                    <a href="article.html" class="feature-cta">
-                        <span class="feature-cta__text">Read</span>
-                        <span class="feature-cta__arrows">
-                            <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"></i>
-                            <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"></i>
-                            <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"></i>
-                        </span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Intermittent Fasting Section -->
-        <!-- Field notes / voices -->
-        <section class="voices" aria-labelledby="voicesTitle">
-            <div class="voices__head">
-                <p class="voices__eyebrow">Field notes</p>
-                <h2 class="voices__title" id="voicesTitle">What patients say eight weeks later</h2>
-            </div>
-            <div class="voices__grid">
-                <figure class="voice">
-                    <blockquote>
-                        <p>"The protocol bent when my posting changed city — instead of collapsing like every
-                            diet I'd tried. That's the first time a plan survived contact with my life."</p>
-                    </blockquote>
-                    <figcaption>Chinedu O. <span>legal counsel, Port Harcourt</span></figcaption>
-                </figure>
-                <figure class="voice">
-                    <blockquote>
-                        <p>"She threw out half my supplement shelf in the first consult and told me exactly which
-                            half. Eight weeks later my numbers agreed with her."</p>
-                    </blockquote>
-                    <figcaption>Ada N. <span>engineer, Rivers State</span></figcaption>
-                </figure>
-                <figure class="voice">
-                    <blockquote>
-                        <p>"I came for the fasting window and stayed for the sleep pressure lecture. My
-                            Garmin data finally matches how I feel."</p>
-                    </blockquote>
-                    <figcaption>Ifeoma K. <span>consultant, virtual round</span></figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!-- Doctor band -->
-        <section class="doctor-band" aria-labelledby="doctorBandTitle">
-            <figure class="doctor-band__portrait">
-                <img src="Media/about-doctor.jpg" alt="Dr. Amara Okonkwo" loading="lazy" width="640" height="800">
-            </figure>
-            <div class="doctor-band__body">
-                <p class="doctor-band__eyebrow">Your physician</p>
-                <h2 class="doctor-band__title" id="doctorBandTitle">Dr. Amara Okonkwo</h2>
-                <p class="doctor-band__creds">MBBS, FWACP &middot; internal &amp; lifestyle medicine &middot;
-                    18 years at the bedside</p>
-                <p class="doctor-band__text">The practice behind every protocol on this site: one doctor, one
-                    consulting room on Aba Road, and a bias for plans that survive a bad week. No affiliate links,
-                    no supplement shelf — just the work.</p>
-                <a href="about.html" class="feature-cta">
-                    <span class="feature-cta__text">Meet Dr. Okonkwo</span>
-                    <span class="feature-cta__arrows">
-                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
-                            aria-hidden="true"></i>
-                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
-                            aria-hidden="true"></i>
-                    </span>
-                </a>
-            </div>
-        </section>
-
-        <!-- Tools band -->
-        <section class="tools-band" aria-labelledby="toolsBandTitle">
-            <div class="tools-band__text">
-                <p class="tools-band__eyebrow">Protocol tools</p>
-                <h2 class="tools-band__title" id="toolsBandTitle">Run the numbers on yourself</h2>
-                <p class="tools-band__lede">Three calculators the practice uses in consults — no email capture,
-                    no accounts. Your inputs never leave the page.</p>
-            </div>
-            <ul class="tools-band__chips" aria-label="Available calculators">
-                <li>Zone 2 heart-rate</li>
-                <li>Protein target</li>
-                <li>Fasting window</li>
-            </ul>
-            <a href="tools.html" class="feature-cta">
-                <span class="feature-cta__text">Open the tools</span>
-                <span class="feature-cta__arrows">
-                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
-                        aria-hidden="true"></i>
-                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
-                        aria-hidden="true"></i>
-                </span>
-            </a>
-        </section>
-
-        <section class="video-manifesto" id="manifesto" aria-labelledby="video-manifesto-heading">
-            <div class="video-manifesto__inner">
-                <h2 id="video-manifesto-heading" class="video-manifesto__title"> Health Made Simple.</h2>
-                <p class="video-manifesto__subtitle">
-                    You don't need a complex medical degree to feel great. Watch how to combine real food, smart
-                    movement, and better sleep to heal your body naturally.
-                </p>
-                <button class="video-manifesto__play" type="button" aria-label="Play manifesto video">
-                    <span class="video-manifesto__play-icon"></span>
-                </button>
-                <p class="video-manifesto__cta-text">Watch The Guide</p>
-            </div>
-        </section>
-
-        <div class="video-manifesto-modal" id="videoManifestoModal" aria-hidden="true">
-            <div class="video-manifesto-modal__inner">
-                <button class="video-manifesto-modal__close" type="button" aria-label="Close manifesto video">
-                    <i class="ri-close-line"></i>
-                </button>
-                <div class="video-manifesto-modal__video">
-                    <div class="video-manifesto-modal__video-inner">
-                        <iframe id="videoManifestoIframe" src="" width="560" height="315" title="YouTube video player"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                </div>
-            </div>
+      </div>
+      <div class="cover-base">
+        <div class="frames">
+          <span class="current">01</span
+          ><span class="segments"><b></b><b></b><b></b></span><span>03</span
+          ><button class="prev" aria-label="Previous feature">
+            <i class="ri-arrow-left-line"></i></button
+          ><button class="next" aria-label="Next feature">
+            <i class="ri-arrow-right-line"></i>
+          </button>
         </div>
-
-        <!-- Featured Watchlist Section -->
-        <section class="video-watchlist" id="videos" aria-labelledby="video-watchlist-title">
-            <div class="video-watchlist__header">
-                <h2 id="video-watchlist-title" class="video-watchlist__title">Featured Intelligence</h2>
-                <a href="#manifesto" class="feature-cta">
-                    <span class="feature-cta__text">Watch</span>
-                    <span class="feature-cta__arrows">
-                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
-                            aria-hidden="true"></i>
-                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
-                            aria-hidden="true"></i>
-                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--three"
-                            aria-hidden="true"></i>
-                    </span>
-                </a>
-                <p class="video-watchlist__subtitle">Curated visual data.</p>
-            </div>
-            <div class="video-watchlist__grid">
-                <div class="video-card" role="button" tabindex="0" data-video-id="kPfGr1SBm7c" data-fallback="Media/pillar-nutrition.jpg">
-                    <div class="thumb-wrapper">
-                        <img class="video-thumb" alt="Metabolic Flexibility thumbnail">
-                        <div class="play-glass">
-                            <i class="ri-play-fill" aria-hidden="true"></i>
-                        </div>
-                    </div>
-                    <div class="video-meta">
-                        <span class="video-tag">Metabolic</span>
-                        <h3 class="video-title">Metabolic Flexibility</h3>
-                    </div>
-                </div>
-
-                <div class="video-card" role="button" tabindex="0" data-video-id="gLz05PhtlPg" data-fallback="Media/pillar-movement.jpg">
-                    <div class="thumb-wrapper">
-                        <img class="video-thumb" alt="Exercise Mechanics thumbnail">
-                        <div class="play-glass">
-                            <i class="ri-play-fill" aria-hidden="true"></i>
-                        </div>
-                    </div>
-                    <div class="video-meta">
-                        <span class="video-tag">Performance</span>
-                        <h3 class="video-title">Exercise Mechanics</h3>
-                    </div>
-                </div>
-
-                <div class="video-card" role="button" tabindex="0" data-video-id="QmOF0crdyRU" data-fallback="Media/pillar-mindset.jpg">
-                    <div class="thumb-wrapper">
-                        <img class="video-thumb" alt="Dopamine Control thumbnail">
-                        <div class="play-glass">
-                            <i class="ri-play-fill" aria-hidden="true"></i>
-                        </div>
-                    </div>
-                    <div class="video-meta">
-                        <span class="video-tag">Neuroscience</span>
-                        <h3 class="video-title">Dopamine Control</h3>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Featured Blogs Section -->
-        <section class="featured-blogs" aria-labelledby="featured-blogs-title">
-            <div class="featured-blogs__header">
-                <h2 id="featured-blogs-title" class="featured-blogs__title">Featured Blogs</h2>
-                <p class="featured-blogs__subtitle">Deep dives from the LifeSyncWell operating system.</p>
-            </div>
-
-            <div class="featured-blogs__grid">
-                <!-- Main Featured Card -->
-                <article class="blog-card blog-card--main" data-category="Mind">
-                    <a href="article.html" class="blog-card__hit" aria-label="Read: The Neuro-Chemistry of Flow State"></a>
-                    <div class="blog-card__media blog-card__media--flow"></div>
-                    <div class="blog-card__chrome">
-                        <div class="blog-card__top">
-                            <div class="blog-card__icon">
-                                <i class="ri-brain-line" aria-hidden="true"></i>
-                            </div>
-                            <span class="blog-card__badge">Mind</span>
-                        </div>
-                        <div class="blog-card__bottom">
-                            <h3 class="blog-card__title">The Neuro-Chemistry of Flow State</h3>
-                            <p class="blog-card__excerpt">
-                                How dopamine, norepinephrine, and endorphins create the high-performance tunnel where
-                                time
-                                disappears and output explodes.
-                            </p>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Small Card 1 -->
-                <article class="blog-card blog-card--small" data-category="Eat">
-                        <a href="article.html" class="blog-card__hit" aria-label="Read: Ancestral Eating Guide"></a>
-                    <div class="blog-card__media blog-card__media--ancestral"></div>
-                    <div class="blog-card__chrome">
-                        <div class="blog-card__top">
-                            <div class="blog-card__icon">
-                                <i class="ri-ancient-pavilion-line" aria-hidden="true"></i>
-                            </div>
-                            <span class="blog-card__badge">Eat</span>
-                        </div>
-                        <div class="blog-card__bottom">
-                            <h3 class="blog-card__title">Ancestral Eating Guide</h3>
-                            <p class="blog-card__excerpt">
-                                Rebuild your plate around whole foods, nose-to-tail nutrition, and metabolic calm.
-                            </p>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Small Card 2 -->
-                <article class="blog-card blog-card--small" data-category="Move">
-                        <a href="article.html" class="blog-card__hit" aria-label="Read: Zone 2 Cardio Logic"></a>
-                    <div class="blog-card__media blog-card__media--zone2"></div>
-                    <div class="blog-card__chrome">
-                        <div class="blog-card__top">
-                            <div class="blog-card__icon">
-                                <i class="ri-heart-pulse-line" aria-hidden="true"></i>
-                            </div>
-                            <span class="blog-card__badge">Move</span>
-                        </div>
-                        <div class="blog-card__bottom">
-                            <h3 class="blog-card__title">Zone 2 Cardio Logic</h3>
-                            <p class="blog-card__excerpt">
-                                The mitochondrial training zone that quietly drives fat loss and longevity.
-                            </p>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Small Card 3 -->
-                
-                <!-- Small Card 4 -->
-                            </div>
-            </section>
-
-        <!-- Coffee CTA -->
-        <section class="coffee-cta" aria-labelledby="coffeeCtaTitle">
-            <div class="coffee-cta__text">
-                <p class="coffee-cta__eyebrow">Reader-funded</p>
-                <h2 class="coffee-cta__title" id="coffeeCtaTitle">Like the work?<br>Buy the doctor a coffee</h2>
-                <p class="coffee-cta__sub">No ads, no supplement shelf, no affiliate links. Readers keep the
-                    protocols, the Sunday letter and the video explainers alive — five dollars buys an hour of
-                    trial-reading.</p>
-            </div>
-            <div class="coffee-cta__action">
-                <a href="coffee.html" class="feature-cta">
-                    <span class="feature-cta__text">Buy a coffee</span>
-                    <span class="feature-cta__arrows">
-                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
-                            aria-hidden="true"></i>
-                        <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
-                            aria-hidden="true"></i>
-                    </span>
-                </a>
-                <p class="coffee-cta__note"><i class="ri-cup-line" aria-hidden="true"></i> From $5 · one-time or
-                    monthly</p>
-            </div>
-        </section>
-
-        <!-- Closing CTA -->
-        <section class="closing-cta" aria-labelledby="closingCtaTitle">
-            <p class="closing-cta__eyebrow">Begin</p>
-            <h2 class="closing-cta__title" id="closingCtaTitle">Start with a<br>conversation</h2>
-            <p class="closing-cta__sub">Seventy-five minutes, no packages, no auto-renewal. The practice replies
-                within two working days.</p>
-            <a href="contact.html" class="feature-cta">
-                <span class="feature-cta__text">Book a consult</span>
-                <span class="feature-cta__arrows">
-                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--one"
-                        aria-hidden="true"></i>
-                    <i class="ri-arrow-right-line feature-cta__arrow feature-cta__arrow--two"
-                        aria-hidden="true"></i>
-                </span>
-            </a>
-        </section>
+        <span class="credit"
+          ><i class="ri-focus-3-line"></i> FIELD STUDY &nbsp; 001 &nbsp; /
+          &nbsp; MOVEMENT</span
+        >
+      </div>
+    </div>
+  </section>
+  <section class="journal wrap" id="journal">
+    <p class="eyebrow"><span></span>THE EDITORIAL DESK</p>
+    <div class="sectionhead">
+      <h2>The field journal<span>.</span></h2>
+      <a class="inklink" href="#topics"
+        >Browse all topics <i aria-hidden="true" class="ri-arrow-right-line"></i
+      ></a>
+    </div>
+    <div class="cards">
+      <a class="story" href="nutrition.html"
+        ><div class="photo">
+          <img loading="lazy" src="Media/tomatoes.jpg" alt="" /><span
+            class="tag"
+            >Nutrition</span
+          >
+        </div>
+        <p class="mono">FIELD GUIDE &nbsp; / &nbsp; 01</p>
+        <h3>Food, beyond the numbers.</h3>
+        <p>The kitchen as a starting point for better metabolic health.</p></a
+      ><a class="story" href="movement.html"
+        ><div class="photo">
+          <img loading="lazy" src="Media/track.jpg" alt="" /><span class="tag"
+            >Movement</span
+          >
+        </div>
+        <p class="mono">FIELD GUIDE &nbsp; / &nbsp; 02</p>
+        <h3>Built to move.</h3>
+        <p>Strength, endurance and the small movements in between.</p></a
+      ><a class="story" href="mindset.html"
+        ><div class="photo">
+          <img loading="lazy" src="Media/surf.jpg" alt="" /><span class="tag"
+            >Mindset</span
+          >
+        </div>
+        <p class="mono">FIELD GUIDE &nbsp; / &nbsp; 03</p>
+        <h3>A quieter kind of focus.</h3>
+        <p>Sleep, attention and the work of finding stillness.</p></a
+      >
+    </div>
+  </section>
+  <section class="films" id="videos">
+    <div class="wrap">
+      <p class="eyebrow"><span></span>THE FILM COLLECTION</p>
+      <div class="sectionhead">
+        <h2>The screening room<span>.</span></h2>
+        <a class="inklink" href="home-2.html"
+          >All films <i aria-hidden="true" class="ri-arrow-right-line"></i
+        ></a>
+      </div>
+      <button
+        class="filmrow"
+        data-film="local"
+        data-name="A moment of movement"
+      >
+        <span class="mono">F / 01</span
+        ><img src="Media/track.jpg" alt="" loading="lazy" /><span
+          ><small>Movement</small><strong>A moment of movement</strong></span
+        ><i class="ri-play-fill circle" aria-hidden="true"></i></button
+      ><button
+        class="filmrow"
+        data-film="kPfGr1SBm7c"
+        data-name="Metabolic flexibility"
+      >
+        <span class="mono">F / 02</span
+        ><img src="Media/tomatoes.jpg" alt="" loading="lazy" /><span
+          ><small>Nutrition</small><strong>Metabolic flexibility</strong></span
+        ><i class="ri-play-fill circle" aria-hidden="true"></i></button
+      ><button
+        class="filmrow"
+        data-film="QmOF0crdyRU"
+        data-name="Dopamine control"
+      >
+        <span class="mono">F / 03</span
+        ><img src="Media/surf.jpg" alt="" loading="lazy" /><span
+          ><small>Mindset</small><strong>Dopamine control</strong></span
+        ><i class="ri-play-fill circle" aria-hidden="true"></i>
+      </button>
+    </div>
+  </section>
+  <section id="topics" class="wrap topics">
+    <p class="eyebrow"><span></span>BROWSE THE INDEX</p>
+    <h2>Find your subject.</h2>
+    <div class="indexgrid">
+      <article>
+        <h3><a href="nutrition.html">Nutrition</a></h3>
+        <a href="nutrition.html#intermittent-fasting"
+          >Intermittent fasting<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="nutrition.html#metabolic-flexibility"
+          >Metabolic flexibility<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="nutrition.html#ancestral-nutrition"
+          >Ancestral nutrition<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="nutrition.html#protein-synthesis"
+          >Protein synthesis<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="nutrition.html#gut-health"
+          >Gut health<i class="ri-arrow-right-up-line" aria-hidden="true"></i
+        ></a>
+      </article>
+      <article>
+        <h3><a href="movement.html">Movement</a></h3>
+        <a href="movement.html#hypertrophy-training"
+          >Hypertrophy training<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="movement.html#strength-protocols"
+          >Strength protocols<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="movement.html#posture-correction"
+          >Posture correction<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="movement.html#zone-2-cardio"
+          >Zone 2 cardio<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="movement.html#hiit-protocols"
+          >HIIT protocols<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i
+        ></a>
+      </article>
+      <article>
+        <h3><a href="mindset.html">Mindset</a></h3>
+        <a href="mindset.html#deep-work"
+          >Deep work<i class="ri-arrow-right-up-line" aria-hidden="true"></i></a
+        ><a href="mindset.html#digital-minimalism"
+          >Digital minimalism<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="mindset.html#flow-state"
+          >Flow state<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="mindset.html#sleep-optimization"
+          >Sleep optimization<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i></a
+        ><a href="mindset.html#heat-cold-therapy"
+          >Heat & cold therapy<i
+            class="ri-arrow-right-up-line"
+            aria-hidden="true"
+          ></i
+        ></a>
+      </article>
+    </div>
+  </section>
 </main>

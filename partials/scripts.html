@@ -1,28 +1,4 @@
-<!-- GSAP core + plugins (vendored, full suite) -->
-<script src="JavaScript/vendor/gsap/gsap.min.js"></script>
-<script src="JavaScript/vendor/gsap/ScrollTrigger.min.js"></script>
-<script src="JavaScript/vendor/gsap/SplitText.min.js"></script>
-<script src="JavaScript/vendor/gsap/DrawSVGPlugin.min.js"></script>
-<script src="JavaScript/vendor/gsap/Flip.min.js"></script>
-<script src="JavaScript/vendor/gsap/CustomEase.min.js"></script>
-<script src="JavaScript/vendor/gsap/ScrollToPlugin.min.js"></script>
-<script src="JavaScript/vendor/gsap/ScrambleTextPlugin.min.js"></script>
-
-<!-- Shared chrome behavior -->
-<script src="JavaScript/site.js"></script>
-
-<!-- WebGL "Mesh drift" background (shared, all pages) -->
-<script src="JavaScript/shader-bg.js"></script>
-
-<!-- Fuzzy critter footer (three.js as ES modules) -->
-<script type="importmap">
-{
-  "imports": {
-    "three": "./JavaScript/vendor/three/three.module.js"
-  }
-}
-</script>
+<script src="JavaScript/editorial.js" defer></script>
+<script type="importmap">{"imports":{"three":"./JavaScript/vendor/three/three.module.js"}}</script>
 <script type="module" src="JavaScript/fuzzy-footer.js"></script>
-
-<!-- Page-specific behavior -->
 {{PAGE_JS}}
