@@ -12,9 +12,19 @@
     );
     $("i", menu).className = open ? "ri-close-line" : "ri-menu-line";
   }
-  menu.addEventListener("click", () =>
-    toggleMenu(!nav.classList.contains("open")),
-  );
+  const mast = menu.closest(".atlas-mast");
+  menu.addEventListener("click", () => {
+    const opening = !nav.classList.contains("open");
+    toggleMenu(opening);
+    // The links precede the button in the DOM. Enter the open panel rather
+    // than leaving keyboard users to tab straight past it into the article.
+    if (opening) nav.querySelector("a").focus();
+  });
+  mast.classList.add("nav-ready");
+  matchMedia("(max-width: 1050px)").addEventListener("change", () => toggleMenu(false));
+  mast.addEventListener("focusout", (e) => {
+    if (!mast.contains(e.relatedTarget)) toggleMenu(false);
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && nav.classList.contains("open")) {
       toggleMenu(false);

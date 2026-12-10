@@ -805,3 +805,16 @@ html {
     position: fixed;
   }
 }
+
+/* Keep the links usable until the small-screen disclosure is wired up. */
+@media (max-width: 1050px) {
+  .atlas-mast:not(.nav-ready) { position: relative; }
+  .atlas-mast:not(.nav-ready) .mast-in {
+    height: auto; flex-wrap: wrap; gap: 8px; padding-block: 10px;
+  }
+  .atlas-mast:not(.nav-ready) nav {
+    display: flex; order: 1; flex: 1 0 100%; flex-wrap: wrap; gap: 2px 16px;
+    border-top: 1px solid var(--atlas-rule);
+  }
+  .atlas-mast:not(.nav-ready) .menu { display: none; }
+}

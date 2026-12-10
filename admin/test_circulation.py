@@ -148,6 +148,8 @@ class Circulation(unittest.TestCase):
             with self.c.get("/" + name) as response:
                 self.assertEqual(response.status_code, 200, name)
                 docs[name] = response.text
+                for marker in ('id="cover-proof"', "assets/css/index-proof.css"):
+                    self.assertEqual(marker in docs[name], name == "index.html", name)
         self.assertEqual(check(docs)[1], [])
         self.assertFalse("csrf" in self.c.get("/index.html").text)
         self.assertIn(
