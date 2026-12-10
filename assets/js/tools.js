@@ -90,8 +90,9 @@
             fast.textContent = fmt(endMins) + " – " + fmt(startMins);
             if (summary) {
                 summary.textContent =
-                    eatHours + " h eating · " + fastHours + " h fast — break the fast " +
-                    fmt(endMins) + " tomorrow's clock starts again at " + fmt(startMins) + ".";
+                    eatHours + " h eating · " + fastHours + " h fast. The eating window opens at " +
+                    fmt(startMins) + " and closes at " + fmt(endMins) +
+                    (endMins >= 1440 ? " the next day." : ".");
             }
         }
         protocol.addEventListener("change", calc);

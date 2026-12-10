@@ -1,0 +1,35 @@
+/* A two-ink registration proof for the opening cover. */
+#cover-proof:not([open]) {display:none}
+#cover-proof[open] {position:fixed; inset:0; margin:0; width:100%; height:100%; max-width:none; max-height:none; padding:0; border:0; background:#152f86; color:#f6f2df; overflow:hidden;}
+#cover-proof::backdrop {background:transparent}
+.proof-sheet {height:100%; display:grid; grid-template-rows:auto 1fr auto; padding:clamp(16px,3vw,48px) clamp(20px,5vw,96px); background-image:repeating-linear-gradient(0deg,transparent 0 4px,#070f2c12 4px 5px);}
+.proof-imprint,.proof-colophon {display:flex; align-items:center; justify-content:space-between; gap:1em; border-color:#e1ead08c;}
+.proof-imprint {padding-bottom:.8rem; border-bottom:1px solid; font:900 clamp(20px,2.3vw,38px)/1 'Atlas Black',Arial,sans-serif; letter-spacing:-.065em;}
+.proof-imprint b,.proof-copy p span,.proof-colophon b {color:#ddff66}
+.proof-imprint button {white-space:nowrap; flex:none; width:auto; height:auto; min-height:44px; color:inherit; background:none; border:1px solid #efefd19c; padding:.55em .85em; font:500 13px/1.3 var(--atlas-code);}
+.proof-imprint button:hover,.proof-imprint button:focus-visible {background:#ddff66; color:#142c7a;}
+.proof-field {position:relative; min-height:0; display:grid; align-items:center; grid-template-columns:1.05fr 1fr;}
+.proof-copy {z-index:1;}
+.proof-copy small,.proof-colophon,.proof-figure figcaption {font:600 clamp(10px,.9vw,14px)/1.35 var(--atlas-code); letter-spacing:.04em;}
+.proof-copy small {display:flex; gap:12px; align-items:center;}
+.proof-copy small i {width:3em; border-top:1px solid;}
+.proof-copy p {font:400 min(15vw,25vh)/.96 var(--atlas-display); letter-spacing:-.048em; margin:.1em 0 0; text-shadow:2px 0 #ff795f; animation:proof-register .8s cubic-bezier(.2,.7,.2,1) both;}
+.proof-figure {margin:0; text-align:center; color:#ddff66;}
+.proof-figure svg {display:block; width:100%; height:min(58vh,40vw);}
+.proof-trace {transform-origin:220px 210px; animation:proof-turn 1.65s cubic-bezier(.15,.8,.2,1) both;}
+.proof-colophon {padding-top:.8rem; border-top:1px solid;}
+.proof-colophon span:last-child {margin-left:auto;}
+.proof-bars {width:4.5rem; height:.85em; background:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 4px,currentColor 4px 7px,transparent 7px 10px);}
+#cover-proof.proof-lift {animation:proof-off .38s cubic-bezier(.65,.02,.8,.4) both;}
+@keyframes proof-register {from {text-shadow:-8px 2px #ff795f,7px -1px #98d8db; transform:translateX(-.035em)} to {text-shadow:1px 0 #ff795f;transform:none}}
+@keyframes proof-turn {from {transform:rotate(-26deg) scale(.89)} to {transform:none}}
+@keyframes proof-off {to {clip-path:polygon(0 0,100% 0,100% 0,0 0)} from {clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}}
+@media(max-width:620px) and (orientation:portrait) {
+  .proof-press {display:none;}
+  .proof-field {grid-template-columns:1fr; align-content:center; gap:1vh;}
+  .proof-copy p {font-size:min(24vw,14vh);}
+  .proof-figure {width:72%; justify-self:end;}
+  .proof-figure svg {height:min(32vh,58vw);}
+  .proof-bars {width:1.7rem;}
+}
+@media(prefers-reduced-motion:reduce), print {#cover-proof[open] {display:none}}

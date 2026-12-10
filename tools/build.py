@@ -33,7 +33,7 @@ PAGES = [
     dict(key="home1", out="index.html", nav="home", js=[],
          title="LifeSyncWell | The Human Rhythm",
          desc="The Human Rhythm: field guides, short films and practical experiments in nutrition, movement and mindset.",
-         css=[]),
+         css=["assets/css/index-proof.css"]),
     dict(key="home2", out="home-2.html", nav="films", js=[],
          title="Film Room | LifeSyncWell",
          desc="Explore the LifeSyncWell film collection on nutrition, movement and mindset.",
@@ -150,6 +150,7 @@ def assemble(page, content, record=None, comments=STATIC_COMMENTS):
     page_js = "\n".join(f'<script src="{s}"></script>' for s in page.get("js", []))
     scripts = SCRIPTS.replace("{{PAGE_JS}}", page_js)
     page_html = (head + "<body data-page=\"" + page["key"] + "\">\n"
+                 + (read("src/partials/index-proof.html") if page["out"] == "index.html" else "")
                  + nav_html + "\n"
                  + content.rstrip() + "\n"
                  + FOOTER + "\n"
